@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>chanlunym666/chanlun-engine — 💰 Fintech &amp; Investing — AI OSS Daily</title>
-<meta name="description" content="缠论指标引擎 Chanlun Engine：用 Rust 从零实现的缠论技术分析引擎，五级递归结构 + 三级独立轨道 + 大段中枢 + 买卖点，通达信/MT4 双平台 DLL 即装即用">
+<meta name="description" content="Chanlun Engine（缠论指标引擎）：主图 + 选股一体 · 通达信（64 位）/ MT4（32 位）开箱适配 · 全量开源。 五级递归结构 · 买卖点自动标注 + 递归本级买点选股。">
 <link rel="canonical" href="https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/chanlunym666-chanlun-engine/">
 <link rel="alternate" hreflang="zh-Hant" href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/chanlunym666-chanlun-engine/">
 <link rel="alternate" hreflang="en" href="https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/chanlunym666-chanlun-engine/">
@@ -14,17 +14,17 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AI OSS Daily">
 <meta property="og:title" content="chanlunym666/chanlun-engine — 💰 Fintech &amp; Investing — AI OSS Daily">
-<meta property="og:description" content="缠论指标引擎 Chanlun Engine：用 Rust 从零实现的缠论技术分析引擎，五级递归结构 + 三级独立轨道 + 大段中枢 + 买卖点，通达信/MT4 双平台 DLL 即装即用">
+<meta property="og:description" content="Chanlun Engine（缠论指标引擎）：主图 + 选股一体 · 通达信（64 位）/ MT4（32 位）开箱适配 · 全量开源。 五级递归结构 · 买卖点自动标注 + 递归本级买点选股。">
 <meta property="og:url" content="https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/chanlunym666-chanlun-engine/">
 <meta property="og:image" content="https://cenxialiu7-cloud.github.io/ai-oss-daily/assets/og-default.svg">
 <meta property="og:image:type" content="image/svg+xml">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="chanlunym666/chanlun-engine — 💰 Fintech &amp; Investing — AI OSS Daily">
-<meta name="twitter:description" content="缠论指标引擎 Chanlun Engine：用 Rust 从零实现的缠论技术分析引擎，五级递归结构 + 三级独立轨道 + 大段中枢 + 买卖点，通达信/MT4 双平台 DLL 即装即用">
+<meta name="twitter:description" content="Chanlun Engine（缠论指标引擎）：主图 + 选股一体 · 通达信（64 位）/ MT4（32 位）开箱适配 · 全量开源。 五级递归结构 · 买卖点自动标注 + 递归本级买点选股。">
 <meta name="twitter:image" content="https://cenxialiu7-cloud.github.io/ai-oss-daily/assets/og-default.svg">
 <link rel="stylesheet" href="/ai-oss-daily/assets/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "chanlunym666/chanlun-engine", "description": "缠论指标引擎 Chanlun Engine：用 Rust 从零实现的缠论技术分析引擎，五级递归结构 + 三级独立轨道 + 大段中枢 + 买卖点，通达信/MT4 双平台 DLL 即装即用", "url": "https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/chanlunym666-chanlun-engine/", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "sameAs": "https://github.com/chanlunym666/chanlun-engine", "license": "MIT", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5", "ratingCount": 73, "bestRating": "5", "worstRating": "1"}, "keywords": "a-share, algorithmic-trading, chanlun, metatrader4, mql4, quantitative-finance, rust, tdx, technical-analysis, technical-indicators"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "chanlunym666/chanlun-engine", "description": "Chanlun Engine（缠论指标引擎）：主图 + 选股一体 · 通达信（64 位）/ MT4（32 位）开箱适配 ·  全量开源。 五级递归结构 · 买卖点自动标注 + 递归本级买点选股。", "url": "https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/chanlunym666-chanlun-engine/", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "sameAs": "https://github.com/chanlunym666/chanlun-engine", "license": "MIT", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5", "ratingCount": 73, "bestRating": "5", "worstRating": "1"}, "keywords": "a-share, algorithmic-trading, chanlun, metatrader4, mql4, quantitative-finance, rust, tdx, technical-analysis, technical-indicators"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI OSS Daily", "item": "https://cenxialiu7-cloud.github.io/ai-oss-daily/en/"}, {"@type": "ListItem", "position": 2, "name": "💰 Fintech & Investing", "item": "https://cenxialiu7-cloud.github.io/ai-oss-daily/en/c/fintech-invest/"}, {"@type": "ListItem", "position": 3, "name": "chanlunym666/chanlun-engine", "item": "https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/chanlunym666-chanlun-engine/"}]}</script>
 </head>
 <body>
@@ -44,7 +44,7 @@
     <a href="/ai-oss-daily/en/c/fintech-invest/">💰 Fintech &amp; Investing</a>
   </p>
   <h1>chanlunym666/chanlun-engine</h1>
-<p class="detail-lead">缠论指标引擎 Chanlun Engine：用 Rust 从零实现的缠论技术分析引擎，五级递归结构 + 三级独立轨道 + 大段中枢 + 买卖点，通达信/MT4 双平台 DLL 即装即用</p>  <div class="cardmeta" style="margin-top:12px">
+<p class="detail-lead">Chanlun Engine（缠论指标引擎）：主图 + 选股一体 · 通达信（64 位）/ MT4（32 位）开箱适配 ·  全量开源。 五级递归结构 · 买卖点自动标注 + 递归本级买点选股。</p>  <div class="cardmeta" style="margin-top:12px">
     <span class="badge domain">💰 Fintech &amp; Investing</span>
     <span class="badge lic-ok">✓ Commercial OK</span>
 <span class="badge stars">★ 73</span><span class="badge">Rust</span>  </div>

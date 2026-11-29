@@ -4,47 +4,47 @@
 <link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/"/>
 <link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/feed.xml" rel="self"/>
 <id>https://cenxialiu7-cloud.github.io/ai-oss-daily/</id>
-<updated>2026-11-28T08:00:00+00:00</updated>
+<updated>2026-11-29T08:00:00+00:00</updated>
 <entry>
-<title>ai-sage/GigaChat4-708B-A41B</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ai-sage-gigachat4-708b-a41b/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ai-sage-gigachat4-708b-a41b/</id>
-<updated>2026-11-28T08:00:00+00:00</updated>
-<summary>一個支援多語言的大型對話模型，適用於長上下文的對話生成。</summary>
+<title>mahmoudaameralkilany-commits/nano-banana-pro-api</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mahmoudaameralkilany-commits-nano-banana-pro-api/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mahmoudaameralkilany-commits-nano-banana-pro-api/</id>
+<updated>2026-11-29T08:00:00+00:00</updated>
+<summary>Nano Banana Pro API開發者庫，提供模型ID、價格、等級等資訊。</summary>
 </entry>
 <entry>
-<title>XinaTian/MROffice</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/xinatian-mroffice/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/xinatian-mroffice/</id>
-<updated>2026-11-28T08:00:00+00:00</updated>
-<summary>一個類似 Microsoft Office 的 AI 辦公套件，提供文件、試算表、簡報等編輯功能。</summary>
+<title>1lamech/ai-image-generator-prompts</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/1lamech-ai-image-generator-prompts/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/1lamech-ai-image-generator-prompts/</id>
+<updated>2026-11-29T08:00:00+00:00</updated>
+<summary>公開可用的AI影像生成提示語料庫，用於系統化評估。</summary>
 </entry>
 <entry>
-<title>irenea202/comfyui-pro-patcher-installer</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/irenea202-comfyui-pro-patcher-installer/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/irenea202-comfyui-pro-patcher-installer/</id>
-<updated>2026-11-28T08:00:00+00:00</updated>
-<summary>ComfyUI 的行動式 Windows 版本。</summary>
+<title>SenpaiSpide664/ai-visual-prompt-cookbook</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/senpaispide664-ai-visual-prompt-cookbook/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/senpaispide664-ai-visual-prompt-cookbook/</id>
+<updated>2026-11-29T08:00:00+00:00</updated>
+<summary>AI視覺提示菜譜，提供一致的影像生成重用JSON風格提示。</summary>
 </entry>
 <entry>
-<title>BaaRai/ARTEX</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/</id>
-<updated>2026-11-28T08:00:00+00:00</updated>
-<summary>一個自動化的 AI 滲透測試系統，使用 Golang 和 Next.js 開發。</summary>
+<title>morluto/rea</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/</id>
+<updated>2026-11-29T08:00:00+00:00</updated>
+<summary>rea 是一個用於逆向工程的工具，支援從應用程式行為到原生二進位碼的分析。</summary>
 </entry>
 <entry>
-<title>dataelement/dsh-desktop</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataelement-dsh-desktop/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataelement-dsh-desktop/</id>
-<updated>2026-11-28T08:00:00+00:00</updated>
-<summary>DeepSeek 機器人桌面版。</summary>
+<title>Ebony-Vinyl/dsh-our-free-model</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ebony-vinyl-dsh-our-free-model/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ebony-vinyl-dsh-our-free-model/</id>
+<updated>2026-11-29T08:00:00+00:00</updated>
+<summary>dsh-our-free-model 是一個外掛，讓使用者免費使用前沿模型。</summary>
 </entry>
 <entry>
-<title>inworld/voice-isolator</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-inworld-voice-isolator/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-inworld-voice-isolator/</id>
-<updated>2026-11-28T08:00:00+00:00</updated>
-<summary>用於從音訊中分離和增強人聲的工具。</summary>
+<title>abenzerps/Qwen-Image-2.1-Uncensored-GGUF</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/</id>
+<updated>2026-11-29T08:00:00+00:00</updated>
+<summary>基於 Qwen 的影像生成模型，支援從文本生成影像。</summary>
 </entry>
 </feed>
