@@ -9,13 +9,13 @@ _Daily archive · 2026-11-19_
 - [Reson8/Rumble-2-Flash](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-reson8-rumble-2-flash/) — automatic-speech-recognition · transformers, safetensors, qwen3_asr
 - [briaai/RMBG-3.0](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-briaai-rmbg-3-0/) — image-segmentation · diffusers, safetensors, background-removal
 - [cfahlgren1/slack-moji](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-cfahlgren1-slack-moji/) — · static, region:us
-- [johnnablea29-art/stratgies-indicator](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/johnnablea29-art-stratgies-indicator/) — Stratgies Indicator automation script repeatable bot task runs
 - [Renakoni/Voicebox](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/renakoni-voicebox/) — 最好用的Android 离线多模型 TTS 与音色克隆（误），支持 GPU/NPU 加速 | The best Offline multi-model TTS & voice cloning on Android (j…
 - [LemonFace0309/charles-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/lemonface0309-charles-skills/) — Skills for Claude Code and Codex: design craft, reel editing, quality-of-life helpers, and every skill from m…
 - [ritianyu/SplatAnything](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-ritianyu-splatanything/) — · gradio, region:us
 - [Trelis/duplex-pre-training-yodas3-mimi](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-trelis-duplex-pre-training-yodas3-mimi/) — · language:en, license:cc-by-3.0, size_categories:1K<n<10K
 - [Digitaluz/uzbek-language-corpus](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-digitaluz-uzbek-language-corpus/) — · task_categories:text-generation, task_categories:fill-mask, task_ids:language-modeling
 - [SWE-at-Scale/SWE-at-Scale](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-swe-at-scale-swe-at-scale/) — · task_categories:text-generation, language:en, license:apache-2.0
+- [openpromoter/openpromoter](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/openpromoter-openpromoter/) — Open-source affiliate and referral program software for SaaS. A self-hosted alternative to Rewardful, FirstPr…
 
 ## 🚀 Climbing
 
@@ -409,7 +409,6 @@ _Daily archive · 2026-11-19_
 - [fishaudio/Drama-3](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-fishaudio-drama-3/) — · gradio, text-to-speech, fish-audio
 - [boringmarketer/boring-marketing-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/boringmarketer-boring-marketing-skills/) — 32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email an…
 - [wlnhnoqefoxt/adult-ai-video](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/wlnhnoqefoxt-adult-ai-video/) — AI adult video generator: text-to-clip diffusion, image-to-video motion, 4K NSFW output, uncensored model pre…
-- [johnnablea29-art/stratgies-indicator](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/johnnablea29-art-stratgies-indicator/) — Stratgies Indicator automation script repeatable bot task runs
 - [google/embeddinggemma-2](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-google-embeddinggemma-2/) — feature-extraction · transformers, safetensors, embedding_gemma2
 - [DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-davidau-qwen3-6-40b-claude-4-6-opus-deckard-heretic-uncensored-thinking-neo-code-di-imatrix-max-gguf/) — image-text-to-text · gguf, unsloth, fine tune
 - [AST-1320/Qwen-2511-Plus-Flux.2-klein-9B](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-ast-1320-qwen-2511-plus-flux-2-klein-9b/) — · gradio, region:us
@@ -1099,7 +1098,7 @@ _Daily archive · 2026-11-19_
 - [beckettharriman/gimp-openfill](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/beckettharriman-gimp-openfill/) — Generative Fill, object removal and Generative Expand for GIMP 3. A free, local alternative to Photoshop's AI…
 - [vercel-labs/ui](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/vercel-labs-ui/) — A library of behaviors for agents to build and drive the next generation of user interfaces.
 - [zai-org/OpenVuln](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-zai-org-openvuln/) — · docker, region:us
-- [Fangx-AI/geo-doctor](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/fangx-ai-geo-doctor/) — GEO 医生：一句话装进 AI 助手，查清豆包、DeepSeek、ChatGPT、Claude 为什么不推荐你，改资料、写内容、再复查。开源中英双语 GEO（生成式引擎优化）skill。
+- [Fangx-AI/geo-doctor](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/fangx-ai-geo-doctor/) — GEO 医生：帮企业优化自己的官网。看不执行 JavaScript 的爬虫实际能读到什么，核对主体事实是否完整、前后一致，并给出只预览、不发布的修复包。开源 MIT。不承诺被任何 AI 引擎提及。
 - [ElementArrow/make-com](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/elementarrow-make-com/) — Make.com
 - [Jackrong/DeepSeek-V4-Pro-Distilled-200K](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-jackrong-deepseek-v4-pro-distilled-200k/) — · task_categories:text-generation, language:en, license:cc-by-4.0
 - [AlicanKiraz0/Turkish-CoT-Instruct-Dataset](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-alicankiraz0-turkish-cot-instruct-dataset/) — · task_categories:text-generation, task_categories:question-answering, language:tr
@@ -1353,7 +1352,7 @@ _Daily archive · 2026-11-19_
 - [liuhaisi2026212-maker/taishang-laojun](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/liuhaisi2026212-maker-taishang-laojun/) — 太上老君·AI炼丹炉：抖音/小红书短视频创作 Skill。不知道拍啥、不会写稿，丢给你的 AI：找对标拆爆款、选题、系列策划、口播稿、标题、复盘、去AI味。Claude Code / Codex 等 npx 一行安装，…
 - [RustXNG/RustXNG](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/rustxng-rustxng/) — Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rust, JSON API, optional page te…
 - [kividbio/kividb](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/kividbio-kividb/) — A fast, multi-threaded Redis® and Valkey alternative written in Rust: drop-in compatible, with full-text and …
-- [NB-Corp/gpt-with-taste](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/nb-corp-gpt-with-taste/) — Better judgment. Better taste. Less ceremony. System instructions and source-aware steering for GPT in Codex.
+- [NB-Corp/gpt-with-taste](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/nb-corp-gpt-with-taste/) — Make GPT-6.2 (Sol & Astra) speak plain human language and ship tasteful code — standing prompt + runtime Stee…
 - [SoMarkAI/OXR](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/somarkai-oxr/) — An open-source document parsing model with SOTA accuracy and speed, using an RSI loop during post-training.
 - [T8mars/comfyui-fireredaudio-T8](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/t8mars-comfyui-fireredaudio-t8/) — ComfyUI V3 nodes for FireRedAudio by T8star-Aix; isolated Transformers 5.8 worker and full creator workflows
 - [rootSunc/ashare-lake](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/rootsunc-ashare-lake/) — ASL · 本地可日更的 A 股研究湖 · 42 数据集 · MCP 供数 AI agent · 零 token 零注册 | Local A-share research lake — history for huma…
@@ -1385,7 +1384,6 @@ _Daily archive · 2026-11-19_
 - [affifuddin-hazam/ghost-infer](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/affifuddin-hazam-ghost-infer/) — Fast local LLM inference for the GPU you already have: one Rust binary, GGUF models, an OpenAI-compatible ser…
 - [LightwheelAI/EgoStandard](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-lightwheelai-egostandard/) — · task_categories:video-classification, language:en, license:other
 - [QuickButlerPace65/AnythingLLM-Desktop](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/quickbutlerpace65-anythingllm-desktop/) — AnythingLLM Desktop — The enhanced all-in-one AI desktop app.
-- [100yenadmin/fish-audio-hermes](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/100yenadmin-fish-audio-hermes/) — Your Hermes agent speaks and listens with Fish Audio: expressive voices in 80+ languages, voice design, live …
 - [MEDHARVIX-SYSTEMS/bhasaflow-khasi-english-parallel-corpus-v1](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-medharvix-systems-bhasaflow-khasi-english-parallel-corpus-v1/) — · task_categories:translation, language:en, language:kha
 - [aipoch/open-science](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/aipoch-open-science/) — Open-Source AI research workbench with scientific agents for reproducible research and discovery.
 - [bleckhert/uncensored-image-to-video-alchemist](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-bleckhert-uncensored-image-to-video-alchemist/) — · static, deepsite-v3, region:us
@@ -1876,7 +1874,7 @@ _Daily archive · 2026-11-19_
 - [yaojingang/GEOFlow](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/yaojingang-geoflow/) — Open-source GEO content engineering and multi-site distribution system with AI tasks, RAG/semantic chunking, …
 - [STEAM-DROPS/finetune-lab-notes](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/steam-drops-finetune-lab-notes/) — Fine-Tuning Transformers in 2026: Hands-On LLM Training, LoRA, and PEFT Guide
 - [nowork-studio/NotFair](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/nowork-studio-notfair/) — Goal-driven, loop-powered marketing agents that crush your business goals 24/7
-- [tswawa/xianyu-saas](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/tswawa-xianyu-saas/) — 闲鱼多店铺智能运营系统，集成 AI 客服、自动发货、商品知识库与智能运维。
+- [tswawa/xianyu-saas](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/tswawa-xianyu-saas/) — 闲鱼多店铺智能运营系统，集成 AI 客服、自动发货、独立卡密池与商品知识库。采用官方长效授权与自动续期机制，理论登录有效期可达 30 天。
 - [ARahim3/kaggle-tpu-lab](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/arahim3-kaggle-tpu-lab/) — Frontier-class open models on a free Kaggle TPU v5e-8: GLM-5.3-Flash 320B MoE (~165 tok/s, our own JAX engine…
 - [BlackInspection/token-trade-telegram-bot](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/blackinspection-token-trade-telegram-bot/) — Telegram trading bot for tokens: signals, limits and stop-loss in one chat.
 - [browser-act/skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/browser-act-skills/) — Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms…

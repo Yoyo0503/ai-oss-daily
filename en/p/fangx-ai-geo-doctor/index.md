@@ -1,8 +1,8 @@
 # Fangx-AI/geo-doctor
 
-GEO 医生：一句话装进 AI 助手，查清豆包、DeepSeek、ChatGPT、Claude 为什么不推荐你，改资料、写内容、再复查。开源中英双语 GEO（生成式引擎优化）skill。
+GEO 医生：帮企业优化自己的官网。看不执行 JavaScript 的爬虫实际能读到什么，核对主体事实是否完整、前后一致，并给出只预览、不发布的修复包。开源 MIT。不承诺被任何 AI 引擎提及。
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：301
+**Stars**：303
 **Source**：https://github.com/Fangx-AI/geo-doctor

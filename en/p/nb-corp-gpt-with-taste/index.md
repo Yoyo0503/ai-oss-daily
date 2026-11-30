@@ -1,8 +1,8 @@
 # NB-Corp/gpt-with-taste
 
-Better judgment. Better taste. Less ceremony. System instructions and source-aware steering for GPT in Codex.
+Make GPT-6.2 (Sol & Astra) speak plain human language and ship tasteful code — standing prompt + runtime Steer hooks for Codex, Cursor, Claude Code, Grok Build, Kiki & 7 more harnesses.
 
-**Commercial license**：License unclear — 未標示授權 — 商用前務必確認(預設視為保留所有權利)
+**Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：900
+**Stars**：906
 **Source**：https://github.com/NB-Corp/gpt-with-taste

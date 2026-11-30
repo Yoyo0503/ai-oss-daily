@@ -2,9 +2,9 @@
 
 官方 Python SDK，用於 Model Context Protocol 伺服器和客戶端。
 
-**為何上榜**：近一日新增 9★（現 25,003★）
+**為何上榜**：近一日新增 8★（現 25,011★）
 
 **商用授權**：可商用 — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：25,003
+**Stars**：25,011
 **原始連結**：https://github.com/modelcontextprotocol/python-sdk

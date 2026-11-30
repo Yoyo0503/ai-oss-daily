@@ -4,5 +4,5 @@ The open-source app everyone uses to manage agents at work
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：117,903
+**Stars**：118,209
 **Source**：https://github.com/paperclipai/paperclip

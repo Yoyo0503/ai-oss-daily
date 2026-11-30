@@ -2,7 +2,7 @@
 
 使用ONNX和LiteParse將影像轉換為文字。
 
-**為何上榜**：HF trending 288 · 410 likes · 9,982 下載
+**為何上榜**：HF trending 307 · 457 likes · 12,632 下載
 
 **商用授權**：限非商用 — 非商用或受限授權(如 CC-NC / OpenRAIL / Llama 社群授權)，商用前必讀條款
 

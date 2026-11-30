@@ -4,5 +4,5 @@ MR Office — the open-source editors of the AI office suite closest to Microsof
 
 **Commercial license**：Commercial OK — 傳染性！整合進專案可能要求全專案開源(AGPL 連 SaaS 也算)，商用需謹慎
 
-**Stars**：5,508
+**Stars**：5,838
 **Source**：https://github.com/XinaTian/MROffice
