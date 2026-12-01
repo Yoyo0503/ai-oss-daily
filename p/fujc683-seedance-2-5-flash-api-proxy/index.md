@@ -2,9 +2,9 @@
 
 Seedance 2.5 Flash API中繼，支援支付和無需VPN。
 
-**為何上榜**：近期新建立，已獲 447★
+**為何上榜**：近一日新增 1★（現 448★）
 
 **商用授權**：授權未明 — 未標示授權 — 商用前務必確認(預設視為保留所有權利)
 
-**Stars**：447
+**Stars**：448
 **原始連結**：https://github.com/fujc683/seedance-2-5-flash-api-proxy

@@ -6,48 +6,48 @@
 <atom:link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/rss.xml" rel="self" type="application/rss+xml"/>
 <description>每天精選 AI / LLM 開源情報，附繁中說明、為何上榜與商用授權判讀。</description>
 <language>zh-Hant</language>
-<lastBuildDate>30 Nov 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>01 Dec 2026 08:00:00 +0000</lastBuildDate>
 <item>
-<title>ai-sage/GigaAM-v4</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ai-sage-gigaam-v4/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ai-sage-gigaam-v4/</guid>
-<pubDate>30 Nov 2026 08:00:00 +0000</pubDate>
-<description>自動語音辨識模型，使用轉換器架構進行語音特徵提取。</description>
+<title>RightNowAI/duplex-v0</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-rightnowai-duplex-v0/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-rightnowai-duplex-v0/</guid>
+<pubDate>01 Dec 2026 08:00:00 +0000</pubDate>
+<description>一個支援全雙工語音交談的音訊轉換模型。</description>
 </item>
 <item>
-<title>INK-Q/agy-fast</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ink-q-agy-fast/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ink-q-agy-fast/</guid>
-<pubDate>30 Nov 2026 08:00:00 +0000</pubDate>
-<description>非侵入式Google Antigravity加速器外掛，減少LLM轉換次數和代幣配額。</description>
+<title>tencent/Hy-MT3-30B-A3B-GGUF</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-tencent-hy-mt3-30b-a3b-gguf/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-tencent-hy-mt3-30b-a3b-gguf/</guid>
+<pubDate>01 Dec 2026 08:00:00 +0000</pubDate>
+<description>騰訊開發的高效翻譯模型。</description>
 </item>
 <item>
-<title>Viomh42/a-w-strategies-indicator</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/viomh42-a-w-strategies-indicator/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/viomh42-a-w-strategies-indicator/</guid>
-<pubDate>30 Nov 2026 08:00:00 +0000</pubDate>
-<description>基於規則的期貨日間交易策略，結合選項資料管道。</description>
+<title>XingChen-AGI/Xing4.1-Preview-NVFP4</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-xingchen-agi-xing4-1-preview-nvfp4/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-xingchen-agi-xing4-1-preview-nvfp4/</guid>
+<pubDate>01 Dec 2026 08:00:00 +0000</pubDate>
+<description>Xing4.1 預覽版，支援多語言對話生成。</description>
 </item>
 <item>
-<title>elementalsouls/Claude-BugHunter</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/elementalsouls-claude-bughunter/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/elementalsouls-claude-bughunter/</guid>
-<pubDate>30 Nov 2026 08:00:00 +0000</pubDate>
-<description>Claude Code 程式設計技能包：漏洞狩獵和外部紅隊工作</description>
+<title>BaaRai/ARTEX</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/</guid>
+<pubDate>01 Dec 2026 08:00:00 +0000</pubDate>
+<description>一個自動化的 AI 滲透測試系統，使用 Golang 和 Next.js 開發。</description>
 </item>
 <item>
-<title>cathrynlavery/diagram-design</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/cathrynlavery-diagram-design/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/cathrynlavery-diagram-design/</guid>
-<pubDate>30 Nov 2026 08:00:00 +0000</pubDate>
-<description>提供 38 種編輯圖形型別，適用於 Claude Code、Codex 和 Pi，自包含 HTML 和 SVG，無陰影。</description>
+<title>mvanhorn/last30days-skill</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mvanhorn-last30days-skill/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mvanhorn-last30days-skill/</guid>
+<pubDate>01 Dec 2026 08:00:00 +0000</pubDate>
+<description>AI 代理技能，研究熱門話題並生成綜合摘要。</description>
 </item>
 <item>
-<title>PrunaAI/P-H3-Image-Comfy</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-prunaai-p-h3-image-comfy/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-prunaai-p-h3-image-comfy/</guid>
-<pubDate>30 Nov 2026 08:00:00 +0000</pubDate>
-<description>使用 ComfyUI 的文本生成影像模型。</description>
+<title>kandinskylab/Kandinsky-ImageSR-2.0</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-kandinskylab-kandinsky-imagesr-2-0/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-kandinskylab-kandinsky-imagesr-2-0/</guid>
+<pubDate>01 Dec 2026 08:00:00 +0000</pubDate>
+<description>用於影像超解析的深度學習模型，可將低解析度影像轉換為高解析度。</description>
 </item>
 </channel>
 </rss>

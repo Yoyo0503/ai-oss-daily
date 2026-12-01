@@ -1,0 +1,10 @@
+# pegainfer-project/kern
+
+一個在Rust中執行LLM推理的模型無關GPU執行時，支援獨立執行或整合到vLLM和SGLang。
+
+**為何上榜**：250★ · 近期活躍
+
+**商用授權**：可商用 — 可商用，通常只需保留著作權聲明/授權條款
+
+**Stars**：250
+**原始連結**：https://github.com/pegainfer-project/kern

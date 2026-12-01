@@ -1421,7 +1421,6 @@ _每日存檔 · 2026-11-24_
 - [AhmadHassan-BTed/Jantt](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ahmadhassan-bted-jantt/) — Jantt 是一個無需程式設計的互動式甘特圖生成工具，內建 BYOK AI 協同作業。
 - [mat-nolen/tldr-radio](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mat-nolen-tldr-radio/) — tldr-radio 是一個將每日 TLDR 電子報轉換為播客的工具。
 - [kividbio/kividb](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kividbio-kividb/) — kividb 是一個快速的 Rust 寫成的 Redis 替代品，支援全文和向量搜尋。
-- [HKUST-LongGroup/UniAVC](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hkust-longgroup-uniavc/) — 統一的音影片生成模型，支援進階訓練和非同步排程。
 - [Vincentwei1021/anything2explainer](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vincentwei1021-anything2explainer/) — 將任何主題轉換成帶有語音和字幕的動畫解說影片。
 - [Folkbench/folkbench](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/folkbench-folkbench/) — 評測AI API的實用性、延遲和價格的開源工具。
 - [OmniJev/Flide](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/omnijev-flide/) — 極速決策模型推理引擎。

@@ -2,7 +2,7 @@
 
 > 每天精選 AI / LLM 開源情報，附繁中說明、為何上榜與商用授權判讀。
 
-每日更新的 AI/LLM 開源情報。最後更新 2026-11-30 09:05 CST。每頁皆有同址 index.md 乾淨 Markdown 版，歡迎引用。
+每日更新的 AI/LLM 開源情報。最後更新 2026-12-01 09:05 CST。每頁皆有同址 index.md 乾淨 Markdown 版，歡迎引用。
 
 ## 分類中樞 Categories
 - [🔌 MCP 伺服器](https://cenxialiu7-cloud.github.io/ai-oss-daily/c/mcp/)
@@ -13,6 +13,7 @@
 - [🧱 AI 基礎堆疊](https://cenxialiu7-cloud.github.io/ai-oss-daily/c/general-ai/)
 
 ## 最新每日存檔 Daily
+- [2026-12-01](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-01/)
 - [2026-11-30](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-30/)
 - [2026-11-29](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-29/)
 - [2026-11-28](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-28/)
@@ -26,15 +27,14 @@
 - [2026-11-19](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-19/)
 - [2026-11-18](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-18/)
 - [2026-11-17](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-17/)
-- [2026-11-16](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-16/)
 
 ## 今日精選 Today's picks
-- [ai-sage/GigaAM-v4](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ai-sage-gigaam-v4/)
-- [INK-Q/agy-fast](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ink-q-agy-fast/)
-- [Viomh42/a-w-strategies-indicator](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/viomh42-a-w-strategies-indicator/)
-- [elementalsouls/Claude-BugHunter](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/elementalsouls-claude-bughunter/)
-- [cathrynlavery/diagram-design](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/cathrynlavery-diagram-design/)
-- [PrunaAI/P-H3-Image-Comfy](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-prunaai-p-h3-image-comfy/)
+- [RightNowAI/duplex-v0](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-rightnowai-duplex-v0/)
+- [tencent/Hy-MT3-30B-A3B-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-tencent-hy-mt3-30b-a3b-gguf/)
+- [XingChen-AGI/Xing4.1-Preview-NVFP4](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-xingchen-agi-xing4-1-preview-nvfp4/)
+- [BaaRai/ARTEX](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/)
+- [mvanhorn/last30days-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mvanhorn-last30days-skill/)
+- [kandinskylab/Kandinsky-ImageSR-2.0](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-kandinskylab-kandinsky-imagesr-2-0/)
 
 ## AI 組合企劃 Build ideas
 - [AI 短影音工廠（批量產內容 → 流量變現）](https://cenxialiu7-cloud.github.io/ai-oss-daily/proposals/P001/)

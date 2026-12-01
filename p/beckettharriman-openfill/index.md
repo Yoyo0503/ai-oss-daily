@@ -2,9 +2,9 @@
 
 openfill 是一個基於 ComfyUI 的影像生成和編輯工具，支援 GIMP 3。
 
-**為何上榜**：近一日新增 4★（現 371★）
+**為何上榜**：370★ · 近期活躍
 
 **商用授權**：可商用 — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：371
+**Stars**：370
 **原始連結**：https://github.com/beckettharriman/openfill

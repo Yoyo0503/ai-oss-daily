@@ -4,5 +4,5 @@ Make GPT-6.2 (Sol & Astra) speak plain human language and ship tasteful code —
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：906
+**Stars**：961
 **Source**：https://github.com/NB-Corp/gpt-with-taste

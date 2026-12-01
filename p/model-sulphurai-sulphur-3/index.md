@@ -2,7 +2,7 @@
 
 基於MiniMax-H3的AI模型，適用於多種場景。
 
-**為何上榜**：HF trending 517 · 1,519 likes · 888,085 下載
+**為何上榜**：HF trending 502 · 1,575 likes · 966,925 下載
 
 **商用授權**：限非商用 — 非商用或受限授權(如 CC-NC / OpenRAIL / Llama 社群授權)，商用前必讀條款
 
