@@ -1,0 +1,10 @@
+# Inception3D/HABI-12K
+
+Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
+
+**為何上榜**：HF trending 7 · 63 likes · 11,763 下載
+
+**商用授權**：限非商用 — 非商用或受限授權(如 CC-NC / OpenRAIL / Llama 社群授權)，商用前必讀條款
+
+**Stars**：0
+**原始連結**：https://huggingface.co/datasets/Inception3D/HABI-12K

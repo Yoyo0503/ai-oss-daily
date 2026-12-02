@@ -4,47 +4,47 @@
 <link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/"/>
 <link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/feed.xml" rel="self"/>
 <id>https://cenxialiu7-cloud.github.io/ai-oss-daily/</id>
-<updated>2026-12-01T08:00:00+00:00</updated>
+<updated>2026-12-02T08:00:00+00:00</updated>
 <entry>
-<title>RightNowAI/duplex-v0</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-rightnowai-duplex-v0/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-rightnowai-duplex-v0/</id>
-<updated>2026-12-01T08:00:00+00:00</updated>
-<summary>一個支援全雙工語音交談的音訊轉換模型。</summary>
+<title>baidu/Unlimited-SVG</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-baidu-unlimited-svg/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-baidu-unlimited-svg/</id>
+<updated>2026-12-02T08:00:00+00:00</updated>
+<summary>將影像和文字轉換為文字描述的模型。</summary>
 </entry>
 <entry>
-<title>tencent/Hy-MT3-30B-A3B-GGUF</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-tencent-hy-mt3-30b-a3b-gguf/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-tencent-hy-mt3-30b-a3b-gguf/</id>
-<updated>2026-12-01T08:00:00+00:00</updated>
-<summary>騰訊開發的高效翻譯模型。</summary>
+<title>OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-oliviarossi-minimax-h3-sulphur3-10erosmax-singularityv2-triprism-turbofusion/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-oliviarossi-minimax-h3-sulphur3-10erosmax-singularityv2-triprism-turbofusion/</id>
+<updated>2026-12-02T08:00:00+00:00</updated>
+<summary>將影像轉換為影片的模型。</summary>
 </entry>
 <entry>
-<title>XingChen-AGI/Xing4.1-Preview-NVFP4</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-xingchen-agi-xing4-1-preview-nvfp4/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-xingchen-agi-xing4-1-preview-nvfp4/</id>
-<updated>2026-12-01T08:00:00+00:00</updated>
-<summary>Xing4.1 預覽版，支援多語言對話生成。</summary>
+<title>Amazon-FMR/Ergo</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-amazon-fmr-ergo/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-amazon-fmr-ergo/</id>
+<updated>2026-12-02T08:00:00+00:00</updated>
+<summary>用於生成文本的模型，支援對話和程式碼生成。</summary>
 </entry>
 <entry>
-<title>BaaRai/ARTEX</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/</id>
-<updated>2026-12-01T08:00:00+00:00</updated>
-<summary>一個自動化的 AI 滲透測試系統，使用 Golang 和 Next.js 開發。</summary>
+<title>hypit-ai/hypit</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hypit-ai-hypit/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hypit-ai-hypit/</id>
+<updated>2026-12-02T08:00:00+00:00</updated>
+<summary>使用 AI 代理程式克隆病毒影片，自動生成多種變體。</summary>
 </entry>
 <entry>
-<title>mvanhorn/last30days-skill</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mvanhorn-last30days-skill/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mvanhorn-last30days-skill/</id>
-<updated>2026-12-01T08:00:00+00:00</updated>
-<summary>AI 代理技能，研究熱門話題並生成綜合摘要。</summary>
+<title>morluto/rea</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/</id>
+<updated>2026-12-02T08:00:00+00:00</updated>
+<summary>rea 是一個用於逆向工程的工具，支援從應用程式行為到原生二進位碼的分析。</summary>
 </entry>
 <entry>
-<title>kandinskylab/Kandinsky-ImageSR-2.0</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-kandinskylab-kandinsky-imagesr-2-0/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-kandinskylab-kandinsky-imagesr-2-0/</id>
-<updated>2026-12-01T08:00:00+00:00</updated>
-<summary>用於影像超解析的深度學習模型，可將低解析度影像轉換為高解析度。</summary>
+<title>abenzerps/Qwen-Image-2.1-Uncensored-GGUF</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/</id>
+<updated>2026-12-02T08:00:00+00:00</updated>
+<summary>基於 Qwen 的影像生成模型，支援從文本生成影像。</summary>
 </entry>
 </feed>

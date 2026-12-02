@@ -597,7 +597,6 @@ _每日存檔 · 2026-11-20_
 - [rednote-hilab/dots.tts](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-rednote-hilab-dots-tts/) — Hugging Face 示範應用(Space)，關鍵字：語音合成（依標籤自動歸類，詳細看下方原文）
 - [Qdrant/FineWeb-10B](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-qdrant-fineweb-10b/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [hyz317/HairDeck](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-hyz317-hairdeck/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
-- [Renakoni/Voicebox](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/renakoni-voicebox/) — Android 端的離線語音克隆和多語言 TTS 應用。
 - [Xenova/fruit-fly-simulation](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-xenova-fruit-fly-simulation/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [webml-community/semantic-image-field](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-webml-community-semantic-image-field/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [alexturkey/z-image-turbo-pascal-4gb](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/alexturkey-z-image-turbo-pascal-4gb/) — 在低 VRAM 電腦上執行的 Z-Image-Turbo，適用於影像生成。

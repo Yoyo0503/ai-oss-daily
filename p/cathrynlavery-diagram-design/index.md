@@ -2,9 +2,9 @@
 
 提供 38 種編輯圖形型別，適用於 Claude Code、Codex 和 Pi，自包含 HTML 和 SVG，無陰影。
 
-**為何上榜**：近一日新增 732★（現 76,230★）
+**為何上榜**：近一日新增 936★（現 77,166★）
 
 **商用授權**：可商用 — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：76,230
+**Stars**：77,166
 **原始連結**：https://github.com/cathrynlavery/diagram-design

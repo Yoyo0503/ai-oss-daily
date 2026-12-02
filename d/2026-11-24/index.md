@@ -564,7 +564,6 @@ _每日存檔 · 2026-11-24_
 - [HiDream-ai/HiDream-O1-Image-Dev](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-hidream-ai-hidream-o1-image-dev/) — HiDream O1 文生圖線上示範。
 - [waitinghere/MINIMAX-H3-Ref2VA-Revamped](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-waitinghere-minimax-h3-ref2va-revamped/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [arudradey/qwen-image-2.1-uncensored-aio-loras](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-arudradey-qwen-image-2-1-uncensored-aio-loras/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
-- [Renakoni/Voicebox](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/renakoni-voicebox/) — Android 端的離線語音克隆和多語言 TTS 應用。
 - [JaimeMaLangue/JML-fon-speech-v1](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-jaimemalangue-jml-fon-speech-v1/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [simple-world-lab/HiFi-UMI-2K](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-simple-world-lab-hifi-umi-2k/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [HuggingFaceBio/carbon-demo](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-huggingfacebio-carbon-demo/) — HF 生物團隊的 carbon 示範 Space。

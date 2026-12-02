@@ -9,13 +9,13 @@ _每日存檔 · 2026-11-19_
 - [Reson8/Rumble-2-Flash](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-reson8-rumble-2-flash/) — 自動語音識別模型。
 - [briaai/RMBG-3.0](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-briaai-rmbg-3-0/) — 用於移除影像背景的分割模型。
 - [cfahlgren1/slack-moji](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-cfahlgren1-slack-moji/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
-- [Renakoni/Voicebox](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/renakoni-voicebox/) — Android 端的離線語音克隆和多語言 TTS 應用。
 - [LemonFace0309/charles-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lemonface0309-charles-skills/) — Claude Code 和 Codex 的設計和編輯技能。
 - [ritianyu/SplatAnything](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-ritianyu-splatanything/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [Trelis/duplex-pre-training-yodas3-mimi](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-trelis-duplex-pre-training-yodas3-mimi/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [Digitaluz/uzbek-language-corpus](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-digitaluz-uzbek-language-corpus/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [SWE-at-Scale/SWE-at-Scale](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-swe-at-scale-swe-at-scale/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [openpromoter/openpromoter](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/openpromoter-openpromoter/) — 開源的聯盟和推薦程式軟體。
+- [codepawl/rocketbox-avatars-glb](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-codepawl-rocketbox-avatars-glb/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 
 ## 🚀 Star 竄升
 
@@ -431,7 +431,6 @@ _每日存檔 · 2026-11-19_
 - [XDOF/ABC-130k](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-xdof-abc-130k/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [hokindeng/object-permanence](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hokindeng-object-permanence/) — 訓練世界模型中的物體永存性。
 - [pat-jj/harness-1](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-pat-jj-harness-1/) — 用於生成文本的轉換器模型，支援對話和搜尋。
-- [Renakoni/Voicebox](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/renakoni-voicebox/) — Android 端的離線語音克隆和多語言 TTS 應用。
 - [genrobot2025/Gen-HumanWholeBody](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-genrobot2025-gen-humanwholebody/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [ale2348/trading-bot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ale2348-trading-bot/) — 用於Polymarket五分鐘加密貨幣市場的自動化交易機器人。
 - [PaddlePaddle/HPD-Parsing](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-paddlepaddle-hpd-parsing/) — 圖文轉文字模型，支援特徵抽取。

@@ -1,8 +1,8 @@
 # datamllab/LoopTitan
 
-Let all agents explore in one space. Open PyTorch infrastructure for looped mixture-of-experts (MoE) language models, with every study and run a public issue. Code and 17 models of the paper "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?"
+Open research infra for looped mixture-of-experts (MoE), with every study and run as public issue & commits. To see how it works, our phase 1 Tech report "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?" is dev-ed based on this repo.
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：153
+**Stars**：184
 **Source**：https://github.com/datamllab/LoopTitan

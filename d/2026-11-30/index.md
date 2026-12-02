@@ -851,7 +851,6 @@ _每日存檔 · 2026-11-30_
 - [fujc683/cheap-video-api](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/fujc683-cheap-video-api/) — 按秒計費的AI影片模型排名和預算建議。
 - [fujc683/seedance-2-5-flash-camera-movements](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/fujc683-seedance-2-5-flash-camera-movements/) — Seedance 2.5 Flash 的12種攝像頭移動範例。
 - [fujc683/seedance-2-5-flash-api](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/fujc683-seedance-2-5-flash-api/) — Seedance 2.5 Flash API，支援文字轉影片。
-- [Renakoni/Voicebox](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/renakoni-voicebox/) — Android 端的離線語音克隆和多語言 TTS 應用。
 - [fujc683/seedance-2-5-flash-pricing](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/fujc683-seedance-2-5-flash-pricing/) — Seedance 2.5 Flash 的影片生成成本分析。
 - [fujc683/ai-video-api-gateway](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/fujc683-ai-video-api-gateway/) — 一個相容OpenAI的端點，支援多個AI影片生成工具。
 - [CohereLabs/cohere-transcribe-arabic-07-2026](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-coherelabs-cohere-transcribe-arabic-07-2026/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
