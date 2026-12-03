@@ -2,9 +2,9 @@
 
 DeepSeek 應用生態系統，包含多種外掛和工具。
 
-**為何上榜**：近一日新增 1★（現 1,414★）
+**為何上榜**：近一日新增 3★（現 1,417★）
 
 **商用授權**：可商用 — 可商用，CC-BY 類需署名
 
-**Stars**：1,414
+**Stars**：1,417
 **原始連結**：https://github.com/0xsline/awesome-deepseek-harness

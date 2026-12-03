@@ -4,47 +4,47 @@
 <link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/"/>
 <link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/feed.xml" rel="self"/>
 <id>https://cenxialiu7-cloud.github.io/ai-oss-daily/</id>
-<updated>2026-12-02T08:00:00+00:00</updated>
+<updated>2026-12-03T08:00:00+00:00</updated>
 <entry>
-<title>baidu/Unlimited-SVG</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-baidu-unlimited-svg/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-baidu-unlimited-svg/</id>
-<updated>2026-12-02T08:00:00+00:00</updated>
-<summary>將影像和文字轉換為文字描述的模型。</summary>
+<title>Ashmotv/H3-Style-Transfer-LoRA</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ashmotv-h3-style-transfer-lora/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ashmotv-h3-style-transfer-lora/</id>
+<updated>2026-12-03T08:00:00+00:00</updated>
+<summary>將影像轉換為影片的風格轉移模型。</summary>
 </entry>
 <entry>
-<title>OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-oliviarossi-minimax-h3-sulphur3-10erosmax-singularityv2-triprism-turbofusion/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-oliviarossi-minimax-h3-sulphur3-10erosmax-singularityv2-triprism-turbofusion/</id>
-<updated>2026-12-02T08:00:00+00:00</updated>
-<summary>將影像轉換為影片的模型。</summary>
+<title>ccore/Inkling-2-Mini-3D-Coder</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ccore-inkling-2-mini-3d-coder/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ccore-inkling-2-mini-3d-coder/</id>
+<updated>2026-12-03T08:00:00+00:00</updated>
+<summary>根據文字生成3D圖形的程式碼生成器。</summary>
 </entry>
 <entry>
-<title>Amazon-FMR/Ergo</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-amazon-fmr-ergo/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-amazon-fmr-ergo/</id>
-<updated>2026-12-02T08:00:00+00:00</updated>
-<summary>用於生成文本的模型，支援對話和程式碼生成。</summary>
+<title>LumineResearch/Lumine2</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-lumineresearch-lumine2/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-lumineresearch-lumine2/</id>
+<updated>2026-12-03T08:00:00+00:00</updated>
+<summary>將影像和文字轉換為文字的多模態模型。</summary>
 </entry>
 <entry>
-<title>hypit-ai/hypit</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hypit-ai-hypit/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hypit-ai-hypit/</id>
-<updated>2026-12-02T08:00:00+00:00</updated>
-<summary>使用 AI 代理程式克隆病毒影片，自動生成多種變體。</summary>
+<title>elementalsouls/Claude-BugHunter</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/elementalsouls-claude-bughunter/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/elementalsouls-claude-bughunter/</id>
+<updated>2026-12-03T08:00:00+00:00</updated>
+<summary>Claude Code 程式設計技能包：漏洞狩獵和外部紅隊工作</summary>
 </entry>
 <entry>
-<title>morluto/rea</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/</id>
-<updated>2026-12-02T08:00:00+00:00</updated>
-<summary>rea 是一個用於逆向工程的工具，支援從應用程式行為到原生二進位碼的分析。</summary>
+<title>Ebony-Vinyl/dsh-our-free-model</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ebony-vinyl-dsh-our-free-model/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ebony-vinyl-dsh-our-free-model/</id>
+<updated>2026-12-03T08:00:00+00:00</updated>
+<summary>dsh-our-free-model 是一個外掛，讓使用者免費使用前沿模型。</summary>
 </entry>
 <entry>
-<title>abenzerps/Qwen-Image-2.1-Uncensored-GGUF</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/</id>
-<updated>2026-12-02T08:00:00+00:00</updated>
-<summary>基於 Qwen 的影像生成模型，支援從文本生成影像。</summary>
+<title>PrunaAI/P-H3-Image-Comfy</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-prunaai-p-h3-image-comfy/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-prunaai-p-h3-image-comfy/</id>
+<updated>2026-12-03T08:00:00+00:00</updated>
+<summary>使用 ComfyUI 的文本生成影像模型。</summary>
 </entry>
 </feed>

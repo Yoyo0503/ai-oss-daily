@@ -978,7 +978,6 @@ _Daily archive · 2026-07-02_
 - [jmaczan/tiny-vllm](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/jmaczan-tiny-vllm/) — Build your own high performance LLM inference engine in C++ and CUDA - a smaller version of vLLM
 - [VideoZero/skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/videozero-skills/) — A collection of skills for agentic video generation for structured visuals based on MotionCanvas.
 - [fikrikarim/volocal](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/fikrikarim-volocal/) — Fully local voice AI for iOS
-- [artokun/comfyui-mcp](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/artokun-comfyui-mcp/) — Claude Code plugin + MCP server for ComfyUI — 88 tools, 14 AI skills (Flux, WAN, LTX video, Qwen), live graph…
 - [Greenysmac/awesome-davinci-resolve](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/greenysmac-awesome-davinci-resolve/) — A curated list of awesome DaVinci Resolve plugins, tools, and resources. Community-curated by /r/colorists an…
 - [vixhal-baraiya/pageindex-rag](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/vixhal-baraiya-pageindex-rag/) — Vectorless, Reasoning-Based Retrieval-Augmented Generation (RAG)
 - [jdevalk/skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/jdevalk-skills/) — Agent skills for GitHub repos and profiles, WordPress and EmDash plugins, Astro SEO, and content readability.

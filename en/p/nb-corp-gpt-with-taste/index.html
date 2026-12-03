@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NB-Corp/gpt-with-taste — 🧱 AI Foundation Stack — AI OSS Daily</title>
-<meta name="description" content="Make GPT-6.2 (Sol &amp; Astra) speak plain human language and ship tasteful code — standing prompt + runtime Steer hooks for Codex, Cursor, Claude Code, Grok …">
+<meta name="description" content="Open-source prompts &amp; turn reminders that get a straight answer from GPT-6.2 — for Codex CLI, Cursor, Claude Code, Grok Build, Kiki, and 7 more coding too…">
 <link rel="canonical" href="https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/nb-corp-gpt-with-taste/">
 <link rel="alternate" hreflang="zh-Hant" href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nb-corp-gpt-with-taste/">
 <link rel="alternate" hreflang="en" href="https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/nb-corp-gpt-with-taste/">
@@ -14,17 +14,17 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AI OSS Daily">
 <meta property="og:title" content="NB-Corp/gpt-with-taste — 🧱 AI Foundation Stack — AI OSS Daily">
-<meta property="og:description" content="Make GPT-6.2 (Sol &amp; Astra) speak plain human language and ship tasteful code — standing prompt + runtime Steer hooks for Codex, Cursor, Claude Code, Grok …">
+<meta property="og:description" content="Open-source prompts &amp; turn reminders that get a straight answer from GPT-6.2 — for Codex CLI, Cursor, Claude Code, Grok Build, Kiki, and 7 more coding too…">
 <meta property="og:url" content="https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/nb-corp-gpt-with-taste/">
 <meta property="og:image" content="https://cenxialiu7-cloud.github.io/ai-oss-daily/assets/og-default.svg">
 <meta property="og:image:type" content="image/svg+xml">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="NB-Corp/gpt-with-taste — 🧱 AI Foundation Stack — AI OSS Daily">
-<meta name="twitter:description" content="Make GPT-6.2 (Sol &amp; Astra) speak plain human language and ship tasteful code — standing prompt + runtime Steer hooks for Codex, Cursor, Claude Code, Grok …">
+<meta name="twitter:description" content="Open-source prompts &amp; turn reminders that get a straight answer from GPT-6.2 — for Codex CLI, Cursor, Claude Code, Grok Build, Kiki, and 7 more coding too…">
 <meta name="twitter:image" content="https://cenxialiu7-cloud.github.io/ai-oss-daily/assets/og-default.svg">
 <link rel="stylesheet" href="/ai-oss-daily/assets/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "NB-Corp/gpt-with-taste", "description": "Make GPT-6.2 (Sol & Astra) speak plain human language and ship tasteful code — standing prompt + runtime Steer hooks for Codex, Cursor, Claude Code, Grok Build, Kiki & 7 more harnesses.", "url": "https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/nb-corp-gpt-with-taste/", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "sameAs": "https://github.com/NB-Corp/gpt-with-taste", "license": "MIT", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5", "ratingCount": 983, "bestRating": "5", "worstRating": "1"}, "keywords": "agent-harness, agents-md, ai-agents, ai-coding, anti-slop, claude-code, codex, codex-cli, coding-agents, cursor-rules"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "NB-Corp/gpt-with-taste", "description": "Open-source prompts & turn reminders that get a straight answer from GPT-6.2 — for Codex CLI, Cursor, Claude Code, Grok Build, Kiki, and 7 more coding tools.", "url": "https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/nb-corp-gpt-with-taste/", "applicationCategory": "DeveloperApplication", "operatingSystem": "Cross-platform", "sameAs": "https://github.com/NB-Corp/gpt-with-taste", "license": "MIT", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5", "ratingCount": 1070, "bestRating": "5", "worstRating": "1"}, "keywords": "agent-harness, agents-md, ai-agents, ai-coding, anti-slop, claude-code, codex, codex-cli, coding-agents, cursor"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI OSS Daily", "item": "https://cenxialiu7-cloud.github.io/ai-oss-daily/en/"}, {"@type": "ListItem", "position": 2, "name": "🧱 AI Foundation Stack", "item": "https://cenxialiu7-cloud.github.io/ai-oss-daily/en/c/general-ai/"}, {"@type": "ListItem", "position": 3, "name": "📊 Eval / Observability / Safety", "item": "https://cenxialiu7-cloud.github.io/ai-oss-daily/en/c/general-ai/eval-ops/"}, {"@type": "ListItem", "position": 4, "name": "NB-Corp/gpt-with-taste", "item": "https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/nb-corp-gpt-with-taste/"}]}</script>
 </head>
 <body>
@@ -44,10 +44,10 @@
     <a href="/ai-oss-daily/en/c/general-ai/">🧱 AI Foundation Stack</a>
  / <a href="/ai-oss-daily/en/c/general-ai/eval-ops/">📊 Eval / Observability / Safety</a>  </p>
   <h1>NB-Corp/gpt-with-taste</h1>
-<p class="detail-lead">Make GPT-6.2 (Sol &amp; Astra) speak plain human language and ship tasteful code — standing prompt + runtime Steer hooks for Codex, Cursor, Claude Code, Grok Build, Kiki &amp; 7 more harnesses.</p>  <div class="cardmeta" style="margin-top:12px">
+<p class="detail-lead">Open-source prompts &amp; turn reminders that get a straight answer from GPT-6.2 — for Codex CLI, Cursor, Claude Code, Grok Build, Kiki, and 7 more coding tools.</p>  <div class="cardmeta" style="margin-top:12px">
     <span class="badge domain">🧱 AI Foundation Stack</span>
     <span class="badge lic-ok">✓ Commercial OK</span>
-<span class="badge stars">★ 983</span><span class="badge">JavaScript</span>  </div>
+<span class="badge stars">★ 1,070</span><span class="badge">JavaScript</span>  </div>
   <div class="hero-cta">
     <a class="btn primary" href="https://github.com/NB-Corp/gpt-with-taste" rel="noopener" target="_blank">↗ Source</a>
   </div>
@@ -58,7 +58,7 @@
     <h2>Commercial license</h2>
     <div class="kv"><span class="badge lic-ok">✓ Commercial OK</span><span class="badge">MIT</span></div>
 <p style="color:var(--fg-dim)">可商用，通常只需保留著作權聲明/授權條款</p>  </div>
-  <div class="panel"><h2>Topics</h2><div class="chips" style="margin:0"><span class="chip">agent-harness</span><span class="chip">agents-md</span><span class="chip">ai-agents</span><span class="chip">ai-coding</span><span class="chip">anti-slop</span><span class="chip">claude-code</span><span class="chip">codex</span><span class="chip">codex-cli</span><span class="chip">coding-agents</span><span class="chip">cursor-rules</span><span class="chip">developer-tools</span><span class="chip">gpt</span></div></div>
+  <div class="panel"><h2>Topics</h2><div class="chips" style="margin:0"><span class="chip">agent-harness</span><span class="chip">agents-md</span><span class="chip">ai-agents</span><span class="chip">ai-coding</span><span class="chip">anti-slop</span><span class="chip">claude-code</span><span class="chip">codex</span><span class="chip">codex-cli</span><span class="chip">coding-agents</span><span class="chip">cursor</span><span class="chip">cursor-rules</span><span class="chip">developer-tools</span></div></div>
 </section>
 
 <div style="display:flex;justify-content:center"><div class="adslot">

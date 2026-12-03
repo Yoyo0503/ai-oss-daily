@@ -4,5 +4,5 @@ Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch M
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：4,594
+**Stars**：4,993
 **Source**：https://github.com/alesha-pro/llm.asm

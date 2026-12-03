@@ -797,7 +797,6 @@ _每日存檔 · 2026-06-17_
 - [leionion/delta-neutral-grid-optimizer-v3](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/leionion-delta-neutral-grid-optimizer-v3/) — 分析歷史波動率，為橫盤市場生成最佳網格交易設定。
 - [jmaczan/tiny-vllm](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jmaczan-tiny-vllm/) — 使用C++和CUDA構建的小型高效能LLM推理引擎。
 - [keysersoose/claude-agent-builder](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/keysersoose-claude-agent-builder/) — 從自然語言構建生產級 AI 機器人，自動化工作流程和技能配置。
-- [artokun/comfyui-mcp](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/artokun-comfyui-mcp/) — ComfyUI 的 Claude Code 外掛及伺服器，提供圖形編輯、生成影像和影片等功能。
 - [leionion/ai-trading-journal-audit-tool](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/leionion-ai-trading-journal-audit-tool/) — 分析交易日誌，識別心理錯誤並計算損失金額。
 - [leionion/liquidation-cluster-signal-scraper](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/leionion-liquidation-cluster-signal-scraper/) — 監控市場資料，預警短壓或長壓即將發生的交易機器人。
 - [maxmelichov/BlueTTS](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/maxmelichov-bluetts/) — 快速開源文字轉語音模型。
