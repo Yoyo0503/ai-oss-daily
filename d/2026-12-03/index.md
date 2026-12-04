@@ -506,7 +506,6 @@ _每日存檔 · 2026-12-03_
 - [INK-Q/agy-fast](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ink-q-agy-fast/) — 非侵入式Google Antigravity加速器外掛，減少LLM轉換次數和代幣配額。
 - [nvidia/Cosmos3-Edge](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-nvidia-cosmos3-edge/) — Cosmos3-Edge 是NVIDIA開發的一個基於diffusers的模型。
 - [badtheorylabs/BTL-3](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-badtheorylabs-btl-3/) — BTL-3 是一個使用 PEFT 技術的文本生成模型，適用於程式設計、推理和工具使用的 AI 代理。
-- [google/cellgemma-e4b](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-google-cellgemma-e4b/) — 基於轉換器的生物學模型，用於單細胞轉錄組學分析。
 - [dickoyudha-netizen/adobe-firefly-image-creator](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dickoyudha-netizen-adobe-firefly-image-creator/) — 使用 Adobe Firefly 生成影像，根據文字提示建立影像。
 - [cfahlgren1/pixel-search](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-cfahlgren1-pixel-search/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [andrewngcanton-gif/MCP-SuperAssistant-G](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/andrewngcanton-gif-mcp-superassistant-g/) — 將Gemini Web轉換為本地程式碼代理。
@@ -1110,7 +1109,6 @@ _每日存檔 · 2026-12-03_
 - [nvidia/Nemotron-Pretraining-Code-v3](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-nvidia-nemotron-pretraining-code-v3/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [jjjjoooonnnjo/wan22fp8daaotipreview](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-jjjjoooonnnjo-wan22fp8daaotipreview/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [nvidia/simready-assets](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-nvidia-simready-assets/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
-- [AllSpark-Research/GameAtlas](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-allspark-research-gameatlas/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [ajibawa-2023/Shell-Code-Large](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-ajibawa-2023-shell-code-large/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [nvidia/Nemotron-RL-Agentic-Terminal-Pivot-v1](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-nvidia-nemotron-rl-agentic-terminal-pivot-v1/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [animtex/AIMoCap](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-animtex-aimocap/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）

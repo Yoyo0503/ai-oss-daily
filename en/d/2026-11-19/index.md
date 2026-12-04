@@ -890,7 +890,7 @@ _Daily archive · 2026-11-19_
 - [prashant-AI-ML/Wan-2.2-pro-Superb](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-prashant-ai-ml-wan-2-2-pro-superb/) — · gradio, mcp-server, region:us
 - [QuixiAI/QuixiMath-1B](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-quixiai-quiximath-1b/) — · task_categories:text-generation, task_ids:language-modeling, language:en
 - [hugging-apps/sbgrid-storyboard](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-hugging-apps-sbgrid-storyboard/) — · gradio, region:us
-- [Vibha-Ramprakash/claude-video-effects](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/vibha-ramprakash-claude-video-effects/) — 51 free video effects for Claude Code: drop in a talking-head clip, type /effects orbit. Face tracking, behin…
+- [Vibha-Ramprakash/claude-video-effects](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/vibha-ramprakash-claude-video-effects/) — 56 free video effects for Claude Code: drop in a talking-head clip, type /effects orbit. Face tracking, behin…
 - [gxl-ai/paperclip-half-life](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-gxl-ai-paperclip-half-life/) — · language:en, size_categories:10K<n<100K, format:csv
 - [greghavens/kimi-k3-coding-and-debugging-traces](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-greghavens-kimi-k3-coding-and-debugging-traces/) — · task_categories:text-generation, annotations_creators:machine-generated, language:en
 - [hugging-apps/krea2-turbo-sda-demo](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-hugging-apps-krea2-turbo-sda-demo/) — · gradio, region:us
@@ -1611,7 +1611,7 @@ _Daily archive · 2026-11-19_
 - [KeyID-AI/agent-kit](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/keyid-ai-agent-kit/) — Give Claude/Cursor email powers. 27 MCP tools — inbox, send, reply, contacts, search. Free, no signup.
 - [lmsys/lmsys-chat-1m](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-lmsys-lmsys-chat-1m/) — · size_categories:1M<n<10M, format:parquet, modality:text
 - [Phosphenq/bodkin](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/phosphenq-bodkin/) — the sniper terminal for pons v2 on Robinhood Chain. local, open, non-custodial, dry run by default
-- [virgiliojr94/book-to-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/virgiliojr94-book-to-skill/) — Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.
+- [virgiliojr94/book-to-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/virgiliojr94-book-to-skill/) — Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowl…
 - [alchaincyf/nuwa-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/alchaincyf-nuwa-skill/) — 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.
 - [KKKKhazix/sun-style-writing](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/kkkkhazix-sun-style-writing/) — 从孙割19年白月光的痛彻心扉中蒸馏出来的无上心法
 - [ruc-datalab/EvoOntology](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/ruc-datalab-evoontology/) — EvoOntology: A Self-Evolving Ontology Layer for Data Agents ⚙️ EvoOntology插件为Claude Code/Codex 建立&进化本体层
@@ -2220,7 +2220,7 @@ _Daily archive · 2026-11-19_
 - [ai-boost/awesome-harness-engineering](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/ai-boost-awesome-harness-engineering/) — Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observabilit…
 - [yuxino/Kiri](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/yuxino-kiri/) — 截图、录屏和文字识别工具，支持 macOS、Windows、Linux。Screenshots, screen recording, and OCR for macOS, Windows, and Linux.
 - [gracezhao1997/Awesome-Video-World-Models-with-AR-Diffusion](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/gracezhao1997-awesome-video-world-models-with-ar-diffusion/) — A Curated List of Awesome Video World Models with AR Diffusion: Covering Algorithms, Applications, and Infras…
-- [dcc123456/browser-copilot](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dcc123456-browser-copilot/) — AI side-panel assistant for Chrome. Reads the active page and acts on it with your approval — click, type, sw…
+- [dcc123456/browser-copilot](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dcc123456-browser-copilot/) — AI side-panel assistant for Chrome. Record any browser task once, then replay it as a reusable workflow — ope…
 - [muxuuu/serenity-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/muxuuu-serenity-skill/) — Serenity-inspired Agent Skill for supply-chain bottleneck stock research
 - [Zen4-bit/Proxima](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/zen4-bit-proxima/) — Multi-AI MCP Server - Connect ChatGPT, Claude, Gemini & Perplexity to your coding tools without any API
 - [VectifyAI/OpenKB](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/vectifyai-openkb/) — OpenKB: Open LLM Knowledge Base

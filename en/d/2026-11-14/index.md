@@ -750,7 +750,7 @@ _Daily archive · 2026-11-14_
 - [datapointai/text-to-speech-human-preferences-315k](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-datapointai-text-to-speech-human-preferences-315k/) — · task_categories:text-to-speech, task_categories:reinforcement-learning, language:en
 - [victor/Qwen3.8-Flash-Next-free-endpoint](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-victor-qwen3-8-flash-next-free-endpoint/) — · static, region:us
 - [HelenPeng/ExeWorldBench](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-helenpeng-exeworldbench/) — · task_categories:text-generation, task_categories:image-text-to-text, language:en
-- [Vibha-Ramprakash/claude-video-effects](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/vibha-ramprakash-claude-video-effects/) — 51 free video effects for Claude Code: drop in a talking-head clip, type /effects orbit. Face tracking, behin…
+- [Vibha-Ramprakash/claude-video-effects](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/vibha-ramprakash-claude-video-effects/) — 56 free video effects for Claude Code: drop in a talking-head clip, type /effects orbit. Face tracking, behin…
 - [CohereLabs/cohere-transcribe-arabic-07-2026](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-coherelabs-cohere-transcribe-arabic-07-2026/) — · gradio, region:us
 - [Lubi153/Pro-Realism-Edit-Studio-v.17](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-lubi153-pro-realism-edit-studio-v-17/) — · gradio, region:us
 - [nvidia/Nemotron-Personas-Belgium](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-nvidia-nemotron-personas-belgium/) — · task_categories:text-generation, language:nl, language:fr
@@ -1545,7 +1545,7 @@ _Daily archive · 2026-11-14_
 - [lmsys/lmsys-chat-1m](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-lmsys-lmsys-chat-1m/) — · size_categories:1M<n<10M, format:parquet, modality:text
 - [Phosphenq/bodkin](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/phosphenq-bodkin/) — the sniper terminal for pons v2 on Robinhood Chain. local, open, non-custodial, dry run by default
 - [alchaincyf/nuwa-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/alchaincyf-nuwa-skill/) — 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.
-- [virgiliojr94/book-to-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/virgiliojr94-book-to-skill/) — Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.
+- [virgiliojr94/book-to-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/virgiliojr94-book-to-skill/) — Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowl…
 - [KKKKhazix/sun-style-writing](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/kkkkhazix-sun-style-writing/) — 从孙割19年白月光的痛彻心扉中蒸馏出来的无上心法
 - [lifeidle/comfyui-5090-laptop-24gb-minimax-h3-qwen-image-wan2.2](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/lifeidle-comfyui-5090-laptop-24gb-minimax-h3-qwen-image-wan2-2/) — RTX 5090 Laptop (24GB) + ComfyUI: 12 model lines / 21 measured configs — MiniMax H3, Wan 2.2, Qwen-Image 2512…
 - [monid-ai/monid](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/monid-ai-monid/) — Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8

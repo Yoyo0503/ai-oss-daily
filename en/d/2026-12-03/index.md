@@ -15,7 +15,7 @@ _Daily archive · 2026-12-03_
 - [LumineResearch/Lumine2-data](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-lumineresearch-lumine2-data/) — · language:zh, license:cc-by-4.0, size_categories:1K<n<10K
 - [HikariDawn/CodecOPSD-H3-Ref2VA](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-hikaridawn-codecopsd-h3-ref2va/) — · gradio, region:us
 - [JorThunderyggdrasil/bahrain-flip-rpocket-team-finder](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/jorthunderyggdrasil-bahrain-flip-rpocket-team-finder/) — Finds underpriced used electronics in Bahrain, checks the numbers, and sends promising deals to Telegram.
-- [LiquidAI/audio-fc](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-liquidai-audio-fc/) — · language:en, license:cc-by-4.0, size_categories:1K<n<10K
+- [LiquidAI/audio-fc](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-liquidai-audio-fc/) — · benchmark:official, benchmark:eval-yaml, language:en
 
 ## 🚀 Climbing
 
@@ -506,7 +506,6 @@ _Daily archive · 2026-12-03_
 - [INK-Q/agy-fast](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/ink-q-agy-fast/) — Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token qu…
 - [nvidia/Cosmos3-Edge](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-nvidia-cosmos3-edge/) — · cosmos, diffusers, safetensors
 - [badtheorylabs/BTL-3](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-badtheorylabs-btl-3/) — text-generation · peft, safetensors, agent
-- [google/cellgemma-e4b](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-google-cellgemma-e4b/) — text-generation · transformers, safetensors, gemma4_text
 - [dickoyudha-netizen/adobe-firefly-image-creator](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dickoyudha-netizen-adobe-firefly-image-creator/) — Generate images from text prompts with Adobe Firefly Image Creator.
 - [cfahlgren1/pixel-search](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-cfahlgren1-pixel-search/) — · static, region:us
 - [andrewngcanton-gif/MCP-SuperAssistant-G](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/andrewngcanton-gif-mcp-superassistant-g/) — Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands…
@@ -857,7 +856,7 @@ _Daily archive · 2026-12-03_
 - [codepawl/objaverse-clean-glb](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-codepawl-objaverse-clean-glb/) — · license:cc-by-4.0, size_categories:1K<n<10K, format:parquet
 - [hugging-apps/kroma-krea2-lora-demo](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-hugging-apps-kroma-krea2-lora-demo/) — · gradio, mcp-server, region:us
 - [openai-community/gpt2](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-openai-community-gpt2/) — text-generation · transformers, pytorch, tf
-- [LiquidAI/audio-fc](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-liquidai-audio-fc/) — · language:en, license:cc-by-4.0, size_categories:1K<n<10K
+- [LiquidAI/audio-fc](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-liquidai-audio-fc/) — · benchmark:official, benchmark:eval-yaml, language:en
 - [qybaihe/bla](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/qybaihe-bla/) — 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron…
 - [biglam/europeana_newspapers_images](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-biglam-europeana-newspapers-images/) — · task_categories:image-to-text, multilinguality:multilingual, source_datasets:biglam/europeana_newspapers
 - [LightningEstimate/Cyberlink-Powerdirector](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/lightningestimate-cyberlink-powerdirector/) — 未提供描述。
@@ -1110,7 +1109,6 @@ _Daily archive · 2026-12-03_
 - [nvidia/Nemotron-Pretraining-Code-v3](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-nvidia-nemotron-pretraining-code-v3/) — · task_categories:text-generation, language:code, license:cc-by-4.0
 - [jjjjoooonnnjo/wan22fp8daaotipreview](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-jjjjoooonnnjo-wan22fp8daaotipreview/) — · gradio, mcp-server, region:us
 - [nvidia/simready-assets](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-nvidia-simready-assets/) — · license:cc-by-4.0, region:us, simready
-- [AllSpark-Research/GameAtlas](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-allspark-research-gameatlas/) — · benchmark:official, benchmark:eval-yaml, language:en
 - [ajibawa-2023/Shell-Code-Large](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-ajibawa-2023-shell-code-large/) — · task_categories:text-generation, language:en, license:mit
 - [nvidia/Nemotron-RL-Agentic-Terminal-Pivot-v1](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-nvidia-nemotron-rl-agentic-terminal-pivot-v1/) — · task_categories:text-generation, language:en, license:cc-by-4.0
 - [animtex/AIMoCap](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-animtex-aimocap/) — · docker, 3d animation, 3d modeling
@@ -1218,7 +1216,7 @@ _Daily archive · 2026-12-03_
 - [Pluviobyte/saas-growth-agents](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/pluviobyte-saas-growth-agents/) — Hand your SaaS growth chores to an agent: new-term radar, keyword-to-site discovery, competitor backlinks, di…
 - [BoatswainValve94/1min-ai-download](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/boatswainvalve94-1min-ai-download/) — 1min.AI — Business SaaS listing. Visit link via SOFTGIT. Third-party; rights belong to original authors.
 - [eight-acres-lab/skillplus](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/eight-acres-lab-skillplus/) — A compilable skill package standard for reliable content-generation agents.
-- [Vibha-Ramprakash/claude-video-effects](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/vibha-ramprakash-claude-video-effects/) — 51 free video effects for Claude Code: drop in a talking-head clip, type /effects orbit. Face tracking, behin…
+- [Vibha-Ramprakash/claude-video-effects](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/vibha-ramprakash-claude-video-effects/) — 56 free video effects for Claude Code: drop in a talking-head clip, type /effects orbit. Face tracking, behin…
 - [MaterialZone/ai-avatars-synthesia-heygen-d-id](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/materialzone-ai-avatars-synthesia-heygen-d-id/) — AI Avatars — heygen, d-id, ai avatar, ai video avatar.
 - [suvadityamuk/3d-representations-guide](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-suvadityamuk-3d-representations-guide/) — · static, 3d, visualization
 - [AcademiaSD/AcademiaSD_LoRAlab-TrainerStudio](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/academiasd-academiasd-loralab-trainerstudio/) — Train LoRAs for Qwen-Image 2.1, FLUX.2 Klein 9B, Krea 2, Z-Image, Ideogram 4, Anima, SDXL (Pony, Illustrious,…
@@ -1710,7 +1708,7 @@ _Daily archive · 2026-12-03_
 - [rajpurkar/squad](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-rajpurkar-squad/) — · task_categories:question-answering, task_ids:extractive-qa, annotations_creators:crowdsourced
 - [Carasibana/ComfyUI-H3-FaceRefine](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/carasibana-comfyui-h3-facerefine/) — Refine and improve the quality of small faces in MiniMax H3 video. Per-frame face tracking, crop, refine with…
 - [blader/humanizer](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/blader-humanizer/) — Agent skill that removes signs of AI-generated writing from text
-- [AhmadHassan-BTed/Jantt](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/ahmadhassan-bted-jantt/) — Create interactive Gantt charts with AI : no code required, free forever. Built-in BYOK AI Copilot (10 provid…
+- [AhmadHassan-BTed/Jantt](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/ahmadhassan-bted-jantt/) — Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, d…
 - [armand0e/Fable-5-Chat](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-armand0e-fable-5-chat/) — · task_categories:text-generation, language:en, size_categories:n<1K
 - [michaelxu688/ai-trading-signals-engine](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/michaelxu688-ai-trading-signals-engine/) — 🚀 **AI Profit Sniper** – An automated algorithmic market scanner & signal indicator engine designed to elimin…
 - [PkLavc/Autotrader](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/pklavc-autotrader/) — Autonomous AI trading system powered by Kronos. Forecasts markets, builds portfolios and paper-trades automat…
@@ -1780,7 +1778,7 @@ _Daily archive · 2026-12-03_
 - [lmsys/lmsys-chat-1m](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-lmsys-lmsys-chat-1m/) — · size_categories:1M<n<10M, format:parquet, modality:text
 - [Phosphenq/bodkin](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/phosphenq-bodkin/) — the sniper terminal for pons v2 on Robinhood Chain. local, open, non-custodial, dry run by default
 - [alchaincyf/nuwa-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/alchaincyf-nuwa-skill/) — 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.
-- [virgiliojr94/book-to-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/virgiliojr94-book-to-skill/) — Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.
+- [virgiliojr94/book-to-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/virgiliojr94-book-to-skill/) — Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowl…
 - [KKKKhazix/sun-style-writing](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/kkkkhazix-sun-style-writing/) — 从孙割19年白月光的痛彻心扉中蒸馏出来的无上心法
 - [Yuuyuko-uu/dsh-tts-bridge](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/yuuyuko-uu-dsh-tts-bridge/) — DSH 朗读桥：会话里的话自动交给 DeepSeek 网页端朗读，声音从你自己的电脑里出来
 - [surya-koritala/Glyd](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/surya-koritala-glyd/) — Lossless AI compression: 33% less GPU memory, bit for bit.
@@ -2780,7 +2778,7 @@ _Daily archive · 2026-12-03_
 - [kadevin/ilab-conjure](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/kadevin-ilab-conjure/) — 面向 GPT-image-2 的 AI 图片生成 WebUI 工作台，支持 Codex Responses 与 OpenAI 兼容 API 接入，内置公用图库、多类型 Chip 快捷引用、提示词模板、多任务并发和本地队…
 - [Bomx/distribb-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/bomx-distribb-skill/) — Distribb CLI, Claude, Codex, Hermes, OpenClaw skill for AI-powered SEO. Write content with your own AI, publi…
 - [vstorm-co/agenticos](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/vstorm-co-agenticos/) — Open-source, self-hosted AI agent platform for your company's AI teammates. Build, run and govern agents on y…
-- [dcc123456/browser-copilot](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dcc123456-browser-copilot/) — AI side-panel assistant for Chrome. Reads the active page and acts on it with your approval — click, type, sw…
+- [dcc123456/browser-copilot](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dcc123456-browser-copilot/) — AI side-panel assistant for Chrome. Record any browser task once, then replay it as a reusable workflow — ope…
 - [pineforge-4pass/pineforge-engine](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/pineforge-4pass-pineforge-engine/) — Deterministic PineScript v6 backtest runtime. Validated trade-for-trade against TradingView: 309/311 strict o…
 - [Valen-Team/Roller](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/valen-team-roller/) — Turn agent runs into training data. Roller rolls out Claude Code, Codex, OpenClaw and four other Harnesses in…
 - [shuxiachai/academic-commercialization-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/shuxiachai-academic-commercialization-agent/) — AI multi-agent tool that turns research papers into cited commercialization and tech-transfer assessments: TR…

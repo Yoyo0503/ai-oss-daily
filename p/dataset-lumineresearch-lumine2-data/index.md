@@ -2,7 +2,7 @@
 
 Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 
-**為何上榜**：HF trending 15 · 73 likes · 1,549 下載
+**為何上榜**：HF trending 18 · 116 likes · 7,829 下載
 
 **商用授權**：可商用 — 可商用，CC-BY 類需署名
 

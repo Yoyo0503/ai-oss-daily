@@ -2,7 +2,7 @@
 
 > 每天精選 AI / LLM 開源情報，附繁中說明、為何上榜與商用授權判讀。
 
-每日更新的 AI/LLM 開源情報。最後更新 2026-12-03 09:06 CST。每頁皆有同址 index.md 乾淨 Markdown 版，歡迎引用。
+每日更新的 AI/LLM 開源情報。最後更新 2026-12-04 09:05 CST。每頁皆有同址 index.md 乾淨 Markdown 版，歡迎引用。
 
 ## 分類中樞 Categories
 - [🔌 MCP 伺服器](https://cenxialiu7-cloud.github.io/ai-oss-daily/c/mcp/)
@@ -13,6 +13,7 @@
 - [🧱 AI 基礎堆疊](https://cenxialiu7-cloud.github.io/ai-oss-daily/c/general-ai/)
 
 ## 最新每日存檔 Daily
+- [2026-12-04](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-04/)
 - [2026-12-03](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-03/)
 - [2026-12-02](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-02/)
 - [2026-12-01](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-01/)
@@ -26,15 +27,14 @@
 - [2026-11-23](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-23/)
 - [2026-11-21](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-21/)
 - [2026-11-20](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-20/)
-- [2026-11-19](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-19/)
 
 ## 今日精選 Today's picks
-- [Ashmotv/H3-Style-Transfer-LoRA](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ashmotv-h3-style-transfer-lora/)
-- [ccore/Inkling-2-Mini-3D-Coder](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ccore-inkling-2-mini-3d-coder/)
-- [LumineResearch/Lumine2](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-lumineresearch-lumine2/)
-- [elementalsouls/Claude-BugHunter](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/elementalsouls-claude-bughunter/)
-- [Ebony-Vinyl/dsh-our-free-model](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ebony-vinyl-dsh-our-free-model/)
-- [PrunaAI/P-H3-Image-Comfy](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-prunaai-p-h3-image-comfy/)
+- [google/medgemma-2-26B-A4B-it](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-google-medgemma-2-26b-a4b-it/)
+- [PramaLLC/BEN3](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-pramallc-ben3/)
+- [MinimaLabs/KLM-1.6-Chat](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-minimalabs-klm-1-6-chat/)
+- [BaaRai/ARTEX](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/)
+- [DietrichGebert/ponytail](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dietrichgebert-ponytail/)
+- [kandinskylab/Kandinsky-ImageSR-2.0](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-kandinskylab-kandinsky-imagesr-2-0/)
 
 ## AI 組合企劃 Build ideas
 - [AI 短影音工廠（批量產內容 → 流量變現）](https://cenxialiu7-cloud.github.io/ai-oss-daily/proposals/P001/)
