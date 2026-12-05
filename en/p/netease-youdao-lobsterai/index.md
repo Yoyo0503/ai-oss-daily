@@ -4,5 +4,5 @@ Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — 
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：6,240
+**Stars**：6,246
 **Source**：https://github.com/netease-youdao/LobsterAI

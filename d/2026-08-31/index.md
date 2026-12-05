@@ -1645,7 +1645,6 @@ _每日存檔 · 2026-08-31_
 - [AgriQuantAI/AgriQuant-AI](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/agriquantai-agriquant-ai/) — 使用Claude Sonnet和衛星資料預測農產品期貨價格變動的AI系統。
 - [Xquik-dev/x-twitter-scraper](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/xquik-dev-x-twitter-scraper/) — Twitter 爬蟲 API skill：推文搜尋、進階搜尋、個人檔案、追蹤者。
 - [68110923/xunlongjue_doc](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/68110923-xunlongjue-doc/) — A股一進二競價打板量化系統，提供首板掃描、競價評分和個股預測。
-- [znyupup/ai-video-editing-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/znyupup-ai-video-editing-skill/) — AI自動化Vlog剪輯技能，輸入原始影片，獲得成品。
 - [nick7nlp/Awesome-LLM-On-Policy-Distillation](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nick7nlp-awesome-llm-on-policy-distillation/) — 整理大型語言模型在策略蒸餾方面的論文與資源。
 - [lhfer/image-fingerprint-remover](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lhfer-image-fingerprint-remover/) — image-fingerprint-remover 是一個用於移除影像中 EXIF、GPS、AI 水印等資訊的工具。
 - [JuliusBrussee/cavegemma](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/juliusbrussee-cavegemma/) — 將Gemma 4模型微調為原始人風格的語音。

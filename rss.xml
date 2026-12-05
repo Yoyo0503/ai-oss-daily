@@ -6,48 +6,48 @@
 <atom:link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/rss.xml" rel="self" type="application/rss+xml"/>
 <description>每天精選 AI / LLM 開源情報，附繁中說明、為何上榜與商用授權判讀。</description>
 <language>zh-Hant</language>
-<lastBuildDate>04 Dec 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>05 Dec 2026 08:00:00 +0000</lastBuildDate>
 <item>
-<title>google/medgemma-2-26B-A4B-it</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-google-medgemma-2-26b-a4b-it/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-google-medgemma-2-26b-a4b-it/</guid>
-<pubDate>04 Dec 2026 08:00:00 +0000</pubDate>
-<description>圖文轉文字模型，支援對話功能。</description>
+<title>Qwen/Qwen4-35B-A3B</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-qwen-qwen4-35b-a3b/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-qwen-qwen4-35b-a3b/</guid>
+<pubDate>05 Dec 2026 08:00:00 +0000</pubDate>
+<description>影像文字轉文字模型，支援多模態任務。</description>
 </item>
 <item>
-<title>PramaLLC/BEN3</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-pramallc-ben3/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-pramallc-ben3/</guid>
-<pubDate>04 Dec 2026 08:00:00 +0000</pubDate>
-<description>用於背景移除和影像分割的模型。</description>
+<title>black-forest-labs/flung-8b</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-black-forest-labs-flung-8b/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-black-forest-labs-flung-8b/</guid>
+<pubDate>05 Dec 2026 08:00:00 +0000</pubDate>
+<description>文字生成模型，支援對話和語言流。</description>
 </item>
 <item>
-<title>MinimaLabs/KLM-1.6-Chat</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-minimalabs-klm-1-6-chat/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-minimalabs-klm-1-6-chat/</guid>
-<pubDate>04 Dec 2026 08:00:00 +0000</pubDate>
-<description>小型對話式文本生成模型。</description>
+<title>Spymcconnector/hyperframes-studio-plus</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/spymcconnector-hyperframes-studio-plus/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/spymcconnector-hyperframes-studio-plus/</guid>
+<pubDate>05 Dec 2026 08:00:00 +0000</pubDate>
+<description>社群分支的 HyperFrames，開源 AI 影片編輯器。</description>
 </item>
 <item>
-<title>BaaRai/ARTEX</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/</guid>
-<pubDate>04 Dec 2026 08:00:00 +0000</pubDate>
-<description>一個自動化的 AI 滲透測試系統，使用 Golang 和 Next.js 開發。</description>
+<title>morluto/rea</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/</guid>
+<pubDate>05 Dec 2026 08:00:00 +0000</pubDate>
+<description>rea 是一個用於逆向工程的工具，支援從應用程式行為到原生二進位碼的分析。</description>
 </item>
 <item>
-<title>DietrichGebert/ponytail</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dietrichgebert-ponytail/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dietrichgebert-ponytail/</guid>
-<pubDate>04 Dec 2026 08:00:00 +0000</pubDate>
-<description>讓AI代理程式以懶惰開發者的思維方式運作，減少程式碼編寫。</description>
+<title>ccch1mneyyy/dsh-Go</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ccch1mneyyy-dsh-go/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ccch1mneyyy-dsh-go/</guid>
+<pubDate>05 Dec 2026 08:00:00 +0000</pubDate>
+<description>DeepSeek手機應用，可在手機上執行並遙控電腦。</description>
 </item>
 <item>
-<title>kandinskylab/Kandinsky-ImageSR-2.0</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-kandinskylab-kandinsky-imagesr-2-0/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-kandinskylab-kandinsky-imagesr-2-0/</guid>
-<pubDate>04 Dec 2026 08:00:00 +0000</pubDate>
-<description>用於影像超解析的深度學習模型，可將低解析度影像轉換為高解析度。</description>
+<title>abenzerps/Qwen-Image-2.1-Uncensored-GGUF</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/</guid>
+<pubDate>05 Dec 2026 08:00:00 +0000</pubDate>
+<description>基於 Qwen 的影像生成模型，支援從文本生成影像。</description>
 </item>
 </channel>
 </rss>

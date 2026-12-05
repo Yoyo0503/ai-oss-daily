@@ -4,5 +4,5 @@ CodeAgent is an open-source coding agent that lives in your terminal. It underst
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：1,012
+**Stars**：1,014
 **Source**：https://github.com/Harvil1/codeAgent

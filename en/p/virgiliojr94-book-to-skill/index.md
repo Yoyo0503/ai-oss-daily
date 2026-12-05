@@ -4,5 +4,5 @@ Turn books and documents into structured, on-demand Agent Skills — ready to st
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：39,645
+**Stars**：39,700
 **Source**：https://github.com/virgiliojr94/book-to-skill
