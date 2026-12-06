@@ -31,8 +31,8 @@
 - [gaia-benchmark/GAIA](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-gaia-benchmark-gaia/) — · language:en, size_categories:n<1K, format:parquet
 - [MadsLorentzen/ai-job-search](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/madslorentzen-ai-job-search/) — The job search that runs on your machine. AI job application framework built on Claude Code: evaluate posting…
 - [Necent/llm-jailbreak-prompt-injection-dataset](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-necent-llm-jailbreak-prompt-injection-dataset/) — · task_categories:text-classification, language:en, language:zh
-- [xinxuxin/keystone-bench](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/xinxuxin-keystone-bench/) — A clinical decision-evidence benchmark: pull the one fact an answer rests on, and see whether the assistant's…
 - [ibm-research/ScarfBench](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-ibm-research-scarfbench/) — · task_categories:text-generation, arxiv:2605.06754, region:us
+- [xinxuxin/keystone-bench](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/xinxuxin-keystone-bench/) — A clinical decision-evidence benchmark: pull the one fact an answer rests on, and see whether the assistant's…
 - [ytu-ce-cosmos/Turkish-Speech-Benchmark](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-ytu-ce-cosmos-turkish-speech-benchmark/) — · docker, region:us
 - [bosonai/Higgs-Multilingual-Eval](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-bosonai-higgs-multilingual-eval/) — · task_categories:text-to-speech, language:af, language:am
 - [MME-Benchmarks/Video-MME-v2](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/mme-benchmarks-video-mme-v2/) — Video-MME-v2: Towards the Next Stage in Benchmarks for Comprehensive Video Understanding

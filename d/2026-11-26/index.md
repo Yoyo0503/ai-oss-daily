@@ -258,7 +258,6 @@ _每日存檔 · 2026-11-26_
 - [LiquidAI/LFM2.5-24B-A2B](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-liquidai-lfm2-5-24b-a2b/) — 生成文本的模型，適用於邊緣計算。
 - [Viggle/Viggle-Remake](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-viggle-viggle-remake/) — 用 minimax-h3 和 gguf 格式進行影片編輯，支援角色替換。
 - [pablodawson/MiniMax-H3-360-Orbit-LoRA](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-pablodawson-minimax-h3-360-orbit-lora/) — 將影像和文字轉換為360度視角的影片。
-- [SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-sc117-qwen3-8-flash-next-gsq-rco-abliterated-gguf/) — Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF 是一個將影像和文字轉換成文字的模型。
 - [bookwjitchieni1986/blender-ai-mcp-addon](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/bookwjitchieni1986-blender-ai-mcp-addon/) — Blender的AI助手外掛，支援多種AI對話和工作流程。
 - [strata-engine/Inkling-2-Mini-Strata](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-strata-engine-inkling-2-mini-strata/) — 將影像和文字轉換為文字的AI模型。
 - [Lakonik/pi-H3](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-lakonik-pi-h3/) — 圖文轉影片模型，支援diffusers和flow-matching。

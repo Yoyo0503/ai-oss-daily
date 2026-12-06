@@ -4,5 +4,5 @@
 
 **Commercial license**：Commercial OK — 可商用，CC-BY 類需署名
 
-**Stars**：440
+**Stars**：454
 **Source**：https://github.com/apimodels/muse-video-prompts

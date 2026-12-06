@@ -2,7 +2,7 @@
 
 > 每天精選 AI / LLM 開源情報，附繁中說明、為何上榜與商用授權判讀。
 
-每日更新的 AI/LLM 開源情報。最後更新 2026-12-05 09:52 CST。每頁皆有同址 index.md 乾淨 Markdown 版，歡迎引用。
+每日更新的 AI/LLM 開源情報。最後更新 2026-12-06 13:27 CST。每頁皆有同址 index.md 乾淨 Markdown 版，歡迎引用。
 
 ## 分類中樞 Categories
 - [🔌 MCP 伺服器](https://cenxialiu7-cloud.github.io/ai-oss-daily/c/mcp/)
@@ -13,6 +13,7 @@
 - [🧱 AI 基礎堆疊](https://cenxialiu7-cloud.github.io/ai-oss-daily/c/general-ai/)
 
 ## 最新每日存檔 Daily
+- [2026-12-06](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-06/)
 - [2026-12-05](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-05/)
 - [2026-12-04](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-04/)
 - [2026-12-03](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-03/)
@@ -26,15 +27,14 @@
 - [2026-11-25](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-25/)
 - [2026-11-24](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-24/)
 - [2026-11-23](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-23/)
-- [2026-11-21](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-21/)
 
 ## 今日精選 Today's picks
-- [Qwen/Qwen4-35B-A3B](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-qwen-qwen4-35b-a3b/)
-- [black-forest-labs/flung-8b](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-black-forest-labs-flung-8b/)
-- [Spymcconnector/hyperframes-studio-plus](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/spymcconnector-hyperframes-studio-plus/)
-- [morluto/rea](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/)
-- [ccch1mneyyy/dsh-Go](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ccch1mneyyy-dsh-go/)
-- [abenzerps/Qwen-Image-2.1-Uncensored-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/)
+- [strata-engine/Qwen4-35B-A3B-Strata](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-strata-engine-qwen4-35b-a3b-strata/)
+- [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-sc117-qwen4-35b-a3b-abliterated-ud-gguf/)
+- [sliderforthewin/Looped-Qwen4-35B-A3B](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-sliderforthewin-looped-qwen4-35b-a3b/)
+- [elementalsouls/Claude-BugHunter](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/elementalsouls-claude-bughunter/)
+- [Ebony-Vinyl/dsh-our-free-model](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ebony-vinyl-dsh-our-free-model/)
+- [PrunaAI/P-H3-Image-Comfy](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-prunaai-p-h3-image-comfy/)
 
 ## AI 組合企劃 Build ideas
 - [AI 短影音工廠（批量產內容 → 流量變現）](https://cenxialiu7-cloud.github.io/ai-oss-daily/proposals/P001/)
