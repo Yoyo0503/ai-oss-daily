@@ -17,6 +17,7 @@
 - [TabBioMed/results](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-tabbiomed-results/) — Hugging Face 資料集，關鍵字：基準測試（依標籤自動歸類，詳細看下方原文）
 - [Rapidata/llm-to-animation-human-feedback-benchmark](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-rapidata-llm-to-animation-human-feedback-benchmark/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [prometheus-eval/into-the-unknown](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-prometheus-eval-into-the-unknown/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
+- [akhilaaa3/qwen4-35b-looped-vs-stock-eval](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-akhilaaa3-qwen4-35b-looped-vs-stock-eval/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [sbintuitions/joyo-kanji-yomi-benchmark](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-sbintuitions-joyo-kanji-yomi-benchmark/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [treble-technologies/ffasr](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-treble-technologies-ffasr/) — Hugging Face 示範應用(Space)，關鍵字：基準測試（依標籤自動歸類，詳細看下方原文）
 - [nvidia/Cosmos-HumanEval-v1](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-nvidia-cosmos-humaneval-v1/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
@@ -32,8 +33,8 @@
 - [MadsLorentzen/ai-job-search](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/madslorentzen-ai-job-search/) — 基於Claude Code的AI職業申請框架，自動化求職流程。
 - [Necent/llm-jailbreak-prompt-injection-dataset](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-necent-llm-jailbreak-prompt-injection-dataset/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [ibm-research/ScarfBench](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-ibm-research-scarfbench/) — Hugging Face 資料集，關鍵字：基準測試（依標籤自動歸類，詳細看下方原文）
-- [xinxuxin/keystone-bench](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/xinxuxin-keystone-bench/) — 臨床決策支援的評估基準，基於 HealthBench 建立。
 - [ytu-ce-cosmos/Turkish-Speech-Benchmark](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-ytu-ce-cosmos-turkish-speech-benchmark/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
+- [xinxuxin/keystone-bench](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/xinxuxin-keystone-bench/) — 臨床決策支援的評估基準，基於 HealthBench 建立。
 - [bosonai/Higgs-Multilingual-Eval](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-bosonai-higgs-multilingual-eval/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [MME-Benchmarks/Video-MME-v2](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mme-benchmarks-video-mme-v2/) — 面向全面影片理解的評估框架。
 - [Omni-Scientist/Awesome-AI-Scientist](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/omni-scientist-awesome-ai-scientist/) — Awesome-AI-Scientist 是一個包含AI科學家相關資源的清單。

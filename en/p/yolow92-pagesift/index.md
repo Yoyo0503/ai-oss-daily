@@ -1,6 +1,6 @@
 # YOLOW92/pagesift
 
-Local-first web & document ingestion engine in Rust — adaptive standalone/server/Docker-swarm deployment, HTTP/browser capture, layout-aware PDF/Office/OCR parsing, persistent sync, verifiable data graphs, and evidence-grounded AI context.
+Local-first Rust web & document ingestion engine — native YOLOW parsers, cgroup-aware governance, persistent Loop sync, DataGraph, ContextPack, Resolve verification, and wired Mesh / Compute / Runtime workflows (CLI, HTTP, MCP, Python, Node.js, C ABI, Docker Swarm).
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 

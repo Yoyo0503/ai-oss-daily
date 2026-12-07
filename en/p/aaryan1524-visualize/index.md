@@ -4,5 +4,5 @@ An Agent Skill that turns a one-line request into a step-through visual explanat
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：771
+**Stars**：1,161
 **Source**：https://github.com/Aaryan1524/Visualize

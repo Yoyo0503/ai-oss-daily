@@ -4,47 +4,47 @@
 <link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/"/>
 <link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/feed.xml" rel="self"/>
 <id>https://cenxialiu7-cloud.github.io/ai-oss-daily/</id>
-<updated>2026-12-06T08:00:00+00:00</updated>
+<updated>2026-12-07T08:00:00+00:00</updated>
 <entry>
-<title>strata-engine/Qwen4-35B-A3B-Strata</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-strata-engine-qwen4-35b-a3b-strata/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-strata-engine-qwen4-35b-a3b-strata/</id>
-<updated>2026-12-06T08:00:00+00:00</updated>
-<summary>基於 Qwen 的文本生成模型，使用 GGUF 格式和 Strata 技術。</summary>
+<title>OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-openuncensored-qwen4-35b-a3b-uncensored-gguf/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-openuncensored-qwen4-35b-a3b-uncensored-gguf/</id>
+<updated>2026-12-07T08:00:00+00:00</updated>
+<summary>無審查限制的圖文轉文字模型，支援 GGUF 格式。</summary>
 </entry>
 <entry>
-<title>SC117/Qwen4-35B-A3B-abliterated-UD-GGUF</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-sc117-qwen4-35b-a3b-abliterated-ud-gguf/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-sc117-qwen4-35b-a3b-abliterated-ud-gguf/</id>
-<updated>2026-12-06T08:00:00+00:00</updated>
-<summary>基於 Qwen 的影像文字轉文字模型，使用 GGUF 格式和去審查化處理。</summary>
+<title>SC117/Qwen4-35B-A3B-abliterated-Strata</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-sc117-qwen4-35b-a3b-abliterated-strata/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-sc117-qwen4-35b-a3b-abliterated-strata/</id>
+<updated>2026-12-07T08:00:00+00:00</updated>
+<summary>使用 Strata 技術的圖文轉文字模型，支援 GGUF 格式。</summary>
 </entry>
 <entry>
-<title>sliderforthewin/Looped-Qwen4-35B-A3B</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-sliderforthewin-looped-qwen4-35b-a3b/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-sliderforthewin-looped-qwen4-35b-a3b/</id>
-<updated>2026-12-06T08:00:00+00:00</updated>
-<summary>基於 Qwen 的迴圈變換器模型，適用於重複深度學習。</summary>
+<title>ObsidianPacker/crypto-grid-bot</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/obsidianpacker-crypto-grid-bot/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/obsidianpacker-crypto-grid-bot/</id>
+<updated>2026-12-07T08:00:00+00:00</updated>
+<summary>免費的加密貨幣自動交易機器人，適用於 Binance、Bybit 和 OKX。</summary>
 </entry>
 <entry>
-<title>elementalsouls/Claude-BugHunter</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/elementalsouls-claude-bughunter/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/elementalsouls-claude-bughunter/</id>
-<updated>2026-12-06T08:00:00+00:00</updated>
-<summary>Claude Code 程式設計技能包：漏洞狩獵和外部紅隊工作</summary>
+<title>BaaRai/ARTEX</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/</id>
+<updated>2026-12-07T08:00:00+00:00</updated>
+<summary>一個自動化的 AI 滲透測試系統，使用 Golang 和 Next.js 開發。</summary>
 </entry>
 <entry>
-<title>Ebony-Vinyl/dsh-our-free-model</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ebony-vinyl-dsh-our-free-model/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ebony-vinyl-dsh-our-free-model/</id>
-<updated>2026-12-06T08:00:00+00:00</updated>
-<summary>dsh-our-free-model 是一個外掛，讓使用者免費使用前沿模型。</summary>
+<title>DietrichGebert/ponytail</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dietrichgebert-ponytail/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dietrichgebert-ponytail/</id>
+<updated>2026-12-07T08:00:00+00:00</updated>
+<summary>讓AI代理程式以懶惰開發者的思維方式運作，減少程式碼編寫。</summary>
 </entry>
 <entry>
-<title>PrunaAI/P-H3-Image-Comfy</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-prunaai-p-h3-image-comfy/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-prunaai-p-h3-image-comfy/</id>
-<updated>2026-12-06T08:00:00+00:00</updated>
-<summary>使用 ComfyUI 的文本生成影像模型。</summary>
+<title>Edge0/Audio8-ASR-Infinite</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-edge0-audio8-asr-infinite/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-edge0-audio8-asr-infinite/</id>
+<updated>2026-12-07T08:00:00+00:00</updated>
+<summary>自動語音辨識模型，支援即時語音轉文字。</summary>
 </entry>
 </feed>
