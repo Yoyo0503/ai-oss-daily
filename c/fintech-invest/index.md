@@ -9,13 +9,11 @@
 - [ReiSanchez4852/elden-ring-nightreign-session-seed-companion](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/reisanchez4852-elden-ring-nightreign-session-seed-companion/) — Elden Ring Nightreign Session種子伴侶工具。
 - [Rebecca26040/autopilotpm-polymarket-kalshi-ai-terminal](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/rebecca26040-autopilotpm-polymarket-kalshi-ai-terminal/) — Autopilotpm Polymarket Kalshi AI終端機。
 - [bettysuzuki/okx-agent-trade-kit-mcp-grid-dca-bot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/bettysuzuki-okx-agent-trade-kit-mcp-grid-dca-bot/) — OKX Agent交易套件McP格子DCA機器人。
-- [ObsidianPacker/crypto-grid-bot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/obsidianpacker-crypto-grid-bot/) — 免費的加密貨幣自動交易機器人，適用於 Binance、Bybit 和 OKX。
 - [ale2348/trading-bot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ale2348-trading-bot/) — 用於Polymarket五分鐘加密貨幣市場的自動化交易機器人。
-- [MobiusQuant/MobiusDM-Console](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mobiusquant-mobiusdm-console/) — MobiusDM-v2-Lite-4B 的全功能量化研究工作臺。
 - [Mergedataold1987/pionex-trading-bot-pro](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mergedataold1987-pionex-trading-bot-pro/) — 適用於 Windows 的 Pionex 自動化加密貨幣交易機器人。
 - [Demir426/hyperliquid-perp-market-maker-bot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/demir426-hyperliquid-perp-market-maker-bot/) — Hyperliquid永續合約市場做市機器人，適用Windows 10/11。
 - [rajmyers29/jupiter-v6-atomic-arbitrage-bot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/rajmyers29-jupiter-v6-atomic-arbitrage-bot/) — Jupiter V6原子套利機器人，適用Windows 10/11。
-- [ricky5932TW/market-terminal](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ricky5932tw-market-terminal/) — 跨資產 K 線預測與艙位決策終端，整合 AI 模型與蒙地卡羅預測。
+- [MobiusQuant/MobiusDM-Console](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mobiusquant-mobiusdm-console/) — MobiusDM-v2-Lite-4B 的全功能量化研究工作臺。
 - [sher1096/klinepic-agent-api-examples](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sher1096-klinepic-agent-api-examples/) — 提供加密貨幣交易後的K線圖生成工具及範例。
 - [haechandeluca864/gmgn-bullx-photon-copytrade-bot-v3](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/haechandeluca864-gmgn-bullx-photon-copytrade-bot-v3/) — Gmgn Bullx Photon複製交易機器人，適用Windows 10/11。
 - [diane7022/raydium-meteora-grpc-sniper-bot-keyless](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/diane7022-raydium-meteora-grpc-sniper-bot-keyless/) — Raydium Meteora gRPC狙擊機器人，適用Windows 10/11。
@@ -38,25 +36,27 @@
 - [humongousissu/Arbitrage-Scanner-Desktop](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/humongousissu-arbitrage-scanner-desktop/) — 用於追蹤區塊鏈網路費用和交易成本的桌面小工具。
 - [waryenemy/ETH-Gas-Optimizer](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/waryenemy-eth-gas-optimizer/) — 用於解析ENS名稱和地址的桌面工具。
 - [deadsoot/Token-Gains-Reporter](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/deadsoot-token-gains-reporter/) — 用於生成加密貨幣稅務報告的桌面工具。
-- [nazribenla/jastxmarket](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nazribenla-jastxmarket/) — 由 NOKI 研究組開發的 AI 原生量化交易系統。
 - [laurensa453/polymarket-btc-5m-hedge-ladder](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/laurensa453-polymarket-btc-5m-hedge-ladder/) — 一個基於 Polymarket 的比特幣 5 分鐘交易機器人，採用梯度提升策略。
 - [penicephalic43/polymarket-weather-latency-gated-copy-bot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/penicephalic43-polymarket-weather-latency-gated-copy-bot/) — 開源Polymarket天氣市場複製機器人，支援多錢包映象交易。
+- [nazribenla/jastxmarket](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nazribenla-jastxmarket/) — 由 NOKI 研究組開發的 AI 原生量化交易系統。
 - [DexCrancer/solana-copytrading-bot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dexcrancer-solana-copytrading-bot/) — 一個高效率的Solana複製交易機器人，監控目標錢包並即時複製交易。
 - [555cute/astra-quant-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/555cute-astra-quant-agent/) — 多交易所加密貨幣量化交易平臺，具備AI議事功能。
+- [ObsidianPacker/crypto-grid-bot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/obsidianpacker-crypto-grid-bot/) — 免費的加密貨幣自動交易機器人，適用於 Binance、Bybit 和 OKX。
 - [alkhudarigroupuae/PumpFun-Trainer_V1](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/alkhudarigroupuae-pumpfun-trainer-v1/) — Solana幣交易的自動化工具，具備狙擊、價格監控等功能。
 - [yoge7388095s/eth-trading-bot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/yoge7388095s-eth-trading-bot/) — 自動化以太坊交易機器人，具備 gas 預覽和路由器支援。
 - [robinhood-ape/robinhood-sniper-bot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/robinhood-ape-robinhood-sniper-bot/) — 在 Robinhood Chain 上自動監控、購買和出售 NOXA 樂透代幣的交易機器人。
+- [ricky5932TW/market-terminal](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ricky5932tw-market-terminal/) — 跨資產 K 線預測與艙位決策終端，整合 AI 模型與蒙地卡羅預測。
 - [zhu1090093659/dsh-trading](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zhu1090093659-dsh-trading/) — 基於DeepSeek Harness的跨市場交易終端，支援加密貨幣等多市場交易。
 - [ceyyy427/financial-research-optimizer](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ceyyy427-financial-research-optimizer/) — 金融研究最佳化器，提供資料線索、模型驗證、回測診斷和約束組合分析。
-- [TalyxTerminal/TalyxTerminal](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/talyxterminal-talyxterminal/) — 本地開源金融終端，提供圖表、量化研究和AI代理。
 - [Viomh42/a-w-strategies-indicator](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/viomh42-a-w-strategies-indicator/) — 基於規則的期貨日間交易策略，結合選項資料管道。
-- [jackson-cmd/risk-aware-trading-agents](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jackson-cmd-risk-aware-trading-agents/) — 風險意識的AI交易代理，適用於美國股票市場。
+- [TalyxTerminal/TalyxTerminal](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/talyxterminal-talyxterminal/) — 本地開源金融終端，提供圖表、量化研究和AI代理。
 - [hasan6969macho-bit/vectorbt-avoria-analysis](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hasan6969macho-bit-vectorbt-avoria-analysis/) — 用於 Avoria 分析的可重現策略實驗研究程式碼。
-- [keptaduona/wickline](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/keptaduona-wickline/) — 免費開源圖表應用程式，支援即時加密貨幣、股票等圖表和回測。
+- [jackson-cmd/risk-aware-trading-agents](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jackson-cmd-risk-aware-trading-agents/) — 風險意識的AI交易代理，適用於美國股票市場。
 - [OKX Agent 交易套件](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/placenl2026-okx-agent-trade-kit/) — 用 MCP/CLI 串接 OKX 現貨/合約的 AI agent 交易工具包。
 - [SinceNeptune/Futures-Options-SD-respocket-Dashboard](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sinceneptune-futures-options-sd-respocket-dashboard/) — 自動化期權流分析和SD範圍分析工具。
-- [DRiaton/china-multi-asset-quant](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/driaton-china-multi-asset-quant/) — 提供股債多資產量化投資研究平臺，涵蓋因子選股、債券輪動等。
+- [keptaduona/wickline](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/keptaduona-wickline/) — 免費開源圖表應用程式，支援即時加密貨幣、股票等圖表和回測。
 - [NimamoceanVenom/resocket-clinic-flow](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nimamoceanvenom-resocket-clinic-flow/) — 自動化系統，每天早上8:30透過Telegram傳送醫生當日病人名單。
 - [UltraGrimex/resp-cokuy-GO](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ultragrimex-resp-cokuy-go/) — 一個持久的個人Telegram代理，支援提醒、開環和花費追蹤。
 - [papisoV/Selenequant](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/papisov-selenequant/) — 本地化AI量化研究平臺，支援問題持久化和版本控制。
+- [DRiaton/china-multi-asset-quant](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/driaton-china-multi-asset-quant/) — 提供股債多資產量化投資研究平臺，涵蓋因子選股、債券輪動等。
 - [555cute/r20-quantum-trader](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/555cute-r20-quantum-trader/) — 自動化量化交易終端，支援多資產型別。

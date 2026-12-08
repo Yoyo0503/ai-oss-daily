@@ -2,9 +2,9 @@
 
 MobiusDM-v2-Lite-4B 的全功能量化研究工作臺。
 
-**為何上榜**：近一日新增 62★（現 172★）
+**為何上榜**：近一日新增 82★（現 254★）
 
 **商用授權**：可商用 — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：172
+**Stars**：254
 **原始連結**：https://github.com/MobiusQuant/MobiusDM-Console

@@ -9,13 +9,13 @@ _每日存檔 · 2026-12-05_
 - [Spymcconnector/hyperframes-studio-plus](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/spymcconnector-hyperframes-studio-plus/) — 社群分支的 HyperFrames，開源 AI 影片編輯器。
 - [Boltdiaqueduct/VoiceStudio-Local](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/boltdiaqueduct-voicestudio-local/) — 社群分支的 VoiceStudio，開源的本地化語音克隆和轉錄工具。
 - [wahidmukhtar76/stable-diffusion-guide](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wahidmukhtar76-stable-diffusion-guide/) — 穩定擴散模型的詳細指南。
-- [wrong-nebula/forma](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wrong-nebula-forma/) — 純 Rust 寫的無頭 Blender，適用於 AI 代理。
 - [RPGForgeAI/librivox-character-voices](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-rpgforgeai-librivox-character-voices/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [Aaryan1524/Visualize](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/aaryan1524-visualize/) — 將單行請求轉換為視覺解釋的代理技能。
 - [baidu/ernie-5.5-flash-preview](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-baidu-ernie-5-5-flash-preview/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [cfahlgren1/oneshot-3d-bench](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-cfahlgren1-oneshot-3d-bench/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [GeneralAnalysis/deepcve-public](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-generalanalysis-deepcve-public/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [social-media-skills/video-editing-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/social-media-skills-video-editing-skill/) — 免費的影片編輯技能，適用於多平臺。
+- [social-media-skills/instagram-carousel-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/social-media-skills-instagram-carousel-skill/) — 免費的 Instagram 輪播生成技能。
 
 ## 🚀 Star 竄升
 
@@ -569,7 +569,6 @@ _每日存檔 · 2026-12-05_
 - [ginigen-ai/Metacognition-Leaderboard-Space](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-ginigen-ai-metacognition-leaderboard-space/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [baidu/MarathonDocBench](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-baidu-marathondocbench/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [eidon-ai/tracker-pov](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-eidon-ai-tracker-pov/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
-- [wrong-nebula/forma](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wrong-nebula-forma/) — 純 Rust 寫的無頭 Blender，適用於 AI 代理。
 - [Qwen/Qwen-Image-Bench](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-qwen-qwen-image-bench/) — Qwen 圖像理解基準資料集（中英）。
 - [cyjin-yl/Qwen3.8-27B-Uncensored-Cyber-agentic-imatrix-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-cyjin-yl-qwen3-8-27b-uncensored-cyber-agentic-imatrix-gguf/) — 基於Qwen3.8的影像文字轉文字模型，支援未審核內容。
 - [Lynote/ai-notes](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-lynote-ai-notes/) — Hugging Face 示範應用(Space)，關鍵字：RAG（依標籤自動歸類，詳細看下方原文）
@@ -884,7 +883,6 @@ _每日存檔 · 2026-12-05_
 - [datapointai/text-to-speech-human-preferences-315k](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-datapointai-text-to-speech-human-preferences-315k/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [victor/Qwen3.8-Flash-Next-free-endpoint](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-victor-qwen3-8-flash-next-free-endpoint/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [HelenPeng/ExeWorldBench](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-helenpeng-exeworldbench/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
-- [CohereLabs/cohere-transcribe-arabic-07-2026](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-coherelabs-cohere-transcribe-arabic-07-2026/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [Lubi153/Pro-Realism-Edit-Studio-v.17](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-lubi153-pro-realism-edit-studio-v-17/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [nvidia/Nemotron-Personas-Belgium](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-nvidia-nemotron-personas-belgium/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [erentufekli/premiere-pro-for-windows](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/erentufekli-premiere-pro-for-windows/) — Premiere Pro For Windows 是一個專業的 Windows 影片編輯工具。

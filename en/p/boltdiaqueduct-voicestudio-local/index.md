@@ -4,5 +4,5 @@ Community fork of VoiceStudio — the fully-local, open-source ElevenLabs altern
 
 **Commercial license**：License unclear — 未標示授權 — 商用前務必確認(預設視為保留所有權利)
 
-**Stars**：204
+**Stars**：212
 **Source**：https://github.com/Boltdiaqueduct/VoiceStudio-Local

@@ -4,47 +4,47 @@
 <link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/"/>
 <link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/feed.xml" rel="self"/>
 <id>https://cenxialiu7-cloud.github.io/ai-oss-daily/</id>
-<updated>2026-12-07T08:00:00+00:00</updated>
+<updated>2026-12-08T08:00:00+00:00</updated>
 <entry>
-<title>OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-openuncensored-qwen4-35b-a3b-uncensored-gguf/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-openuncensored-qwen4-35b-a3b-uncensored-gguf/</id>
-<updated>2026-12-07T08:00:00+00:00</updated>
-<summary>無審查限制的圖文轉文字模型，支援 GGUF 格式。</summary>
+<title>GensPI/Vidu-S3</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-genspi-vidu-s3/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-genspi-vidu-s3/</id>
+<updated>2026-12-08T08:00:00+00:00</updated>
+<summary>將影像轉換為影片的 PyTorch 模型，支援即時編輯。</summary>
 </entry>
 <entry>
-<title>SC117/Qwen4-35B-A3B-abliterated-Strata</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-sc117-qwen4-35b-a3b-abliterated-strata/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-sc117-qwen4-35b-a3b-abliterated-strata/</id>
-<updated>2026-12-07T08:00:00+00:00</updated>
-<summary>使用 Strata 技術的圖文轉文字模型，支援 GGUF 格式。</summary>
+<title>jesdga/Qwen4-35B-A3B-Basalt</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-jesdga-qwen4-35b-a3b-basalt/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-jesdga-qwen4-35b-a3b-basalt/</id>
+<updated>2026-12-08T08:00:00+00:00</updated>
+<summary>大型語言模型／權重（依標籤自動歸類，詳細看下方原文）</summary>
 </entry>
 <entry>
-<title>ObsidianPacker/crypto-grid-bot</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/obsidianpacker-crypto-grid-bot/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/obsidianpacker-crypto-grid-bot/</id>
-<updated>2026-12-07T08:00:00+00:00</updated>
-<summary>免費的加密貨幣自動交易機器人，適用於 Binance、Bybit 和 OKX。</summary>
+<title>onuncapca1973/patchmind-free-api-for-blender</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/onuncapca1973-patchmind-free-api-for-blender/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/onuncapca1973-patchmind-free-api-for-blender/</id>
+<updated>2026-12-08T08:00:00+00:00</updated>
+<summary>Blender 的免費 AI 外掛，可選擇性地重新材質、風格或雕塑。</summary>
 </entry>
 <entry>
-<title>BaaRai/ARTEX</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/</id>
-<updated>2026-12-07T08:00:00+00:00</updated>
-<summary>一個自動化的 AI 滲透測試系統，使用 Golang 和 Next.js 開發。</summary>
+<title>morluto/rea</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/</id>
+<updated>2026-12-08T08:00:00+00:00</updated>
+<summary>rea 是一個用於逆向工程的工具，支援從應用程式行為到原生二進位碼的分析。</summary>
 </entry>
 <entry>
-<title>DietrichGebert/ponytail</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dietrichgebert-ponytail/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dietrichgebert-ponytail/</id>
-<updated>2026-12-07T08:00:00+00:00</updated>
-<summary>讓AI代理程式以懶惰開發者的思維方式運作，減少程式碼編寫。</summary>
+<title>ccch1mneyyy/dsh-Go</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ccch1mneyyy-dsh-go/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ccch1mneyyy-dsh-go/</id>
+<updated>2026-12-08T08:00:00+00:00</updated>
+<summary>DeepSeek手機應用，可在手機上執行並遙控電腦。</summary>
 </entry>
 <entry>
-<title>Edge0/Audio8-ASR-Infinite</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-edge0-audio8-asr-infinite/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-edge0-audio8-asr-infinite/</id>
-<updated>2026-12-07T08:00:00+00:00</updated>
-<summary>自動語音辨識模型，支援即時語音轉文字。</summary>
+<title>abenzerps/Qwen-Image-2.1-Uncensored-GGUF</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/</id>
+<updated>2026-12-08T08:00:00+00:00</updated>
+<summary>基於 Qwen 的影像生成模型，支援從文本生成影像。</summary>
 </entry>
 </feed>

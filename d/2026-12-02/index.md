@@ -880,7 +880,6 @@ _每日存檔 · 2026-12-02_
 - [Alihanymandour/bahrain-flip-finder](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/alihanymandour-bahrain-flip-finder/) — 一個社群建立的巴林交易工具，可在 Discord 和 Telegram 上使用。
 - [OpenMOSS-Team/GTAVI-preview](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-openmoss-team-gtavi-preview/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [SenpaiSpide664/ai-visual-prompt-cookbook](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/senpaispide664-ai-visual-prompt-cookbook/) — AI視覺提示菜譜，提供一致的影像生成重用JSON風格提示。
-- [CohereLabs/cohere-transcribe-arabic-07-2026](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-coherelabs-cohere-transcribe-arabic-07-2026/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [Lubi153/Pro-Realism-Edit-Studio-v.17](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-lubi153-pro-realism-edit-studio-v-17/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [nvidia/Nemotron-Personas-Belgium](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-nvidia-nemotron-personas-belgium/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [BreezeBlue/breeze-tts-2-demo](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-breezeblue-breeze-tts-2-demo/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）

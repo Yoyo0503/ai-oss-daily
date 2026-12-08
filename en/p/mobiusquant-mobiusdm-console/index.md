@@ -4,5 +4,5 @@ Open-Source Full-Web Raw K-Line Deep-Think Quant Research Workbench & Streaming 
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：172
+**Stars**：254
 **Source**：https://github.com/MobiusQuant/MobiusDM-Console
