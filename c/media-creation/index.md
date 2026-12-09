@@ -43,8 +43,8 @@
 - [google/magenta-realtime-2](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-google-magenta-realtime-2/) — 文字轉語音模型，適用於即時應用。
 - [moondream/parakeet-redux](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-moondream-parakeet-redux/) — 自動語音識別模型，支援蘋果晶片。
 - [nvidia/Cosmos3-Super-Image2Video](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-nvidia-cosmos3-super-image2video/) — NVIDIA Cosmos3 圖生影片模型（世界模型系列，授權受限）。
+- [GensPI/Vidu-S3](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-genspi-vidu-s3/) — 將影像轉換為影片的 PyTorch 模型，支援即時編輯。
 - [SupraLabs/Supra2-IMG](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-supralabs-supra2-img/) — Supra2-IMG 是一個使用 SupraDiT 技術的文本轉影像模型。
-- [kandinskylab/Kandinsky-ImageSR-2.0](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-kandinskylab-kandinsky-imagesr-2-0/) — 用於影像超解析的深度學習模型，可將低解析度影像轉換為高解析度。
 - [Edge0/Audio8-TTS-Realistic-Air](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-edge0-audio8-tts-realistic-air/) — 將文字轉換為逼真的語音，適用於語音合成和聲音克隆。
 - [alibaba-pai/MiniMax-H3-Fun-Controlnet-Union](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-alibaba-pai-minimax-h3-fun-controlnet-union/) — 將文字轉換為影片的AI模型，支援控制網格和影片生成。
 - [WarmBloodAban/Minimax-h3_Singularity](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-warmbloodaban-minimax-h3-singularity/) — 將影像轉換為影片的AI模型。

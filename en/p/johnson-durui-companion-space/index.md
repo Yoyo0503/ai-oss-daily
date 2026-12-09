@@ -4,5 +4,5 @@ Local-first 1v1 anime AI tutor — 1 API key or local sub (Antigravity/Codex/Oll
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：988
+**Stars**：1,001
 **Source**：https://github.com/Johnson-Durui/Companion-Space

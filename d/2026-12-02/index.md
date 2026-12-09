@@ -1151,7 +1151,6 @@ _每日存檔 · 2026-12-02_
 - [pollen-robotics/microduck-arena](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-pollen-robotics-microduck-arena/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [johnrobinsn/AvatarVoice](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/johnrobinsn-avatarvoice/) — 一個即時唇語同步的虛擬頭像語音聊天系統。
 - [makora-ai/triton-gpu-latency](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-makora-ai-triton-gpu-latency/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
-- [byttrade/free-crypto-trading-bot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/byttrade-free-crypto-trading-bot/) — BYTtrade免費加密貨幣交易機器人，提供四種策略和AI代理API。
 - [ccore/ThreeJS-3D-Scenes](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-ccore-threejs-3d-scenes/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [neuregex/freefield](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/neuregex-freefield/) — 開源影像生成平臺，提供120個影像、影片、視覺效果和音訊應用。
 - [markov-ai/gaming-500-hours](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-markov-ai-gaming-500-hours/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
@@ -1237,7 +1236,6 @@ _每日存檔 · 2026-12-02_
 - [Nihilist-ZIO/prompt-library](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nihilist-zio-prompt-library/) — Prompt-Library 是一個包含 95 個 AI 影像和影片提示詞的庫，分為六大類。
 - [joonion/pdf-rag-chatbot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-joonion-pdf-rag-chatbot/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [facebook/dinov3-vitl16-pretrain-lvd1689m](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-facebook-dinov3-vitl16-pretrain-lvd1689m/) — 用於影像特徵提取的轉換器模型。
-- [byttrade/bytx](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/byttrade-bytx/) — BYTtrade提供的加密貨幣交易所非同步Python SDK。
 - [qh7wn6hrf9tx/qwenimage3.0-qwen-image-3.0-prompts](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/qh7wn6hrf9tx-qwenimage3-0-qwen-image-3-0-prompts/) — 提供 qwen-image-3.0 模型的 API 檔案和範例。
 - [Overstar66/prompt-workbench](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/overstar66-prompt-workbench/) — 本地執行的動漫提示詞工作臺，支援圖反推和 AI 擴寫。
 - [BananaMind/BananaMind-Base-Bench-1.1](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-bananamind-bananamind-base-bench-1-1/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
@@ -2990,7 +2988,6 @@ _每日存檔 · 2026-12-02_
 - [oliviazzzu/minimal-embodiment](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/oliviazzzu-minimal-embodiment/) — 讓大型語言模型具備閉環物理實體和自我感知迴圈的最小硬體軟體架構。
 - [repoprompt/repoprompt-ce](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/repoprompt-repoprompt-ce/) — RepoPrompt 社群版：為 AI 程式碼代理提供上下文工程的 macOS 原生應用。
 - [TYH-labs/unsloth-buddy](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tyh-labs-unsloth-buddy/) — 自動化 NVIDIA 和 Apple 裝置上的 LLM 微調技能。
-- [seme-org/open-director](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/seme-org-open-director/) — 開源AI影片工作室，支援創意模式和批次模式。
 - [erroralex/Latent-Library](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/erroralex-latent-library/) — 一個高效能的桌面資產管理器，支援AI影像生成、元資料解析和視覺重複檢測。
 - [kachence/polymm](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kachence-polymm/) — 使用Python編寫的一個運動市場套利機器人，用於去 vig 運動賭博和報價。
 - [AnkitNayak-eth/llmBench](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ankitnayak-eth-llmbench/) — 用於測量本地大型語言模型執行時效能的深度基準工具。

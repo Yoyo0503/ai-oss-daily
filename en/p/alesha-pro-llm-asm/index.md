@@ -4,5 +4,5 @@ Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS runni
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：6,578
+**Stars**：6,743
 **Source**：https://github.com/alesha-pro/llm.asm

@@ -11,13 +11,14 @@
 - [redmadrobot-rnd/pii_benchmark](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-redmadrobot-rnd-pii-benchmark/) — · task_categories:token-classification, language:ru, license:mit
 - [ASLP-lab/DRAMA-Eval](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-aslp-lab-drama-eval/) — · task_categories:text-to-speech, language:en, language:zh
 - [Rapidata/svg-benchmark](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-rapidata-svg-benchmark/) — · task_categories:text-to-image, task_categories:image-classification, task_categories:reinforcement-learning
+- [akhilaaa3/qwen4-35b-looped-vs-stock-eval](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-akhilaaa3-qwen4-35b-looped-vs-stock-eval/) — · task_categories:text-generation, language:en, license:mit
 - [UniParser/RxnMiner-Benchmark](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-uniparser-rxnminer-benchmark/) — · task_categories:image-to-text, language:en, license:cc-by-nc-sa-4.0
+- [Rapidata/llm-to-animation-human-feedback-benchmark](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-rapidata-llm-to-animation-human-feedback-benchmark/) — · task_categories:text-to-video, language:en, license:cc-by-4.0
 - [LocalLLaMA/typed-decisions](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-localllama-typed-decisions/) — · benchmark:official, benchmark:eval-yaml, task_categories:text-classification
 - [zouhar/last-translation-benchmark](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-zouhar-last-translation-benchmark/) — · task_categories:translation, task_categories:text-generation, language:en
 - [TabBioMed/results](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-tabbiomed-results/) — · task_categories:tabular-classification, task_categories:tabular-regression, modality:tabular
-- [Rapidata/llm-to-animation-human-feedback-benchmark](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-rapidata-llm-to-animation-human-feedback-benchmark/) — · task_categories:text-to-video, language:en, license:cc-by-4.0
 - [prometheus-eval/into-the-unknown](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-prometheus-eval-into-the-unknown/) — · task_categories:text-generation, license:other, size_categories:n<1K
-- [akhilaaa3/qwen4-35b-looped-vs-stock-eval](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-akhilaaa3-qwen4-35b-looped-vs-stock-eval/) — · task_categories:text-generation, language:en, license:mit
+- [MirroS-Lab/EmbodiVerse](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-mirros-lab-embodiverse/) — · task_categories:robotics, license:other, region:us
 - [sbintuitions/joyo-kanji-yomi-benchmark](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-sbintuitions-joyo-kanji-yomi-benchmark/) — · task_categories:text-to-speech, language:ja, license:mit
 - [treble-technologies/ffasr](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-treble-technologies-ffasr/) — · gradio, leaderboard, asr
 - [nvidia/Cosmos-HumanEval-v1](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-nvidia-cosmos-humaneval-v1/) — · region:us

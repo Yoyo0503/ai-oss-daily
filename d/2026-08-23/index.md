@@ -1510,7 +1510,6 @@ _每日存檔 · 2026-08-23_
 - [MarkBrezina/Ctrl-Alt-DefeatTheMarket](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/markbrezina-ctrl-alt-defeatthemarket/) — IMC Prosperity 演算法交易競賽的非官方攻略。
 - [zgsm-ai/everything-ai-coding](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zgsm-ai-everything-ai-coding/) — 聚合程式設計AI擴充套件資源，定期更新索引和一鍵安裝。
 - [HephaestLab/TraderHarness](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hephaestlab-traderharness/) — 面向LLM交易代理的抗汙染回測和確定性回放系統。
-- [seme-org/open-director](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/seme-org-open-director/) — 開源AI影片工作室，支援創意模式和批次模式。
 - [danishashko/geo-aeo-tracker](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/danishashko-geo-aeo-tracker/) — 開源AI視覺智慧儀錶板，追蹤品牌在六種AI模型中的表現。
 - [IRISX-AI/IRIS-Mini](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/irisx-ai-iris-mini/) — IRIS Mini ⚡ — 功能強大的代理 CLI 工具，直接在終端機中自動化開發工作流程。
 - [sunrainyg/RandOpt](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sunrainyg-randopt/) — 基於神經厚林理論的黑盒最佳化官方程式碼庫。

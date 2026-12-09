@@ -2,9 +2,9 @@
 
 德語市場的 AI 文本生成器 Contentqueen App 測試報告。
 
-**為何上榜**：28★ · 近期活躍
+**為何上榜**：27★ · 近期活躍
 
 **商用授權**：授權未明 — 未標示授權 — 商用前務必確認(預設視為保留所有權利)
 
-**Stars**：28
+**Stars**：27
 **原始連結**：https://github.com/thunderstrike668/contentqueen-app-erfahrung-review-deutsch

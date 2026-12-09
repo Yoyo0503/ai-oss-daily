@@ -4,5 +4,5 @@ Shared long-term memory, document search and a code index for AI agents, linked 
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：279
+**Stars**：299
 **Source**：https://github.com/ClickHouse/loom

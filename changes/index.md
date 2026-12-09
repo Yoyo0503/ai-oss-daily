@@ -1,388 +1,415 @@
 # 每日變化
 
-2026-12-07 → 2026-12-08
+2026-12-08 → 2026-12-09
 
 ## 新上榜
 
-- [GensPI/Vidu-S3](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-genspi-vidu-s3/) — 將影像轉換為影片的 PyTorch 模型，支援即時編輯。
-- [jesdga/Qwen4-35B-A3B-Basalt](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-jesdga-qwen4-35b-a3b-basalt/) — 大型語言模型／權重（依標籤自動歸類，詳細看下方原文）
-- [onuncapca1973/patchmind-free-api-for-blender](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/onuncapca1973-patchmind-free-api-for-blender/) — Blender 的免費 AI 外掛，可選擇性地重新材質、風格或雕塑。
-- [sakuraoxo-clio/weiyu-vibevideo-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sakuraoxo-clio-weiyu-vibevideo-skills/) — 餵魚的 AI 剪輯技能，提供個人免費的影片編輯。
-- [synvia-corp/Open-Higgsfield](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/synvia-corp-open-higgsfield/) — 免費的開源 AI 影片、圖片和音訊工作室，提供多種模型和 CLI。
-- [wrong-nebula/sculta](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wrong-nebula-sculta/) — 純 Rust 寫成的無頭 Blender，專為 AI 代理設計的 3D 模型引擎。
-- [nyosegawa/hukikae](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nyosegawa-hukikae/) — 將整個影片翻譯成另一種語言的工具，包含配音和唇形同步。
-- [CohereLabs/cohere-transcribe-2.0](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-coherelabs-cohere-transcribe-2-0/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
-- [webml-community/Qwen4-WebGPU](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-webml-community-qwen4-webgpu/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
-- [pierridotite/mobile-agent-testers](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/pierridotite-mobile-agent-testers/) — 使用 Claude Code 代理在多種手機上並行測試的工具。
-- [google/MultiVerse](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-google-multiverse/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
-- [keirioriawy1989/freelane](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/keirioriawy1989-freelane/) — 免費的 AI API，提供多種模型的 OpenAI 相容端點。
-- [tencent/Hunyuan3D-2.1](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-tencent-hunyuan3d-2-1/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
-- [amisima/Wan_2.2_I2V_Studio](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-amisima-wan-2-2-i2v-studio/) — Hugging Face 示範應用(Space)，關鍵字：LoRA（依標籤自動歸類，詳細看下方原文）
-- [JunzoKamahara/H3cApp](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/junzokamahara-h3capp/) — 適用於 Apple Silicon 的 MiniMax-H3 macOS 原生應用，進行影像和影片編輯。
-- [haremank/nsfw-prompt](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/haremank-nsfw-prompt/) — 成人 NSFW 影像提示詞編譯器，支援多種模型和提示詞工程。
-- [nvidia/aerial-isac-srs-iq](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-nvidia-aerial-isac-srs-iq/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
-- [Turing-Mirror/GPT-SoVITS-Fabric](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/turing-mirror-gpt-sovits-fabric/) — 免費開源的 Windows 文字轉語音和聲音克隆應用程式，基於 GPT-SoVITS，支援角色語音合成和自定義聲音訓練。
+- [RitOnchain/awesome-claude-trading](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ritonchain-awesome-claude-trading/) — 整理優質的克勞德交易資源列表。
+- [SyzygyResearch/Majorana-1](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-syzygyresearch-majorana-1/) — 影像文字轉文字模型，支援多專家混合和量化。
+- [mostafamo7amed10/flowise-ai-cuda](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mostafamo7amed10-flowise-ai-cuda/) — 使用 CUDA 加速執行的 AI 工作流程設計工具。
+- [zonabike2hweb-design/hunyuan3d-2-webui](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zonabike2hweb-design-hunyuan3d-2-webui/) — 通過瀏覽器基於工作的流程將想法轉換為 3D 資產。
+- [mehmoodmughal0019-gif/pinokio-local-ai](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mehmoodmughal0019-gif-pinokio-local-ai/) — 以 Pinokio 為中心的本地 AI 工具和專案目錄。
+- [r3nzsec/air-ds-2026-001-artex-mizan-chain](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-r3nzsec-air-ds-2026-001-artex-mizan-chain/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
+- [alesha-pro/moe-blogpost-ru](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-alesha-pro-moe-blogpost-ru/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
+- [nexu-io/opengame](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nexu-io-opengame/) — 使用 AI 自動生成遊戲的超級遊戲代理。
+- [enzostvs/hub-wrapped](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-enzostvs-hub-wrapped/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
+- [lingdongbudong/Comfyui-K2-Editorial](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lingdongbudong-comfyui-k2-editorial/) — 純本地執行，自動生成 Krea2 白堊光長文提示詞。
+- [microsoft/FreeHand](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/microsoft-freehand/) — 讓模型自行管理上下文的代理工具。
+- [byttrade-org/bytx-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/byttrade-org-bytx-skills/) — 適用於 bytx 的加密貨幣交易 AI 助手技能。
+- [byttrade-org/free-crypto-trading-bot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/byttrade-org-free-crypto-trading-bot/) — 免費的加密貨幣交易機器人，提供四種策略、可重現的回測和網頁面板。
+- [harness-hub/UltraCyber](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-harness-hub-ultracyber/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
+- [wiseaser/qwen4-35b-on-8gb-vram-80toks](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wiseaser-qwen4-35b-on-8gb-vram-80toks/) — Qwen4-35B-A3B 在單張RTX 3060 8GB上執行，測量配置和資料。
+- [ThinkFlowLab/OpenDirector](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/thinkflowlab-opendirector/) — 使用代理建立下一代影片創作的易用工作流程。
+- [MirroS-Lab/EmbodiVerse](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-mirros-lab-embodiverse/) — Hugging Face 資料集，關鍵字：基準測試（依標籤自動歸類，詳細看下方原文）
+- [actava/verticalexploit](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-actava-verticalexploit/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
+- [Kernel-Hunter/kandle](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kernel-hunter-kandle/) — 免費的開源圖表工具，支援加密貨幣、股票和外匯，AI代理可驅動。
+- [neginb/OpenMedReason](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-neginb-openmedreason/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
+- [Aisland-SJL/dsh-worktable](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/aisland-sjl-dsh-worktable/) — DeepSeek Harness的代理專案工作臺，提供側邊欄應用抽屜和可停靠的分割工作區。
 
 ## Star 竄升
 
+- [wrong-nebula/sculta](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wrong-nebula-sculta/) — 純 Rust 寫成的無頭 Blender，專為 AI 代理設計的 3D 模型引擎。
 - [morluto/rea](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/) — rea 是一個用於逆向工程的工具，支援從應用程式行為到原生二進位碼的分析。
 - [tt-a1i/archify](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tt-a1i-archify/) — 將資料流圖形轉換成美麗且可驗證的HTML圖表，適用於Claude Code等AI代理。
 - [BaaRai/ARTEX](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/) — 一個自動化的 AI 滲透測試系統，使用 Golang 和 Next.js 開發。
-- [DietrichGebert/ponytail](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dietrichgebert-ponytail/) — 讓AI代理程式以懶惰開發者的思維方式運作，減少程式碼編寫。
 - [ccch1mneyyy/dsh-Go](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ccch1mneyyy-dsh-go/) — DeepSeek手機應用，可在手機上執行並遙控電腦。
-- [Minglink/dsh-jailbreak-workflow](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/minglink-dsh-jailbreak-workflow/) — DeepSeek Harness 的視覺軟工作流外掛，用於 LLM 紅隊和安全研究。
+- [DietrichGebert/ponytail](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dietrichgebert-ponytail/) — 讓AI代理程式以懶惰開發者的思維方式運作，減少程式碼編寫。
+- [monid-ai/monid](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/monid-ai-monid/) — 開放式 AI 工具平臺，提供開發者工具。
 - [xerj-org/xerj](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/xerj-org-xerj/) — XERJ 是一種自動索引資料的新方式，可快速建立搜尋索引。
 - [mvanhorn/last30days-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mvanhorn-last30days-skill/) — AI 代理技能，研究熱門話題並生成綜合摘要。
-- [cathrynlavery/diagram-design](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/cathrynlavery-diagram-design/) — 提供 38 種編輯圖形型別，適用於 Claude Code、Codex 和 Pi，自包含 HTML 和 SVG，無陰影。
-- [elementalsouls/Claude-BugHunter](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/elementalsouls-claude-bughunter/) — Claude Code 程式設計技能包：漏洞狩獵和外部紅隊工作
 - [heygen-com/hyperframes](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/heygen-com-hyperframes/) — 使用HTML生成動畫影片的框架，專為代理設計。
+- [cathrynlavery/diagram-design](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/cathrynlavery-diagram-design/) — 提供 38 種編輯圖形型別，適用於 Claude Code、Codex 和 Pi，自包含 HTML 和 SVG，無陰影。
 - [Ebony-Vinyl/dsh-our-free-model](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ebony-vinyl-dsh-our-free-model/) — dsh-our-free-model 是一個外掛，讓使用者免費使用前沿模型。
-- [lemomo-ai/lemo-opuscar](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lemomo-ai-lemo-opuscar/) — lemo-opuscar 提供 39 種影片風格，可自訂故事和風格提示。
-- [anthropics/skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/anthropics-skills/) — 公開的Agent Skills儲存庫。
-- [yetone/magpie](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/yetone-magpie/) — 從選單欄存取 Codex 和 Claude Code 的代理程式。
 - [deepseek-ai/deepseek-harness](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/deepseek-ai-deepseek-harness/) — 一切皆可作為外掛的AI代理框架。
-- [career-ops-hq/career-ops](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/career-ops-hq-career-ops/) — 自動化職業搜尋和申請流程的AI代理。
+- [anthropics/skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/anthropics-skills/) — 公開的Agent Skills儲存庫。
+- [lemomo-ai/lemo-opuscar](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lemomo-ai-lemo-opuscar/) — lemo-opuscar 提供 39 種影片風格，可自訂故事和風格提示。
+- [onuncapca1973/patchmind-free-api-for-blender](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/onuncapca1973-patchmind-free-api-for-blender/) — Blender 的免費 AI 外掛，可選擇性地重新材質、風格或雕塑。
+- [elementalsouls/Claude-BugHunter](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/elementalsouls-claude-bughunter/) — Claude Code 程式設計技能包：漏洞狩獵和外部紅隊工作
 - [blader/humanizer](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/blader-humanizer/) — 去除文本中的 AI 記號，使其更自然。
-- [obsidianmd/obsidian-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/obsidianmd-obsidian-skills/) — Obsidian 的代理技能，讓代理使用 Obsidian CLI 和開放格式。
-- [ayghri/i-have-adhd](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ayghri-i-have-adhd/) — 幫助程式碼代理生成適合ADHD使用者的清晰答案。
 - [google/elephant-goldfish-model](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/google-elephant-goldfish-model/) — Google開發的基於LLM的規格驅動開發方法和技能集。
+- [yetone/magpie](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/yetone-magpie/) — 從選單欄存取 Codex 和 Claude Code 的代理程式。
+- [dataelement/dsh-desktop](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataelement-dsh-desktop/) — DeepSeek 機器人桌面版。
 - [tarpetos/mimvox](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tarpetos-mimvox/) — 在個人電腦上複製自己的聲音，支援 60 多種語言的語音合成和影片配音。
-- [emilkowalski/skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/emilkowalski-skills/) — 為設計師和工程師提供技能工具。
-- [paperclipai/paperclip](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/paperclipai-paperclip/) — 用於管理工作場所中代理的開源應用程式。
-- [JuneYaooo/rea-video](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/juneyaooo-rea-video/) — 逆向工程影片，逐鏡分析並提供複製方案。
-- [INK-Q/agy-fast](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ink-q-agy-fast/) — 非侵入式Google Antigravity加速器外掛，減少LLM轉換次數和代幣配額。
-- [kajisho5/ffmpeg-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kajisho5-ffmpeg-skill/) — 本地影片編輯工具，支援42種FFmpeg功能。
-- [monid-ai/monid](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/monid-ai-monid/) — 開放式 AI 工具平臺，提供開發者工具。
+- [obsidianmd/obsidian-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/obsidianmd-obsidian-skills/) — Obsidian 的代理技能，讓代理使用 Obsidian CLI 和開放格式。
 - [addyosmani/agent-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/addyosmani-agent-skills/) — 生產級工程技能，用於 AI 程式設計代理。
+- [emilkowalski/skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/emilkowalski-skills/) — 為設計師和工程師提供技能工具。
+- [ayghri/i-have-adhd](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ayghri-i-have-adhd/) — 幫助程式碼代理生成適合ADHD使用者的清晰答案。
+- [INK-Q/agy-fast](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ink-q-agy-fast/) — 非侵入式Google Antigravity加速器外掛，減少LLM轉換次數和代幣配額。
 - [Vincentwei1021/video-shotcraft](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vincentwei1021-video-shotcraft/) — video-shotcraft 是用於Claude Code和Codex的AI影片技能，提供電影級產品宣傳片模板。
 - [alibaba/open-code-review](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/alibaba-open-code-review/) — 阿里巴巴規模下驗證的程式碼審查工具，結合確定性管道與 LLM 代理。
+- [paperclipai/paperclip](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/paperclipai-paperclip/) — 用於管理工作場所中代理的開源應用程式。
+- [kajisho5/ffmpeg-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kajisho5-ffmpeg-skill/) — 本地影片編輯工具，支援42種FFmpeg功能。
 - [coreyhaines31/marketingskills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/coreyhaines31-marketingskills/) — marketingskills 為 Claude Code 和 AI 代理提供行銷技能，包括 CRO、SEO 等。
-- [milind-soni/OpenMausBot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/milind-soni-openmausbot/) — OpenMausBot 是一個開源的 Grok Bot 替代方案，提供虛擬機器供機器人使用。
+- [JuneYaooo/rea-video](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/juneyaooo-rea-video/) — 逆向工程影片，逐鏡分析並提供複製方案。
+- [career-ops-hq/career-ops](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/career-ops-hq-career-ops/) — 自動化職業搜尋和申請流程的AI代理。
 - [kaomei/stickman-video-director](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kaomei-stickman-video-director/) — 將劇本轉換為多風格動畫stickman影片，適用於無臉YouTube頻道。
+- [achun1107/xianyu-auto-listing](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/achun1107-xianyu-auto-listing/) — 自動化上架工具，支援輸入關鍵字自動生成商品並上架。
 - [alesha-pro/llm.asm](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/alesha-pro-llm-asm/) — llm.asm 是一個使用純 x86-64 NASM 匯編語言的機器學習模型和裸機作業系統。
-- [Aaryan1524/Visualize](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/aaryan1524-visualize/) — 將單行請求轉換為視覺解釋的代理技能。
-- [EL4CTEO/fast-anything](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/el4cteo-fast-anything/) — 使用 AI 代理最佳化應用程式效能的工具。
-- [Egonex-AI/Understand-Anything](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/egonex-ai-understand-anything/) — 將程式碼轉換為可互動探索和查詢的知識圖形工具。
-- [NVIDIA/SkillSpector](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nvidia-skillspector/) — 檢測 AI 代理技能中的安全風險和漏洞的掃描器。
-- [nexu-io/open-design](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nexu-io-open-design/) — 本機優先的開源 Claude Design 替代品：原生桌面 App、259+ skills（+874★）。
-- [Jakeschincariol/day-trader-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jakeschincariol-day-trader-skill/) — Claude的11個日交易技能，用於分析市場和制定交易策略。
-- [garrytan/gstack](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/garrytan-gstack/) — 為Claude Code等AI代理編寫的程式碼提供審查和質量保障。
+- [Minglink/dsh-jailbreak-workflow](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/minglink-dsh-jailbreak-workflow/) — DeepSeek Harness 的視覺軟工作流外掛，用於 LLM 紅隊和安全研究。
 - [beenuar/AiSOC](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/beenuar-aisoc/) — 開源AI安全運營中心，提供警報融合和MITRE ATT&CK調查。
+- [Aaryan1524/Visualize](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/aaryan1524-visualize/) — 將單行請求轉換為視覺解釋的代理技能。
+- [Jakeschincariol/day-trader-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jakeschincariol-day-trader-skill/) — Claude的11個日交易技能，用於分析市場和制定交易策略。
+- [nexu-io/open-design](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nexu-io-open-design/) — 本機優先的開源 Claude Design 替代品：原生桌面 App、259+ skills（+874★）。
+- [sakuraoxo-clio/weiyu-vibevideo-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sakuraoxo-clio-weiyu-vibevideo-skills/) — 餵魚的 AI 剪輯技能，提供個人免費的影片編輯。
+- [google/artemis](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/google-artemis/) — 將自然語言指令轉換為Android自動化指令碼，支援AI程式設計助手。
 - [incoai/splash](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/incoai-splash/) — 適用於Apple矽晶片的本地推理引擎。
 - [mksglu/context-mode](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mksglu-context-mode/) — 最佳化AI程式碼代理的上下文視窗，減少工具輸出。
+- [pierridotite/mobile-agent-testers](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/pierridotite-mobile-agent-testers/) — 使用 Claude Code 代理在多種手機上並行測試的工具。
+- [garrytan/gstack](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/garrytan-gstack/) — 為Claude Code等AI代理編寫的程式碼提供審查和質量保障。
+- [Egonex-AI/Understand-Anything](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/egonex-ai-understand-anything/) — 將程式碼轉換為可互動探索和查詢的知識圖形工具。
 - [n8n-io/nod](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/n8n-io-nod/) — 個人AI助手，可在真實網站上自動化任務。
-- [nano-muse/nanoMuse](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nano-muse-nanomuse/) — 開源個人代理程式，適用於多種裝置。
-- [alchaincyf/huashu-design](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/alchaincyf-huashu-design/) — 在Agent中快速生成網頁、App原型、PPTX等設計。
-- [weavon/weavon](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/weavon-weavon/) — Pandoc 的 Rust 編寫替代品，支援多種格式和功能。
-- [virgiliojr94/book-to-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/virgiliojr94-book-to-skill/) — 將技術書籍轉換為可學習、參考和使用的 AI 技能。
-- [andrewngcanton-gif/MCP-SuperAssistant-G](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/andrewngcanton-gif-mcp-superassistant-g/) — 將Gemini Web轉換為本地程式碼代理。
-- [latent-spaces/brag](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/latent-spaces-brag/) — 將新專案轉換為可分享的啟動影片。
-- [Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ryze-ai-adgent-open-seo-mcp-claude-skills/) — 使用 Ryze AI MCP 聯結器，為 Claude 提供 SEO 稽核、關鍵詞研究、排名追蹤和 AI 引流分析的技能。
-- [shinyobjectz/raea](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/shinyobjectz-raea/) — Render Anything Engine 是一個基於 Rust 和 Bevy 的渲染引擎，支援 3D 和遊戲開發。
-- [Jakeschincariol/replica-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jakeschincariol-replica-skill/) — Eleven 免費的 Claude 技能，用於逆向工程和測試應用程式。
-- [scenario-labs/blender-plugin](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/scenario-labs-blender-plugin/) — Blender 擴充，提供 AI 影像、影片和 3D 材質，並內建 MCP 伺服器。
+- [EL4CTEO/fast-anything](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/el4cteo-fast-anything/) — 使用 AI 代理最佳化應用程式效能的工具。
 - [elie222/rakazo](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/elie222-rakazo/) — 開源 Grok Bot 替代品，可自選模型和沙盒。
-- [Continuum-AI-Corp/OrcaPromptVault](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/continuum-ai-corp-orcapromptvault/) — AI 代理系統提示和開發指南的開放存檔。
-- [MobiusQuant/MobiusDM-Console](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mobiusquant-mobiusdm-console/) — MobiusDM-v2-Lite-4B 的全功能量化研究工作臺。
-- [alchaincyf/nuwa-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/alchaincyf-nuwa-skill/) — 將任何人的思維方式轉換為心智模型，適用於決策和表達。
-- [Leonxlnx/earshot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/leonxlnx-earshot/) — 讓 AI 聽取、審查和生成聲音的程式設計代理耳機，純 CPU 開源。
-- [wangzan101/Mika](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wangzan101-mika/) — Mika 是一個在 Android 裝置上執行的 AI 代理，可自動化操作應用程式和網頁。
-- [qybaihe/bla](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/qybaihe-bla/) — BLA 是一個保護二進位制、Electron 應用程式等免受 AI 反向工程攻擊的防護系統。
-- [mdiri-ai/SoduWork](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mdiri-ai-soduwork/) — 適用於團隊和代理的 AI 原生引擎，支援多代理和自託管。
-- [CopilotKit/OpenBot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/copilotkit-openbot/) — OpenBot 是一個開源的 AI 同事系統，每個代理都有自己的電腦和工具。
-- [everyinfra/seo-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/everyinfra-seo-skills/) — 免費的全球SEO技能套件，適用於多種AI代理和市場平臺。
-- [storytold/filmcraft](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/storytold-filmcraft/) — 使用 Rust 語言重新實現的 Adobe Premiere Pro 開源版本。
-- [DeusData/codebase-memory-mcp](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/deusdata-codebase-memory-mcp/) — 高效能程式碼智慧伺服器，快速索引多種語言的程式碼庫。
-- [bayshier/voicestudio-zh](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/bayshier-voicestudio-zh/) — 開源的ElevenLabs替代品，支援語音克隆、設計和轉寫。
-- [nidhinjs/prompt-master](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nidhinjs-prompt-master/) — 一個為任何 AI 工具生成精確提示的技能，確保零浪費。
-- [vercel-labs/ui](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vercel-labs-ui/) — 為代理程式提供一套建立下一代使用者介面的行為庫。
-- [jiwoochris/artex-global](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jiwoochris-artex-global/) — 全球版的自動化滲透測試框架。
-- [liketrek/TREK](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/liketrek-trek/) — 完整的開源旅行規劃工具，支援即時協作、預算追蹤、離線使用。
-- [KKKKhazix/agent-autoloop](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kkkkhazix-agent-autoloop/) — 讓命令列代理自動執行任務，僅在需要決策時通知使用者。
-- [FlashML-org/FreeVideo](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/flashml-org-freevideo/) — FreeVideo 是一個利用 MiniMax H3 模型生成影片的工具，適用於低 VRAM 裝置。
-- [Oldcircle/geo-sleuth](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/oldcircle-geo-sleuth/) — 使用 AI 和地圖資料找到照片拍攝地點的工具。
-- [dataelement/dsh-desktop](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataelement-dsh-desktop/) — DeepSeek 機器人桌面版。
-- [apimodels/muse-video-prompts](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/apimodels-muse-video-prompts/) — 收集並整理了204個由創作者創作的Muse影片提示，每個提示都有詳細的來源連結。
-- [wanshuiyin/Auto-claude-code-research-in-sleep](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wanshuiyin-auto-claude-code-research-in-sleep/) — 輕量級Markdown技能工具，用於自動化機器學習研究和實驗。
-- [ZJU-REAL/Easel](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zju-real-easel/) — 一個開源 AI 社交媒體代理，用於發現趨勢和內容創作。
-- [Fangx-AI/geo-doctor](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/fangx-ai-geo-doctor/) — GEO醫生是一個生成式引擎最佳化技能，用於評估和最佳化AI助手。
+- [latent-spaces/brag](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/latent-spaces-brag/) — 將新專案轉換為可分享的啟動影片。
+- [whitecircle/halo](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/whitecircle-halo/) — Halo 是一個用於訓練大型語言和多模態模型的開源框架。
 - [koala73/worldmonitor](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/koala73-worldmonitor/) — 即時全球情報儀錶板，整合新聞聚合、地緣政治監控等功能。
-- [scenario-labs/skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/scenario-labs-skills/) — AI代理生成影像、影片、音訊和3D模型的技能集。
+- [virgiliojr94/book-to-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/virgiliojr94-book-to-skill/) — 將技術書籍轉換為可學習、參考和使用的 AI 技能。
+- [scenario-labs/blender-plugin](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/scenario-labs-blender-plugin/) — Blender 擴充，提供 AI 影像、影片和 3D 材質，並內建 MCP 伺服器。
+- [NVIDIA/SkillSpector](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nvidia-skillspector/) — 檢測 AI 代理技能中的安全風險和漏洞的掃描器。
+- [keptaduona/wickline](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/keptaduona-wickline/) — 免費開源圖表應用程式，支援即時加密貨幣、股票等圖表和回測。
+- [wangzan101/Mika](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wangzan101-mika/) — Mika 是一個在 Android 裝置上執行的 AI 代理，可自動化操作應用程式和網頁。
+- [alchaincyf/huashu-design](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/alchaincyf-huashu-design/) — 在Agent中快速生成網頁、App原型、PPTX等設計。
+- [nano-muse/nanoMuse](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nano-muse-nanomuse/) — 開源個人代理程式，適用於多種裝置。
+- [Leonxlnx/earshot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/leonxlnx-earshot/) — 讓 AI 聽取、審查和生成聲音的程式設計代理耳機，純 CPU 開源。
+- [Jakeschincariol/replica-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jakeschincariol-replica-skill/) — Eleven 免費的 Claude 技能，用於逆向工程和測試應用程式。
+- [alchaincyf/nuwa-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/alchaincyf-nuwa-skill/) — 將任何人的思維方式轉換為心智模型，適用於決策和表達。
+- [Continuum-AI-Corp/OrcaPromptVault](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/continuum-ai-corp-orcapromptvault/) — AI 代理系統提示和開發指南的開放存檔。
+- [CopilotKit/OpenBot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/copilotkit-openbot/) — OpenBot 是一個開源的 AI 同事系統，每個代理都有自己的電腦和工具。
+- [qybaihe/bla](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/qybaihe-bla/) — BLA 是一個保護二進位制、Electron 應用程式等免受 AI 反向工程攻擊的防護系統。
+- [FlashML-org/FreeVideo](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/flashml-org-freevideo/) — FreeVideo 是一個利用 MiniMax H3 模型生成影片的工具，適用於低 VRAM 裝置。
 - [ankurmans/caldrin-search-oss](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ankurmans-caldrin-search-oss/) — 一個自建的 SEO 和 AI 能見度平臺，可在 Cloudflare 上自託管。
-- [acasoq-web/BananaV](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/acasoq-web-bananav/) — BananaV 是一個免費的開源影片編輯器，適用於 Windows 和 Linux，提供軌道時間軸、多層效果、OpenFX 和 VST 3 主機。
-- [LunarXuan/image-prompt-reverse](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lunarxuan-image-prompt-reverse/) — 高精度影像反推提示詞的AI技能。
+- [shinyobjectz/raea](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/shinyobjectz-raea/) — Render Anything Engine 是一個基於 Rust 和 Bevy 的渲染引擎，支援 3D 和遊戲開發。
+- [andrewngcanton-gif/MCP-SuperAssistant-G](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/andrewngcanton-gif-mcp-superassistant-g/) — 將Gemini Web轉換為本地程式碼代理。
+- [DeusData/codebase-memory-mcp](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/deusdata-codebase-memory-mcp/) — 高效能程式碼智慧伺服器，快速索引多種語言的程式碼庫。
 - [KKKKhazix/AIHOT](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kkkkhazix-aihot/) — AIHOT 是一個自動生成熱點新聞和日報的網站框架。
 - [meka-im/google-trends-for-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/meka-im-google-trends-for-agent/) — AI 代理使用的開源 pytrends 替代方案。
-- [DozenTwelve/Papermorph](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dozentwelve-papermorph/) — 將書籍轉換為動畫、有聲、互動式網頁體驗的AI技能。
-- [Get-Concord-AI/concord-mcp](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/get-concord-ai-concord-mcp/) — 一個即時通訊工具，用於程式設計代理之間的協作和溝通。
-- [phuryn/pm-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/phuryn-pm-skills/) — PM 技能市場：涵蓋發現到增長的 100 多種代理技能和外掛。
-- [kurbaitaev/ghost-editor](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kurbaitaev-ghost-editor/) — 一款開源AI影片編輯器，可將原始影片轉換為成品。
-- [Juneo-Lab/decision-forge](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/juneo-lab-decision-forge/) — 將組織政策編譯為可驗證的決策訓練資料。
-- [Johnson-Durui/Companion-Space](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/johnson-durui-companion-space/) — 一款本地優先的二次元陪伴學習應用，結合虛擬角色和語音AI，支援自我託管。
-- [HKUDS/nanobot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hkuds-nanobot/) — 輕量級、開源的 AI 代理，適用於工具、聊天和工作流程。
-- [onehumanbeing/esp32-iphone-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/onehumanbeing-esp32-iphone-agent/) — 使用ESP32控制iPhone的AI代理。
-- [modelcontextprotocol/servers](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/modelcontextprotocol-servers/) — 提供模型上下文協議的伺服器。
-- [anbeime/skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/anbeime-skill/) — 提供涵蓋多個領域的技能包商店，自動抓取 GitHub 上的 Skills 專案並整理。
-- [google/artemis](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/google-artemis/) — 將自然語言指令轉換為Android自動化指令碼，支援AI程式設計助手。
-- [wzyn20051216/solidworks-automation-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wzyn20051216-solidworks-automation-skill/) — solidworks-automation-skill 是一個用於桌面 CAD 自動化的可靠 AI 工具包。
-- [converge-ai-labs/agent-foundation](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/converge-ai-labs-agent-foundation/) — 開源 AI 代理管理平臺，支援多供應商，具備管理控制台。
+- [vercel-labs/ui](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vercel-labs-ui/) — 為代理程式提供一套建立下一代使用者介面的行為庫。
+- [jiwoochris/artex-global](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jiwoochris-artex-global/) — 全球版的自動化滲透測試框架。
+- [storytold/filmcraft](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/storytold-filmcraft/) — 使用 Rust 語言重新實現的 Adobe Premiere Pro 開源版本。
+- [everyinfra/seo-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/everyinfra-seo-skills/) — 免費的全球SEO技能套件，適用於多種AI代理和市場平臺。
 - [Renakoni/VoiceBag](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/renakoni-voicebag/) — Android 端的離線多模型 TTS 和音色克隆工具。
-- [goodnight000/api-anything](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/goodnight000-api-anything/) — 將網站轉換為 API，供代理呼叫。
-- [JamesDimachkie/make-the-film](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jamesdimachkie-make-the-film/) — 讓程式碼代理根據開放題目製作短片和動畫。
-- [bojieli/ai-infra-book](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/bojieli-ai-infra-book/) — 深入理解 AI 基礎設施的開源書稿，量化分析與系統設計。
-- [SnailSploit/Claude-Red](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/snailsploit-claude-red/) — 為Claude技能系統設計的進攻性安全技能庫。
-- [dansugc/reverse-engineer-marketing](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dansugc-reverse-engineer-marketing/) — 透過 CLI 和 MCP 伺服器分析競品行銷策略，提供廣告、SEO 等資料。
-- [XiaoyeCodes/code-animation-prompts](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/xiaoyecodes-code-animation-prompts/) — 提供 341 種程式碼動畫風格提示詞，支援 HTML 影片渲染。
-- [Zen-Labs-Corp/hatamoto](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zen-labs-corp-hatamoto/) — 快速、安全的自託管內容管理系統，支援 WebAssembly 外掛。
-- [sao-coding/locus](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sao-coding-locus/) — 快速平滑的資料庫客戶端。
-- [kingcharleslzy-ai/DSH-Spicy](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kingcharleslzy-ai-dsh-spicy/) — 完美適配 Purge 的 NSFW 內容創作外掛，支援自託管模型創作成人向影像和影片。
-- [lixiaoxiao9888-create/manju-laoli-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lixiaoxiao9888-create-manju-laoli-skill/) — AIGC短劇全流程技能，涵蓋劇本創作和資產管理。
-- [Vincentwei1021/anything2explainer](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vincentwei1021-anything2explainer/) — 將任何主題轉換成帶有語音和字幕的動畫解說影片。
-- [Appllama/appllama-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/appllama-appllama-skills/) — 將熱門應用程式轉換成高品質手機螢幕的 AI 技能。
-- [vAPI-Network/vapi-network](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vapi-network-vapi-network/) — 美國使用者控制的支付系統。
-- [youngyangyang04/llm-master](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/youngyangyang04-llm-master/) — 大模型全棧學習路徑與中文教程，涵蓋提示工程、RAG、AI Agent 等。
-- [jaikydota/kk-mix](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jaikydota-kk-mix/) — Windows 系統下的批次影片編輯工具，具備多種批處理功能。
-- [Agents365-ai/drawio-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/agents365-ai-drawio-skill/) — 根據自然語言生成draw.io圖形的技能外掛。
-- [leemysw/yovoice](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/leemysw-yovoice/) — 開源語音合成應用，支援語音克隆和情緒控制。
-- [timoncool/YuE2-Studio](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/timoncool-yue2-studio/) — 本地 AI 歌曲生成器，可在 Windows 上生成完整歌曲和樂譜。
-- [gufo-org/gufo](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/gufo-org-gufo/) — AMD Strix Halo 的開放原始碼 AI 引擎。
-- [mutonby/openshorts](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mutonby-openshorts/) — 使用AI自動生成短影片的工具，可自託管或雲端使用。
-- [OthmanAdi/planning-with-files](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/othmanadi-planning-with-files/) — 基於Manus風格持久化Markdown計劃的Claude程式碼技能。
-- [titanwings/distilly](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/titanwings-distilly/) — Distilly 將想法轉化為可重用的技能，適用於任何代理或機器人。
-- [JimLiu/baoyu-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jimliu-baoyu-skills/) — 包含多種代理技能和外掛的集合庫。
-- [vybenetwork/solana-mcp-vybe](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vybenetwork-solana-mcp-vybe/) — 公開的Vybe Solana API元資料 registry。
-- [HeyChengC/vibe-knowledge-film](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/heychengc-vibe-knowledge-film/) — 自動生成抖音爆款知識短片的技能。
-- [microsoft/TokenEconomizer](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/microsoft-tokeneconomizer/) — TokenEconomizer 是一個基於經驗的黑盒成本控制工具，用於編碼代理。
-- [lumtekvn/lumreels](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lumtekvn-lumreels/) — 將文字轉換為垂直影片的AI程式碼生成器。
-- [Vincentwei1021/video-talkcraft](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vincentwei1021-video-talkcraft/) — 將Claude程式碼轉換為動畫設計工作室的技能。
-- [Vibha-Ramprakash/claude-video-effects](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vibha-ramprakash-claude-video-effects/) — Claude Code的51種免費影片效果外掛。
-- [neuregex/freefield](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/neuregex-freefield/) — 開源影像生成平臺，提供120個影像、影片、視覺效果和音訊應用。
-- [OneBoxCream/DyLoMo-DiT](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/oneboxcream-dylomo-dit/) — 動態迴圈專家混合模型的官方實現。
-- [sobranie2406/modureader](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sobranie2406-modureader/) — 跨平臺的電子書和 PDF 讀取器，支援 OCR 和文字轉語音。
-- [yexi-by/dsh-unrestricted](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/yexi-by-dsh-unrestricted/) — dsh-unrestricted 是一個解除模型限制的 DeepSeek 外掛。
-- [haziqahmedqasmi/PeakCut](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/haziqahmedqasmi-peakcut/) — AI 剪輯工具，適用於長影片和直播。
-- [udaysharmadev/Gravitas](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/udaysharmadev-gravitas/) — Gravitas 強制 Gemini 檢查檔案並計劃變更，確保編輯後有實際證據。
-- [LemonFace0309/charles-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lemonface0309-charles-skills/) — Claude Code 和 Codex 的設計和編輯技能。
-- [TalyxTerminal/TalyxTerminal](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/talyxterminal-talyxterminal/) — 本地開源金融終端，提供圖表、量化研究和AI代理。
-- [different-ai/openwork](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/different-ai-openwork/) — Claude Cowork的開源替代方案，支援本地執行的大型語言模型。
-- [BYTEX-TRADE/bytex](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/bytex-trade-bytex/) — bytex 是一個適用於 .NET 的事件驅動演算法交易引擎，可在回測、模擬和實盤交易中使用。
-- [SoMarkAI/OXR](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/somarkai-oxr/) — 高精度和速度的開原始檔解析模型。
-- [andyhuo520/vibe-knowledge](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/andyhuo520-vibe-knowledge/) — 將知識點轉換成有旁白、每句有來源的精品知識短片。
-- [aoci-spec/aoci-code](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/aoci-spec-aoci-code/) — 一個持久的、Git 版本化的程式碼庫和資料庫模式地圖，供程式碼代理在操作前讀取。本地優先的 MCP 伺服器和 CLI。
-- [Bruce848647703/Atlas-MultiAsset-Advisor](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/bruce848647703-atlas-multiasset-advisor/) — 一個由 DeepSeek 驅動的多資產投資顧問，提供風險評估、策略配置和宏觀因素融合等功能。
-- [opensetlabs/openset-llm](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/opensetlabs-openset-llm/) — 在普通CPU上快速執行大型語言模型的本地伺服器。
-- [boringmarketer/boring-marketing-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/boringmarketer-boring-marketing-skills/) — 為 AI 最佳化 31 種免費行銷技能，涵蓋研究、定位和內容創作。
-- [DSH-APP/DSHA](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dsh-app-dsha/) — 手機上執行 DeepSeek Harness，無需 ROOT 和 Termux。
-- [googleworkspace/cli](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/googleworkspace-cli/) — Google Workspace CLI，提供 Drive、Gmail 等服務的命令列工具。
-- [Nanako0129/sepia](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nanako0129-sepia/) — Claude程式碼的去AI化寫作技能，適用於小說和專業散文。
-- [joeseesun/opus-video-prompts](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/joeseesun-opus-video-prompts/) — 使用Claude Opus 5.5生成動畫影片的提示詞和案例。
-- [D3voz/openjutsu](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/d3voz-openjutsu/) — 用於替換影片中角色的開源工具。
-- [zgsfsec/Full-Chain-Sentinel-System](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zgsfsec-full-chain-sentinel-system/) — 集多功能於一身的網路安全監控系統。
-- [jordan-gibbs/hyperresearch](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jordan-gibbs-hyperresearch/) — 將 Claude Code 或 Codex 轉換為智慧研究代理，收集、搜尋並綜合網路研究，建立可持續擴充套件的 wiki。
-- [flizzywine/dsh-tavern](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/flizzywine-dsh-tavern/) — 基於DSH的遊戲Agent，相容SillyTavern生態，可在手機上玩。
+- [weavon/weavon](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/weavon-weavon/) — Pandoc 的 Rust 編寫替代品，支援多種格式和功能。
+- [Oldcircle/geo-sleuth](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/oldcircle-geo-sleuth/) — 使用 AI 和地圖資料找到照片拍攝地點的工具。
+- [wanshuiyin/Auto-claude-code-research-in-sleep](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wanshuiyin-auto-claude-code-research-in-sleep/) — 輕量級Markdown技能工具，用於自動化機器學習研究和實驗。
+- [KKKKhazix/agent-autoloop](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kkkkhazix-agent-autoloop/) — 讓命令列代理自動執行任務，僅在需要決策時通知使用者。
+- [mdiri-ai/SoduWork](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mdiri-ai-soduwork/) — 適用於團隊和代理的 AI 原生引擎，支援多代理和自託管。
+- [Get-Concord-AI/concord-mcp](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/get-concord-ai-concord-mcp/) — 一個即時通訊工具，用於程式設計代理之間的協作和溝通。
+- [keirioriawy1989/freelane](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/keirioriawy1989-freelane/) — 免費的 AI API，提供多種模型的 OpenAI 相容端點。
 - [AienTech/dossier](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/aientech-dossier/) — 自建職業求職應用程式，根據你的個人資料自動生成量身定製的履歷和自傳。
 - [trailhq/Trail-Code](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/trailhq-trail-code/) — 加速 Claude Code 和其他程式設計代理的效能，降低成本。
+- [nyosegawa/speech.cpp](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nyosegawa-speech-cpp/) — 使用C++進行語音合成、語音識別和語音活動檢測的工具。
+- [wzyn20051216/solidworks-automation-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wzyn20051216-solidworks-automation-skill/) — solidworks-automation-skill 是一個用於桌面 CAD 自動化的可靠 AI 工具包。
+- [LunarXuan/image-prompt-reverse](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lunarxuan-image-prompt-reverse/) — 高精度影像反推提示詞的AI技能。
+- [synvia-corp/Open-Higgsfield](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/synvia-corp-open-higgsfield/) — 免費的開源 AI 影片、圖片和音訊工作室，提供多種模型和 CLI。
+- [phuryn/pm-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/phuryn-pm-skills/) — PM 技能市場：涵蓋發現到增長的 100 多種代理技能和外掛。
+- [anbeime/skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/anbeime-skill/) — 提供涵蓋多個領域的技能包商店，自動抓取 GitHub 上的 Skills 專案並整理。
+- [nidhinjs/prompt-master](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nidhinjs-prompt-master/) — 一個為任何 AI 工具生成精確提示的技能，確保零浪費。
+- [microsoft/TokenEconomizer](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/microsoft-tokeneconomizer/) — TokenEconomizer 是一個基於經驗的黑盒成本控制工具，用於編碼代理。
+- [opensetlabs/openset-llm](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/opensetlabs-openset-llm/) — 在普通CPU上快速執行大型語言模型的本地伺服器。
+- [converge-ai-labs/agent-foundation](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/converge-ai-labs-agent-foundation/) — 開源 AI 代理管理平臺，支援多供應商，具備管理控制台。
+- [JamesDimachkie/make-the-film](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jamesdimachkie-make-the-film/) — 讓程式碼代理根據開放題目製作短片和動畫。
+- [JimLiu/baoyu-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jimliu-baoyu-skills/) — 包含多種代理技能和外掛的集合庫。
+- [ZJU-REAL/Easel](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zju-real-easel/) — 一個開源 AI 社交媒體代理，用於發現趨勢和內容創作。
+- [SnailSploit/Claude-Red](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/snailsploit-claude-red/) — 為Claude技能系統設計的進攻性安全技能庫。
+- [onehumanbeing/esp32-iphone-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/onehumanbeing-esp32-iphone-agent/) — 使用ESP32控制iPhone的AI代理。
+- [MobiusQuant/MobiusDM-Console](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mobiusquant-mobiusdm-console/) — MobiusDM-v2-Lite-4B 的全功能量化研究工作臺。
+- [DozenTwelve/Papermorph](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dozentwelve-papermorph/) — 將書籍轉換為動畫、有聲、互動式網頁體驗的AI技能。
+- [SoMarkAI/OXR](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/somarkai-oxr/) — 高精度和速度的開原始檔解析模型。
+- [Zen-Labs-Corp/hatamoto](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zen-labs-corp-hatamoto/) — 快速、安全的自託管內容管理系統，支援 WebAssembly 外掛。
+- [mutonby/openshorts](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mutonby-openshorts/) — 使用AI自動生成短影片的工具，可自託管或雲端使用。
+- [lixiaoxiao9888-create/manju-laoli-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lixiaoxiao9888-create-manju-laoli-skill/) — AIGC短劇全流程技能，涵蓋劇本創作和資產管理。
+- [Vincentwei1021/anything2explainer](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vincentwei1021-anything2explainer/) — 將任何主題轉換成帶有語音和字幕的動畫解說影片。
+- [flizzywine/dsh-tavern](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/flizzywine-dsh-tavern/) — 基於DSH的遊戲Agent，相容SillyTavern生態，可在手機上玩。
+- [Vibha-Ramprakash/claude-video-effects](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vibha-ramprakash-claude-video-effects/) — Claude Code的51種免費影片效果外掛。
+- [neuregex/freefield](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/neuregex-freefield/) — 開源影像生成平臺，提供120個影像、影片、視覺效果和音訊應用。
+- [dansugc/reverse-engineer-marketing](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dansugc-reverse-engineer-marketing/) — 透過 CLI 和 MCP 伺服器分析競品行銷策略，提供廣告、SEO 等資料。
+- [modelcontextprotocol/servers](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/modelcontextprotocol-servers/) — 提供模型上下文協議的伺服器。
+- [scenario-labs/skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/scenario-labs-skills/) — AI代理生成影像、影片、音訊和3D模型的技能集。
+- [Carol-lyh/Jeveration](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/carol-lyh-jeveration/) — Jeveration 是一個使用 PyTorch 的影像生成系統，支援文字轉影像和視覺語言模型。
+- [bojieli/ai-infra-book](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/bojieli-ai-infra-book/) — 深入理解 AI 基礎設施的開源書稿，量化分析與系統設計。
+- [bayshier/voicestudio-zh](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/bayshier-voicestudio-zh/) — 開源的ElevenLabs替代品，支援語音克隆、設計和轉寫。
+- [liketrek/TREK](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/liketrek-trek/) — 完整的開源旅行規劃工具，支援即時協作、預算追蹤、離線使用。
+- [Juneo-Lab/decision-forge](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/juneo-lab-decision-forge/) — 將組織政策編譯為可驗證的決策訓練資料。
+- [kingcharleslzy-ai/DSH-Spicy](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kingcharleslzy-ai-dsh-spicy/) — 完美適配 Purge 的 NSFW 內容創作外掛，支援自託管模型創作成人向影像和影片。
+- [goodnight000/api-anything](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/goodnight000-api-anything/) — 將網站轉換為 API，供代理呼叫。
+- [googleworkspace/cli](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/googleworkspace-cli/) — Google Workspace CLI，提供 Drive、Gmail 等服務的命令列工具。
+- [acasoq-web/BananaV](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/acasoq-web-bananav/) — BananaV 是一個免費的開源影片編輯器，適用於 Windows 和 Linux，提供軌道時間軸、多層效果、OpenFX 和 VST 3 主機。
+- [OthmanAdi/planning-with-files](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/othmanadi-planning-with-files/) — 基於Manus風格持久化Markdown計劃的Claude程式碼技能。
+- [kurbaitaev/ghost-editor](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kurbaitaev-ghost-editor/) — 一款開源AI影片編輯器，可將原始影片轉換為成品。
+- [apimodels/muse-video-prompts](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/apimodels-muse-video-prompts/) — 收集並整理了204個由創作者創作的Muse影片提示，每個提示都有詳細的來源連結。
+- [HeyChengC/vibe-knowledge-film](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/heychengc-vibe-knowledge-film/) — 自動生成抖音爆款知識短片的技能。
+- [udaysharmadev/Gravitas](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/udaysharmadev-gravitas/) — Gravitas 強制 Gemini 檢查檔案並計劃變更，確保編輯後有實際證據。
+- [vAPI-Network/vapi-network](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vapi-network-vapi-network/) — 美國使用者控制的支付系統。
+- [jaikydota/kk-mix](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jaikydota-kk-mix/) — Windows 系統下的批次影片編輯工具，具備多種批處理功能。
+- [andyhuo520/vibe-knowledge](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/andyhuo520-vibe-knowledge/) — 將知識點轉換成有旁白、每句有來源的精品知識短片。
+- [ClickHouse/loom](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/clickhouse-loom/) — 提供長期共享記憶和程式碼索引，讓 AI 代理可以搜尋檔案和程式碼，並在編輯時自動顯示相關記憶。
+- [HKUDS/nanobot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hkuds-nanobot/) — 輕量級、開源的 AI 代理，適用於工具、聊天和工作流程。
+- [WeWorker/WeWorker](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/weworker-weworker/) — 開源桌面 AI 助手，可在網站上執行真實操作。
+- [sao-coding/locus](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sao-coding-locus/) — 快速平滑的資料庫客戶端。
+- [haziqahmedqasmi/PeakCut](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/haziqahmedqasmi-peakcut/) — AI 剪輯工具，適用於長影片和直播。
+- [heymrun/heym](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/heymrun-heym/) — 自託管的 AI 工作流自動化平臺，具備視覺畫布、代理和監控功能。
+- [timoncool/YuE2-Studio](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/timoncool-yue2-studio/) — 本地 AI 歌曲生成器，可在 Windows 上生成完整歌曲和樂譜。
+- [blixvip/NullMotion](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/blixvip-nullmotion/) — NullMotion 是一個動畫預覽工具，將黑白草圖轉換成完整的動畫廣告，支援 MP4 出口。
+- [Zleap-AI/SAG-Wiki](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zleap-ai-sag-wiki/) — 輕量級知識庫，快速索引和精確檢索。
+- [adventists-ai/sophon-realtime](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/adventists-ai-sophon-realtime/) — 全雙工語音模型，支援即時語音克隆和表達性語音生成。
+- [different-ai/openwork](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/different-ai-openwork/) — Claude Cowork的開源替代方案，支援本地執行的大型語言模型。
+- [vybenetwork/solana-mcp-vybe](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vybenetwork-solana-mcp-vybe/) — 公開的Vybe Solana API元資料 registry。
+- [aoci-spec/aoci-code](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/aoci-spec-aoci-code/) — 一個持久的、Git 版本化的程式碼庫和資料庫模式地圖，供程式碼代理在操作前讀取。本地優先的 MCP 伺服器和 CLI。
+- [XiaoyeCodes/code-animation-prompts](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/xiaoyecodes-code-animation-prompts/) — 提供 341 種程式碼動畫風格提示詞，支援 HTML 影片渲染。
+- [LemonFace0309/charles-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lemonface0309-charles-skills/) — Claude Code 和 Codex 的設計和編輯技能。
+- [titanwings/distilly](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/titanwings-distilly/) — Distilly 將想法轉化為可重用的技能，適用於任何代理或機器人。
+- [yexi-by/dsh-unrestricted](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/yexi-by-dsh-unrestricted/) — dsh-unrestricted 是一個解除模型限制的 DeepSeek 外掛。
+- [teng-lin/notebooklm-py](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/teng-lin-notebooklm-py/) — Google NotebookLM的非官方Python API及代理技能。
+- [tonhowtf/omniget](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tonhowtf-omniget/) — AI代理客戶端協議，支援多種下載和管理功能。
+- [mdpsec/bug-bounty-hunting-prompts](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mdpsec-bug-bounty-hunting-prompts/) — 提供結構化、證據為先的漏洞獎勵狩獵工作流程重用提示。
+- [D3voz/openjutsu](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/d3voz-openjutsu/) — 用於替換影片中角色的開源工具。
+- [Vincentwei1021/video-talkcraft](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vincentwei1021-video-talkcraft/) — 將Claude程式碼轉換為動畫設計工作室的技能。
+- [Johnson-Durui/Companion-Space](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/johnson-durui-companion-space/) — 一款本地優先的二次元陪伴學習應用，結合虛擬角色和語音AI，支援自我託管。
+- [JoasASantos/REA-Prompts](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/joasasantos-rea-prompts/) — REAP 提供了用於逆向工程的提示，幫助使用者克隆或分解程式。
+- [Agents365-ai/drawio-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/agents365-ai-drawio-skill/) — 根據自然語言生成draw.io圖形的技能外掛。
+- [Nanako0129/sepia](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nanako0129-sepia/) — Claude程式碼的去AI化寫作技能，適用於小說和專業散文。
+- [leemysw/yovoice](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/leemysw-yovoice/) — 開源語音合成應用，支援語音克隆和情緒控制。
+- [QingYunA/answer-me-with-html](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/qingyuna-answer-me-with-html/) — 讓 AI 用 HTML 頁面回答複雜問題。
 - [datamllab/OpenEBFM](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/datamllab-openebfm/) — 用於訓練和擴充套件能量基礎模型的開源程式碼。
 - [jaikydota/BullFlow](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jaikydota-bullflow/) — 企業級知識庫和內容自動化生產的開源解決方案。
-- [jaisurya-dev-art/rigby2d](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jaisurya-dev-art-rigby2d/) — 一個開源的 2D 動畫編輯器，支援骨骼動畫和物理模擬。
-- [HeyChengC/wallstreet-explainer](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/heychengc-wallstreet-explainer/) — 設計和生成財經或科技解讀短片的工具。
-- [datamllab/LoopTitan](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/datamllab-looptitan/) — 開放式PyTorch架構，支援迴圈專家混合模型。
-- [JakeATX/llamAmpere](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jakeatx-llamampere/) — 針對NVIDIA Ampere GPU最佳化的llama.cpp分支。
-- [tonhowtf/omniget](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tonhowtf-omniget/) — AI代理客戶端協議，支援多種下載和管理功能。
-- [LearnPrompt/awesome-seedance](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/learnprompt-awesome-seedance/) — Seedance 2.5/2.0 指令庫，包含大量驗證過的案例和範本。
-- [NB-Corp/gpt-with-taste](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nb-corp-gpt-with-taste/) — 為GPT系統提供更好的判斷和引導，減少繁瑣的設定流程。
-- [theonetrade/pynecore-strategies](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/theonetrade-pynecore-strategies/) — 將 TradingView 社群策略和指標轉譯成 Python，可在任何 CCXT 交易所進行離線回測。
-- [Luxvanyu/prompt-craft](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/luxvanyu-prompt-craft/) — 將想法轉換為AI繪圖提示詞的工具。
-- [Manavarya09/design-extract](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/manavarya09-design-extract/) — 從網站提取完整設計系統的Chrome擴充功能，支援多平臺發射器。
-- [skyhook-io/radar](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/skyhook-io-radar/) — 開源 Kubernetes 介面，提供拓撲、事件時間軸和服務流量等視覺化。
-- [FlorianBruniaux/claude-code-ultimate-guide](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/florianbruniaux-claude-code-ultimate-guide/) — Claude Code 的全面指南，涵蓋從初學者到高階使用者的所有內容。
-- [teng-lin/notebooklm-py](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/teng-lin-notebooklm-py/) — Google NotebookLM的非官方Python API及代理技能。
-- [JoasASantos/REA-Prompts](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/joasasantos-rea-prompts/) — REAP 提供了用於逆向工程的提示，幫助使用者克隆或分解程式。
-- [Ebony-Vinyl/EAC-design-world](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ebony-vinyl-eac-design-world/) — EAC-design-world 是一個用於本地影片設計的外掛，提供多軌剪輯和設計模板。
-- [WeWorker/WeWorker](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/weworker-weworker/) — 開源桌面 AI 助手，可在網站上執行真實操作。
-- [keptaduona/wickline](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/keptaduona-wickline/) — 免費開源圖表應用程式，支援即時加密貨幣、股票等圖表和回測。
-- [rome-os/rome](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/rome-os-rome/) — 遞迴代理作業系統，開源替代Grok Bot和Meta的Muse。
-- [whitecircle/halo](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/whitecircle-halo/) — Halo 是一個用於訓練大型語言和多模態模型的開源框架。
-- [pallavi-shekhar/ai-engineering-interview-questions-company-wise](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/pallavi-shekhar-ai-engineering-interview-questions-company-wise/) — AI工程師面試 cheatsheet，提供各大公司的面試題目與解答。
-- [JGRFW/comfyui-AICG3D](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jgrfw-comfyui-aicg3d/) — 將 ComfyUI-MiniMaxH3-Easy 和 Goohai-MiniMax-H3 整合為一個 MiniMax H3 創作平臺。
-- [vincentsch/explainroo](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vincentsch-explainroo/) — 使用AI代理生成解說影片和產品演示。
-- [edenfunf/reelmimic](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/edenfunf-reelmimic/) — 讓AI根據喜愛的影片風格生成新影片。
-- [zhanghao123vip/ai-manju-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zhanghao123vip-ai-manju-skills/) — 生成漫畫劇全流程的AI技能，包括企劃案、圖資提示詞等。
-- [nace-ai/kapitsa](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nace-ai-kapitsa/) — Kapitsa 是一個為 Qwen 和 Nemotron 最佳化的快速蘋果晶片推理引擎，相容 OpenAI 和 Anthropic API。
-- [0xS4N4TG/papercut-explainer](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/0xs4n4tg-papercut-explainer/) — papercut-explainer 是一個使用程式碼代理生成剪紙風格的解說影片工具。
-- [VanGong1999/FDE](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vangong1999-fde/) — AI 部署工程師知識庫，涵蓋多個 AI 領域。
-- [Boltdiaqueduct/VoiceStudio-Local](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/boltdiaqueduct-voicestudio-local/) — 社群分支的 VoiceStudio，開源的本地化語音克隆和轉錄工具。
-- [nanocoai/nanoclaw](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nanocoai-nanoclaw/) — 輕量級的 OpenClaw 替代方案，安全執行在容器中。
-- [MinishLab/semble](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/minishlab-semble/) — 快速且精確的程式碼搜尋工具，比 grep+read 少用約 98% 的 token。
-- [nitrocloudofficial/nitrostack](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nitrocloudofficial-nitrostack/) — 全端TypeScript框架，用於構建和部署生產級別的MCP伺服器及原生AI應用。
-- [modelcontextprotocol/python-sdk](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/modelcontextprotocol-python-sdk/) — 官方 Python SDK，用於 Model Context Protocol 伺服器和客戶端。
-- [YeJe-cpu/SeeCut](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/yeje-cpu-seecut/) — SeeCut 是一個自動剪輯真人口播或數字人影片的 AI 編輯器。
-- [QingYunA/answer-me-with-html](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/qingyuna-answer-me-with-html/) — 讓 AI 用 HTML 頁面回答複雜問題。
-- [liupig/xiaokeai](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/liupig-xiaokeai/) — 開源的本地 3D 虛擬伴侶，支援多種語言和功能。
-- [heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/heqiangdiao-wq-ai-cross-border-ecommerce-agent-toolkit/) — AI-Cross-Border-Ecommerce-Agent-Toolkit 是一個用於跨境電商的智慧運營工具。
-- [zeekk0/OpenAmika](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zeekk0-openamika/) — OpenAmika 是一個開放原始碼的 AI 伴侶，具有 Live2D 外觀和即時語音功能。
-- [OmniJev/Flide](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/omnijev-flide/) — 極速決策模型推理引擎。
-- [Zleap-AI/SAG-Wiki](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zleap-ai-sag-wiki/) — 輕量級知識庫，快速索引和精確檢索。
-- [Valen-Team/Roller](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/valen-team-roller/) — 將代理執行轉換為訓練資料，支援多種代理元件和任務評估。
-- [wici-ai/inferssd](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wici-ai-inferssd/) — 從 SSD 流式傳輸 MoE 專家以執行大型模型。
-- [celiarceron-byte/virtual-card-usdt-anthropic-enterprise-claude-team-vcc](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/celiarceron-byte-virtual-card-usdt-anthropic-enterprise-claude-team-vcc/) — 解析 Anthropic 企業級 Claude 團隊席位採購方案。
-- [sous-labs/songe](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sous-labs-songe/) — Songe 是一個用於本地模型訓練的引擎，利用閒置計算資源。
-- [agents-universe/agents-universe](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/agents-universe-agents-universe/) — 數字分身協作平臺，共享智慧體和專案上下文，促進團隊協作。
-- [oomol-lab/open-connector](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/oomol-lab-open-connector/) — 開源認證門戶，連線SaaS供應商與AI代理。
-- [ralksta/ComfyUI-Photoshoot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ralksta-comfyui-photoshoot/) — 建立一致的角色，拍攝不同姿勢和角度的照片。
-- [datawhalechina/zero-to-sglang](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/datawhalechina-zero-to-sglang/) — zero-to-sglang 是一個系統化的 SGLang 教程，幫助開發者掌握大模型推理。
-- [wanshuiyin/HERO-Anti-OverDefense](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wanshuiyin-hero-anti-overdefense/) — 防止程式碼代理程式過度防禦的合同，適用於多種 AI 系統。
-- [SelmiAbderrahim/rankme.fast](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/selmiabderrahim-rankme-fast/) — 自建的SEO平臺。
-- [aa1143/NamiGPT](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/aa1143-namigpt/) — 從零開始手寫GPT-2教程，適合初學大模型開發。
-- [LeoYeAI/agent-master-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/leoyeai-agent-master-skills/) — 包含 2700 多種 AI 技能的收藏，涵蓋程式設計、行銷、設計、金融等領域，適用於多種代理系統。
-- [liuhaisi2026212-maker/taishang-laojun](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/liuhaisi2026212-maker-taishang-laojun/) — 抖音/小紅書影片創作 Skill，自動生成標題和口播稿。
-- [NVlabs/alpamayo2-edge](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nvlabs-alpamayo2-edge/) — NVIDIA 的 Alpamayo 2 Edge 是一個 20 億引數的車載推理視覺語言行動模型。
-- [Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/keys-wasserman-imagination-studio-by-keys-wasserman/) — 一個基於 TensorFold 的 AI 影片工作室，支援 Mac 和 NVIDIA DGX Spark，用於影片創作和渲染。
-- [Jatin-Roopchandani/LORE](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jatin-roopchandani-lore/) — 將電子書轉換為知識圖譜，並能回答問題而不洩露後續章節內容。
-- [TabularisDB/tabularis](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tabularisdb-tabularis/) — 開源資料庫客戶端，支援 PostgreSQL、MySQL/MariaDB 和 SQLite。
-- [XiaoDuoYa/codex-with-chatgpt](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/xiaoduoya-codex-with-chatgpt/) — 使用 ChatGPT 當作規劃大腦，同時利用 Codex 進行具體操作。
-- [himovo/movo](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/himovo-movo/) — 將DeepSeek Harness轉換為具知識、深入研究、內容生成等功能的企業級代理平臺。
-- [galleonlabs/hypergrok-trading-desk](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/galleonlabs-hypergrok-trading-desk/) — Hyperliquid 的 Grok 交易機器人，支援多個 AI 模型。
-- [HamSanders/soundbox](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hamsanders-soundbox/) — 免費開源的音效生成工具，支援音訊生成、文字轉語音和語音克隆。
-- [alchaincyf/zhangxuefeng-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/alchaincyf-zhangxuefeng-skill/) — 張雪峰的認知作業系統，提供高考和職業規劃的實戰框架。
-- [adventists-ai/sophon-realtime](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/adventists-ai-sophon-realtime/) — 全雙工語音模型，支援即時語音克隆和表達性語音生成。
-- [cloudoyx/any-audio](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/cloudoyx-any-audio/) — 使用 AI 工具包進行音訊製作，支援樣本樂器、時間軸編排和多軌混音。
-- [modelflare-ai/AnyModelBot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/modelflare-ai-anymodelbot/) — 開源AI機器人，可在任何模型上執行，如GPT、Claude等。
-- [JEen-wang/Adaptive-rag](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jeen-wang-adaptive-rag/) — 自動分流的電商客服系統，根據問題複雜度進行多步驟處理。
-- [z91772524-ai/pojia-next](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/z91772524-ai-pojia-next/) — 用於AI客戶端的內建提示詞快速替換工具，免安裝單檔案執行。
+- [didilili/mianstack](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/didilili-mianstack/) — 面向程式設計師的面試題庫，涵蓋多種技術領域。
 - [rotejin/Keshin2D](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/rotejin-keshin2d/) — 從單張影像生成2D動畫角色的工具。
-- [dualverse-ai/pocketrl](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dualverse-ai-pocketrl/) — 使用RLVR技術低成本訓練大型語言模型，適用於資源有限的環境。
-- [social-media-skills/video-editing-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/social-media-skills-video-editing-skill/) — 免費的影片編輯技能，適用於多平臺。
-- [hanxiao/low-budget-high-performance](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hanxiao-low-budget-high-performance/) — 在低成本 GPU 上訓練 RSI 機器人，適用於多種模型。
-- [holaboss-ai/holaOS](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/holaboss-ai-holaos/) — 本地優先的超級工作代理，快速學習並記住工作上下文。
-- [flaqai/backlink_skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/flaqai-backlink-skills/) — 提交網址到免費網站以獲取更多回鏈，增加流量。
-- [duty1g/x64dbg-mcp-server](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/duty1g-x64dbg-mcp-server/) — x64dbg-MCP Server 是一個 HTTP 外掛，讓 AI 助手可以控制 x64dbg 進行二進位分析。
-- [calmrocks/ai-engineer-notebooks](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/calmrocks-ai-engineer-notebooks/) — 無框架的Colab筆記本，涵蓋AI工程師技能集。
-- [amitshekhariitbhu/ai-engineering-course](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/amitshekhariitbhu-ai-engineering-course/) — 免費的 AI 工程課程，涵蓋機器學習、神經網路、轉換器等主題。
-- [OneMoh/html-explainer](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/onemoh-html-explainer/) — 將主題轉換為有配音和字幕的HTML影片。
-- [mdpsec/bug-bounty-hunting-prompts](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mdpsec-bug-bounty-hunting-prompts/) — 提供結構化、證據為先的漏洞獎勵狩獵工作流程重用提示。
-- [zhuyansen/new-term-radar](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zhuyansen-new-term-radar/) — 每日追蹤新 AI 熱詞，包括新模型、產品和 GitHub 存放庫，提供 SEO 和趨勢分析。
-- [0xsline/awesome-deepseek-harness](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/0xsline-awesome-deepseek-harness/) — DeepSeek 應用生態系統，包含多種外掛和工具。
-- [kuafuai/andee](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kuafuai-andee/) — 一個安裝在手機上的自動化代理，可操作任何應用程式，無需root許可權。
-- [timoncool/speech-studio](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/timoncool-speech-studio/) — speech-studio 是一個適用於 Windows 的離線 AI 語音工作室，提供文字轉語音和語音辨識功能。
-- [jackson-cmd/risk-aware-trading-agents](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jackson-cmd-risk-aware-trading-agents/) — 風險意識的AI交易代理，適用於美國股票市場。
-- [YeJe-cpu/easy-jianying](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/yeje-cpu-easy-jianying/) — AI 製作剪映草稿，使用者可在 macOS 上編輯。
-- [Jakeschincariol/master-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jakeschincariol-master-skills/) — 提供編輯影片、促銷影片和建立內容的工具。
-- [Overstar66/prompt-workbench](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/overstar66-prompt-workbench/) — 本地執行的動漫提示詞工作臺，支援圖反推和 AI 擴寫。
+- [datamllab/LoopTitan](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/datamllab-looptitan/) — 開放式PyTorch架構，支援迴圈專家混合模型。
+- [Jatin-Roopchandani/LORE](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jatin-roopchandani-lore/) — 將電子書轉換為知識圖譜，並能回答問題而不洩露後續章節內容。
+- [naomimetzger/cookbook](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/naomimetzger-cookbook/) — 提供10個編輯Claude Code和Codex的食譜，適用於短影片的特效處理。
+- [OneBoxCream/DyLoMo-DiT](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/oneboxcream-dylomo-dit/) — 動態迴圈專家混合模型的官方實現。
+- [Appllama/appllama-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/appllama-appllama-skills/) — 將熱門應用程式轉換成高品質手機螢幕的 AI 技能。
+- [blixvip/MotionClone](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/blixvip-motionclone/) — 將參考影片轉換為可編輯的動畫，支援自訂和匯出。
+- [JGRFW/comfyui-AICG3D](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jgrfw-comfyui-aicg3d/) — 將 ComfyUI-MiniMaxH3-Easy 和 Goohai-MiniMax-H3 整合為一個 MiniMax H3 創作平臺。
+- [LearnPrompt/awesome-seedance](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/learnprompt-awesome-seedance/) — Seedance 2.5/2.0 指令庫，包含大量驗證過的案例和範本。
+- [Fangx-AI/geo-doctor](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/fangx-ai-geo-doctor/) — GEO醫生是一個生成式引擎最佳化技能，用於評估和最佳化AI助手。
+- [zhanghao123vip/ai-manju-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zhanghao123vip-ai-manju-skills/) — 生成漫畫劇全流程的AI技能，包括企劃案、圖資提示詞等。
+- [agents-universe/agents-universe](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/agents-universe-agents-universe/) — 數字分身協作平臺，共享智慧體和專案上下文，促進團隊協作。
+- [TabularisDB/tabularis](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tabularisdb-tabularis/) — 開源資料庫客戶端，支援 PostgreSQL、MySQL/MariaDB 和 SQLite。
+- [joeseesun/opus-video-prompts](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/joeseesun-opus-video-prompts/) — 使用Claude Opus 5.5生成動畫影片的提示詞和案例。
+- [sous-labs/songe](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sous-labs-songe/) — Songe 是一個用於本地模型訓練的引擎，利用閒置計算資源。
+- [Manavarya09/design-extract](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/manavarya09-design-extract/) — 從網站提取完整設計系統的Chrome擴充功能，支援多平臺發射器。
+- [FlorianBruniaux/claude-code-ultimate-guide](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/florianbruniaux-claude-code-ultimate-guide/) — Claude Code 的全面指南，涵蓋從初學者到高階使用者的所有內容。
+- [youngyangyang04/llm-master](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/youngyangyang04-llm-master/) — 大模型全棧學習路徑與中文教程，涵蓋提示工程、RAG、AI Agent 等。
+- [JakeATX/llamAmpere](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jakeatx-llamampere/) — 針對NVIDIA Ampere GPU最佳化的llama.cpp分支。
+- [Anil-matcha/zack-d-films-ai-video-generator](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/anil-matcha-zack-d-films-ai-video-generator/) — 自動生成Zack D Films風格的3D動畫短片。
+- [heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/heqiangdiao-wq-ai-cross-border-ecommerce-agent-toolkit/) — AI-Cross-Border-Ecommerce-Agent-Toolkit 是一個用於跨境電商的智慧運營工具。
+- [Ebony-Vinyl/EAC-design-world](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ebony-vinyl-eac-design-world/) — EAC-design-world 是一個用於本地影片設計的外掛，提供多軌剪輯和設計模板。
+- [nace-ai/kapitsa](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nace-ai-kapitsa/) — Kapitsa 是一個為 Qwen 和 Nemotron 最佳化的快速蘋果晶片推理引擎，相容 OpenAI 和 Anthropic API。
+- [zgsfsec/Full-Chain-Sentinel-System](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zgsfsec-full-chain-sentinel-system/) — 集多功能於一身的網路安全監控系統。
 - [looplj/reveric](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/looplj-reveric/) — 一站式AI小說和短劇創作桌面工具。
 - [pierrecinema/ai-music-studio](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/pierrecinema-ai-music-studio/) — 一個免費的 AI 音樂工作室，適用於 Windows，提供音樂生成和編輯功能。
+- [VanGong1999/FDE](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vangong1999-fde/) — AI 部署工程師知識庫，涵蓋多個 AI 領域。
+- [wquguru/shisei](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wquguru-shisei/) — 提供AI繪圖工具的姿勢參考相簿。
+- [glincker/awesome-selfhosted-ai](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/glincker-awesome-selfhosted-ai/) — 開源AI自建清單，涵蓋本地LLM、聊天介面等。
+- [mugicha-AI/ComfyUI-PoseAtlas](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mugicha-ai-comfyui-poseatlas/) — ComfyUI 外掛，提供姿勢參考相簿。
+- [Valen-Team/Roller](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/valen-team-roller/) — 將代理執行轉換為訓練資料，支援多種代理元件和任務評估。
+- [theonetrade/pynecore-strategies](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/theonetrade-pynecore-strategies/) — 將 TradingView 社群策略和指標轉譯成 Python，可在任何 CCXT 交易所進行離線回測。
+- [Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/keys-wasserman-imagination-studio-by-keys-wasserman/) — 一個基於 TensorFold 的 AI 影片工作室，支援 Mac 和 NVIDIA DGX Spark，用於影片創作和渲染。
+- [3546514206/dsh-qdrant](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/3546514206-dsh-qdrant/) — DeepSeek Harness 的 Qdrant 向量資料庫外掛。
+- [nyosegawa/hukikae](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nyosegawa-hukikae/) — 將整個影片翻譯成另一種語言的工具，包含配音和唇形同步。
+- [nanocoai/nanoclaw](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nanocoai-nanoclaw/) — 輕量級的 OpenClaw 替代方案，安全執行在容器中。
+- [skyhook-io/radar](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/skyhook-io-radar/) — 開源 Kubernetes 介面，提供拓撲、事件時間軸和服務流量等視覺化。
+- [oomol-lab/open-connector](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/oomol-lab-open-connector/) — 開源認證門戶，連線SaaS供應商與AI代理。
+- [datawhalechina/zero-to-sglang](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/datawhalechina-zero-to-sglang/) — zero-to-sglang 是一個系統化的 SGLang 教程，幫助開發者掌握大模型推理。
+- [himovo/movo](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/himovo-movo/) — 將DeepSeek Harness轉換為具知識、深入研究、內容生成等功能的企業級代理平臺。
+- [jaisurya-dev-art/rigby2d](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jaisurya-dev-art-rigby2d/) — 一個開源的 2D 動畫編輯器，支援骨骼動畫和物理模擬。
+- [Bruce848647703/Atlas-MultiAsset-Advisor](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/bruce848647703-atlas-multiasset-advisor/) — 一個由 DeepSeek 驅動的多資產投資顧問，提供風險評估、策略配置和宏觀因素融合等功能。
+- [boringmarketer/boring-marketing-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/boringmarketer-boring-marketing-skills/) — 為 AI 最佳化 31 種免費行銷技能，涵蓋研究、定位和內容創作。
+- [DSH-APP/DSHA](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dsh-app-dsha/) — 手機上執行 DeepSeek Harness，無需 ROOT 和 Termux。
+- [MinishLab/semble](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/minishlab-semble/) — 快速且精確的程式碼搜尋工具，比 grep+read 少用約 98% 的 token。
+- [Carasibana/ComfyUI-H3-FaceRefine](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/carasibana-comfyui-h3-facerefine/) — 使用MiniMax H3技術提升小臉清晰度的AI工具。
+- [cclank/lanshu-create-ai-presenter-video](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/cclank-lanshu-create-ai-presenter-video/) — 從指令碼和授權影像生成驗證的AI主播影片。
+- [yanliudesign/mono-color-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/yanliudesign-mono-color-skill/) — 單色印刷影像技能，適用於編輯設計。
+- [syv-ai/HyperQwen](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/syv-ai-hyperqwen/) — HyperQwen 是一個最佳化大型 Qwen 模型在個人 GPU 上快速執行的框架。
+- [jev-chat/jev-chat-jarvis](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jev-chat-jev-chat-jarvis/) — 手機上的對話助手，支援微信、QQ等聊天軟體，提供智慧回覆建議。
+- [vincentsch/explainroo](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vincentsch-explainroo/) — 使用AI代理生成解說影片和產品演示。
+- [edenfunf/reelmimic](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/edenfunf-reelmimic/) — 讓AI根據喜愛的影片風格生成新影片。
+- [BYTEX-TRADE/bytex](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/bytex-trade-bytex/) — bytex 是一個適用於 .NET 的事件驅動演算法交易引擎，可在回測、模擬和實盤交易中使用。
+- [sobranie2406/modureader](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sobranie2406-modureader/) — 跨平臺的電子書和 PDF 讀取器，支援 OCR 和文字轉語音。
+- [NB-Corp/gpt-with-taste](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nb-corp-gpt-with-taste/) — 為GPT系統提供更好的判斷和引導，減少繁瑣的設定流程。
+- [HeyChengC/wallstreet-explainer](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/heychengc-wallstreet-explainer/) — 設計和生成財經或科技解讀短片的工具。
+- [ethanplusai/astro-conversion-kit](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ethanplusai-astro-conversion-kit/) — 將WordPress網站轉換為靜態Astro網站的工具。
+- [alchaincyf/zhangxuefeng-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/alchaincyf-zhangxuefeng-skill/) — 張雪峰的認知作業系統，提供高考和職業規劃的實戰框架。
+- [ruc-datalab/EvoOntology](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ruc-datalab-evoontology/) — 為Claude Code/Codex設計的自進化本體層，增強資料代理功能。
+- [CapriChooms/CapriCore](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/caprichooms-capricore/) — Windows 的 AI 桌面伴侶，提供本地/API 模型和桌面工具。
+- [TalyxTerminal/TalyxTerminal](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/talyxterminal-talyxterminal/) — 本地開源金融終端，提供圖表、量化研究和AI代理。
+- [lumtekvn/lumreels](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lumtekvn-lumreels/) — 將文字轉換為垂直影片的AI程式碼生成器。
+- [Junchao-cs/SolarWM](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/junchao-cs-solarwm/) — SolarWM 是一個用於長期影片世界模型的開放資料和可擴充套件訓練平臺。
+- [amitshekhariitbhu/ai-engineering-course](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/amitshekhariitbhu-ai-engineering-course/) — 免費的 AI 工程課程，涵蓋機器學習、神經網路、轉換器等主題。
+- [SelmiAbderrahim/rankme.fast](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/selmiabderrahim-rankme-fast/) — 自建的SEO平臺。
+- [jordan-gibbs/hyperresearch](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jordan-gibbs-hyperresearch/) — 將 Claude Code 或 Codex 轉換為智慧研究代理，收集、搜尋並綜合網路研究，建立可持續擴充套件的 wiki。
+- [zhuyansen/new-term-radar](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zhuyansen-new-term-radar/) — 每日追蹤新 AI 熱詞，包括新模型、產品和 GitHub 存放庫，提供 SEO 和趨勢分析。
+- [Sallyn0225/eidolon-sc](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sallyn0225-eidolon-sc/) — 《偶像大師 閃耀色彩》的AI角色分身，提供日語原聲和中文字幕的對話功能，支援跨角色記憶共享。
+- [appariciojunior/video-editor-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/appariciojunior-video-editor-skills/) — 教Claude Code在DaVinci Resolve中編輯影片的技能。
+- [zeekk0/OpenAmika](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zeekk0-openamika/) — OpenAmika 是一個開放原始碼的 AI 伴侶，具有 Live2D 外觀和即時語音功能。
+- [liuhaisi2026212-maker/taishang-laojun](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/liuhaisi2026212-maker-taishang-laojun/) — 抖音/小紅書影片創作 Skill，自動生成標題和口播稿。
+- [face-hh/eblan](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/face-hh-eblan/) — 根據《反恐精英2》遊戲聊天訓練的聊天機器人。
+- [rome-os/rome](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/rome-os-rome/) — 遞迴代理作業系統，開源替代Grok Bot和Meta的Muse。
 - [netease-youdao/LobsterAI](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/netease-youdao-lobsterai/) — 本地優先的桌面AI代理，支援Office編輯和瀏覽器自動化。
+- [Luxvanyu/prompt-craft](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/luxvanyu-prompt-craft/) — 將想法轉換為AI繪圖提示詞的工具。
+- [modelcontextprotocol/python-sdk](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/modelcontextprotocol-python-sdk/) — 官方 Python SDK，用於 Model Context Protocol 伺服器和客戶端。
+- [duty1g/x64dbg-mcp-server](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/duty1g-x64dbg-mcp-server/) — x64dbg-MCP Server 是一個 HTTP 外掛，讓 AI 助手可以控制 x64dbg 進行二進位分析。
+- [XiaoDuoYa/codex-with-chatgpt](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/xiaoduoya-codex-with-chatgpt/) — 使用 ChatGPT 當作規劃大腦，同時利用 Codex 進行具體操作。
+- [inikolax/remiqora](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/inikolax-remiqora/) — 統一ACE-Step 1.5和YuE2-3B的本地AI音樂工作室，提供文本轉音樂生成等功能。
+- [YeJe-cpu/SeeCut](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/yeje-cpu-seecut/) — SeeCut 是一個自動剪輯真人口播或數字人影片的 AI 編輯器。
+- [PkLavc/Autotrader](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/pklavc-autotrader/) — 基於 Kronos 的自動化交易系統，可預測市場並自動交易。
+- [liupig/xiaokeai](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/liupig-xiaokeai/) — 開源的本地 3D 虛擬伴侶，支援多種語言和功能。
+- [honwee/mynah](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/honwee-mynah/) — 在自己的伺服器上執行的即時數字人系統。
+- [sitor-ai/frametell](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sitor-ai-frametell/) — 將想法和材料轉換成生動解說影片的AI代理。
+- [kuafuai/andee](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kuafuai-andee/) — 一個安裝在手機上的自動化代理，可操作任何應用程式，無需root許可權。
+- [OmniJev/Flide](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/omnijev-flide/) — 極速決策模型推理引擎。
+- [modelflare-ai/AnyModelBot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/modelflare-ai-anymodelbot/) — 開源AI機器人，可在任何模型上執行，如GPT、Claude等。
+- [social-media-skills/video-editing-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/social-media-skills-video-editing-skill/) — 免費的影片編輯技能，適用於多平臺。
+- [Turing-Mirror/GPT-SoVITS-Fabric](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/turing-mirror-gpt-sovits-fabric/) — 免費開源的 Windows 文字轉語音和聲音克隆應用程式，基於 GPT-SoVITS，支援角色語音合成和自定義聲音訓練。
+- [nitrocloudofficial/nitrostack](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nitrocloudofficial-nitrostack/) — 全端TypeScript框架，用於構建和部署生產級別的MCP伺服器及原生AI應用。
 - [openai/tunnel-client](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/openai-tunnel-client/) — 用於連線私有或本地 ChatGPT 和其他 API 的安全客戶端。
 - [amitshekhariitbhu/llm-inference-engineering](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/amitshekhariitbhu-llm-inference-engineering/) — 學習大型語言模型推理工程的步驟指南。
-- [Yuzzyuk/marketing-os](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/yuzzyuk-marketing-os/) — 在Claude中模擬整個行銷部門的技能。
-- [hzy1522/tickflow-stock-panel](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hzy1522-tickflow-stock-panel/) — 多市場智慧量化交易平臺，支援A股、港股及美股，提供選股、監控及回測功能。
-- [mirkovicdev/HFTENGINE](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mirkovicdev-hftengine/) — 用於回溯市場做市策略的模擬器，適用於Binance。
-- [op7418/guizang-product-video-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/op7418-guizang-product-video-skill/) — 用程式碼製作產品更新宣傳片的技能，包含文案、配樂和動作音效。
+- [whichmen/dxl-commerce-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/whichmen-dxl-commerce-agent/) — 使用大模型驅動的完整電商客服自動化系統。
+- [flaqai/backlink_skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/flaqai-backlink-skills/) — 提交網址到免費網站以獲取更多回鏈，增加流量。
 - [Cuongyd196/cit-voice-studio](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/cuongyd196-cit-voice-studio/) — 將越南語轉換為語音的工具。
-- [suoha888/Trader-Archives](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/suoha888-trader-archives/) — 公開交易員推文的資料湖。
-- [igrbible/Ruach_Studio](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/igrbible-ruach-studio/) — Ruach_Studio 是一個完整的音樂工作室，支援樂譜生成、LoRA 訓練等。
+- [longsurf-ai/openchart](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/longsurf-ai-openchart/) — 開源交易圖表工具，支援自定義AI。
+- [galleonlabs/hypergrok-trading-desk](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/galleonlabs-hypergrok-trading-desk/) — Hyperliquid 的 Grok 交易機器人，支援多個 AI 模型。
 - [kanaworksai-hue/audio-studio-mcp](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kanaworksai-hue-audio-studio-mcp/) — audio-studio-mcp 是一個在地端執行的音效生成工具。
-- [mugicha-AI/ComfyUI-PoseAtlas](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mugicha-ai-comfyui-poseatlas/) — ComfyUI 外掛，提供姿勢參考相簿。
-- [didilili/mianstack](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/didilili-mianstack/) — 面向程式設計師的面試題庫，涵蓋多種技術領域。
-- [Zihao-Wu06/distillops](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zihao-wu06-distillops/) — 黑盒 LLM 蒸餾，適用於任何可驗證任務。
-- [Nihilist-ZIO/prompt-library](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nihilist-zio-prompt-library/) — Prompt-Library 是一個包含 95 個 AI 影像和影片提示詞的庫，分為六大類。
-- [workingprototype/Fuobe](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/workingprototype-fuobe/) — 一個基於 ComfyUI 的開放式創意工作室，可在本地或雲端 GPU 上生成影像、影片、3D 和音訊。
-- [mvanhorn/printing-press-library](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mvanhorn-printing-press-library/) — 由 CLI 印刷機生成的官方 CLI 工具庫，經認證與測試。
-- [Carol-lyh/Jeveration](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/carol-lyh-jeveration/) — Jeveration 是一個使用 PyTorch 的影像生成系統，支援文字轉影像和視覺語言模型。
-- [AhmadHassan-BTed/Jantt](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ahmadhassan-bted-jantt/) — Jantt 是一個無需程式設計的互動式甘特圖生成工具，內建 BYOK AI 協同作業。
-- [face-hh/eblan](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/face-hh-eblan/) — 根據《反恐精英2》遊戲聊天訓練的聊天機器人。
-- [ersinkoc/AI-Video-Factory](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ersinkoc-ai-video-factory/) — 使用AI自動生成多語言的YouTube影片。
-- [syydaniel/kaikou](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/syydaniel-kaikou/) — 開源聲音克隆技術，生成自然語音。
-- [cporter202/agentic-ai-apis](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/cporter202-agentic-ai-apis/) — 構建自主 AI 代理的 API 集合，涵蓋代理、AI 模型和 MCP 伺服器。
-- [Classic298/open-webui-plugins](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/classic298-open-webui-plugins/) — 擴充套件AI聊天體驗的外掛集合。
-- [KnockOutEZ/wigolo](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/knockoutez-wigolo/) — 為AI程式設計代理設計的本地搜尋、抓取和研究平臺。
-- [leopard627/fire-your-seo-agency](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/leopard627-fire-your-seo-agency/) — 自動審核和最佳化SEO、AEO、GEO等的Claude程式碼技能。
-- [Junchao-cs/SolarWM](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/junchao-cs-solarwm/) — SolarWM 是一個用於長期影片世界模型的開放資料和可擴充套件訓練平臺。
-- [ARahim3/kaggle-tpu-lab](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/arahim3-kaggle-tpu-lab/) — 在免費的 Kaggle TPU 上執行 Qwen3.8-27B，支援 Claude Code 等。
-- [FuRongJun-1999/dsh-memory](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/furongjun-1999-dsh-memory/) — 白箱AGI架構探索，包含元認知、持續學習、世界模型、自我改進等模組。
-- [jev-chat/jev-chat-jarvis](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jev-chat-jev-chat-jarvis/) — 手機上的對話助手，支援微信、QQ等聊天軟體，提供智慧回覆建議。
-- [StayLameBro/backburner](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/staylamebro-backburner/) — backburner 是一個利用 iPhone 助力 Mac 執行 27B 模型的工具，通過 USB-C 線加速提示讀取和上下文處理。
-- [tigerless-labs/agent-memory](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tigerless-labs-agent-memory/) — agent-memory 為 AI 代理提供長期記憶執行時，使用 Markdown 儲存。
-- [jeokeo011222/quantbot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jeokeo011222-quantbot/) — 基於 Go 和 React 的 A 股量化交易圖形介面。
-- [assafkip/claudemy](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/assafkip-claudemy/) — Claude 教育平臺，根據主題生成網路上的課程。
-- [ant-research/AntOmniEvo](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ant-research-antomnievo/) — 自動演化框架，最佳化任何系統。
-- [sitor-ai/frametell](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sitor-ai-frametell/) — 將想法和材料轉換成生動解說影片的AI代理。
-- [openspline/openspline](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/openspline-openspline/) — 使用五行程式碼生成與聲音同步的即時動畫。
-- [Indras-Mirror/Xolotl](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/indras-mirror-xolotl/) — 基於 DeepSeek-V4.1 的深度學習模型，可在單一遊戲 PC 上執行。
-- [JeffLi1993/saas-seo-playbook](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jeffli1993-saas-seo-playbook/) — 一本專門為 AI 工具站和 SaaS 官網設計的 SEO 指南。
-- [eagle-hq/EAGLE-4](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/eagle-hq-eagle-4/) — EAGLE-4的官方推論程式碼。
-- [amurgola/LumaBrowser](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/amurgola-lumabrowser/) — 本地AI桌面應用，集成了瀏覽器、AI聊天和代理等功能。
-- [appariciojunior/video-editor-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/appariciojunior-video-editor-skills/) — 教Claude Code在DaVinci Resolve中編輯影片的技能。
-- [hehehai/AudioSmith](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hehehai-audiosmith/) — 在 Mac 上製作語音、故事、有聲書等，支援轉錄和合成。
-- [wanghao-SunSky/cs329z-chinese](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wanghao-sunsky-cs329z-chinese/) — 斯坦福 CS329Z 工程 AI 代理中文教程，涵蓋 LLM、RAG、工具呼叫等。
+- [HamSanders/soundbox](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hamsanders-soundbox/) — 免費開源的音效生成工具，支援音訊生成、文字轉語音和語音克隆。
+- [beckettharriman/openfill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/beckettharriman-openfill/) — openfill 是一個基於 ComfyUI 的影像生成和編輯工具，支援 GIMP 3。
 - [livliv-dev/player](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/livliv-dev-player/) — player 是一個輕量級的 2.5D 角色播放器，支援唇形同步和 webcam 人臉追蹤。
-- [Dongbumlee/ontosmith](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dongbumlee-ontosmith/) — 基於決策模型的知識圖譜構建工具。
-- [Xin-YuXiao/Awesome-AI-for-Astronomy](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/xin-yuxiao-awesome-ai-for-astronomy/) — 整理天文學中 AI 相關論文的清單。
-- [Pinvou/pinvou-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/pinvou-pinvou-agent/) — 開源桌面AI代理，管理工具、檔案、知識和工作流程。
-- [tradoor-terminal/tradoor](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tradoor-terminal-tradoor/) — 開源加密貨幣交易終端，提供多交易所資料和自定義指標。
-- [fendouai/ViralForge](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/fendouai-viralforge/) — AI 原生病毒影片工作室，自動生成病毒影片。
-- [CapriChooms/CapriCore](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/caprichooms-capricore/) — Windows 的 AI 桌面伴侶，提供本地/API 模型和桌面工具。
-- [Harvil1/codeAgent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/harvil1-codeagent/) — codeAgent 是一個在終端機中執行的開源程式設計代理，理解並操作程式碼庫。
-- [withcoral/coral](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/withcoral-coral/) — 為AI代理提供安全執行框架，讓其能與企業敏感系統安全互動。
-- [openairlabs/fleo-by-flyweel](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/openairlabs-fleo-by-flyweel/) — 開源AI內容引擎，支援SEO和AEO內容自動化。
+- [Zihao-Wu06/distillops](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zihao-wu06-distillops/) — 黑盒 LLM 蒸餾，適用於任何可驗證任務。
+- [Mars-1438/indextts2-longform-workbench](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mars-1438-indextts2-longform-workbench/) — 基於 IndexTTS2.0 的長篇臺本工作臺，支援多軌時間軸。
+- [Pluviobyte/saas-growth-agents](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/pluviobyte-saas-growth-agents/) — 自動化SaaS增長任務的代理。
+- [Valen-Team/Valen](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/valen-team-valen/) — 開放多模態決策模型，支援文字、影像和影片，提供自由 API 和 ONNX 格式。
+- [PriyanshuBh/DeepPr](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/priyanshubh-deeppr/) — 一個無伺服器的多代理 AI 程式碼審查系統，使用向量 RAG 和持久記憶。
+- [wici-ai/inferssd](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wici-ai-inferssd/) — 從 SSD 流式傳輸 MoE 專家以執行大型模型。
+- [Overstar66/prompt-workbench](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/overstar66-prompt-workbench/) — 本地執行的動漫提示詞工作臺，支援圖反推和 AI 擴寫。
+- [JEen-wang/Adaptive-rag](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jeen-wang-adaptive-rag/) — 自動分流的電商客服系統，根據問題複雜度進行多步驟處理。
 - [BrightRaider/universal-gpu-unlock](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/brightraider-universal-gpu-unlock/) — 通用UEFI預啟動速率限制器解鎖工具，適用於NVIDIA GeForce RTX。
 - [pegainfer-project/kern](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/pegainfer-project-kern/) — 一個在Rust中執行LLM推理的模型無關GPU執行時，支援獨立執行或整合到vLLM和SGLang。
-- [HKUST-LongGroup/uniavc-model](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hkust-longgroup-uniavc-model/) — UniAVC 是一個統一的音影片生成和編輯模型。
-- [Luofeng-Cloud/WeChat-AI-AutoReply](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/luofeng-cloud-wechat-ai-autoreply/) — 基於視覺感知和Win32技術的PC微信自動回覆助手。
-- [hemekci/AIE640](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hemekci-aie640/) — 哈奇埃佩大學資訊學研究所的人工智慧應用實務課程，涵蓋大型語言模型（LLMs）的轉換器等主題。
+- [Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ryze-ai-adgent-open-seo-mcp-claude-skills/) — 使用 Ryze AI MCP 聯結器，為 Claude 提供 SEO 稽核、關鍵詞研究、排名追蹤和 AI 引流分析的技能。
 - [ahaan-shah/opentern](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ahaan-shah-opentern/) — 快速的本地市場分析終端，支援 Pine 指令碼。
-- [3546514206/dsh-qdrant](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/3546514206-dsh-qdrant/) — DeepSeek Harness 的 Qdrant 向量資料庫外掛。
-- [nvk/llm-wiki](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nvk-llm-wiki/) — LLM 編譯知識庫，用於 AI 代理的平行多代理研究和文件編輯。
-- [fabricioctelles/skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/fabricioctelles-skills/) — 一系列用於訓練 AI 代理執行複雜任務的技能模組集合。
-- [m4vic/socratic](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/m4vic-socratic/) — 包裝成Claude/Codex技能的高階工程師編碼前問答工具。
-- [zorost/AI-Engineering-Lab](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zorost-ai-engineering-lab/) — 24週的AI工程自學課程。
-- [adambenhassen/minimax-music-ui](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/adambenhassen-minimax-music-ui/) — 自託伺服器的MiniMax-Music3推論介面。
-- [cclank/lanshu-create-ai-presenter-video](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/cclank-lanshu-create-ai-presenter-video/) — 從指令碼和授權影像生成驗證的AI主播影片。
-- [activeing123/mcptoon](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/activeing123-mcptoon/) — mcptoon 是一個高效的工具發現 CLI，支援所有 AI 代理。
-- [yanliudesign/mono-color-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/yanliudesign-mono-color-skill/) — 單色印刷影像技能，適用於編輯設計。
-- [fidetolabs/qanat](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/fidetolabs-qanat/) — 用於構建和回測交易策略的工作流引擎。
-- [TokenRhythm/NeoHorse](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tokenrhythm-neohorse/) — 一個通過代理後訓練實現自我改進的大型語言模型。
-- [inikolax/remiqora](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/inikolax-remiqora/) — 統一ACE-Step 1.5和YuE2-3B的本地AI音樂工作室，提供文本轉音樂生成等功能。
-- [fqgate/FQGate-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/fqgate-fqgate-agent/) — 為 AI 工具提供中國股市即時行情和交易能力的免費開源外掛。
-- [iamyoki/qwen-image-2.1-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/iamyoki-qwen-image-2-1-skill/) — Qwen-Image-2.1 的代理技能，最佳化文本轉影像提示。
-- [arimanyus/warrenduffer](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/arimanyus-warrenduffer/) — 基於 AI 的印度股市盤中交易機器人，提供回測和日內交易重播。
-- [Synpath-ai/synpath](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/synpath-ai-synpath/) — 一個開放原始碼的預測市場 API，統一市場資料和訂單路由。
-- [longsurf-ai/openchart](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/longsurf-ai-openchart/) — 開源交易圖表工具，支援自定義AI。
-- [VoltAgent/official-mcp-servers](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/voltagent-official-mcp-servers/) — 官方MCP伺服器目錄，涵蓋各大產品公司的伺服器。
-- [Sidiora-Labs/centra-gideon-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sidiora-labs-centra-gideon-agent/) — centra-gideon-agent 是一個能夠學習和適應各種工作的 AI 代理。
-- [tristmeister/HEISS-UI](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tristmeister-heiss-ui/) — ComfyUI 的本地前端介面，無需圖形。
-- [davidalmeida90/quant-models](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/davidalmeida90-quant-models/) — 開源量化金融模型，涵蓋選股、風險管理等。
-- [PedroMarinhoDev/ComfyUI-Drama3](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/pedromarinhodev-comfyui-drama3/) — Fish Audio Drama 3 文字轉語音外掛，支援語音克隆。
-- [Zen4-bit/Proxima](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zen4-bit-proxima/) — 多AI MCP伺服器，連線ChatGPT、Claude、Gemini和Perplexity到您的程式設計工具。
-- [kividbio/kividb](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kividbio-kividb/) — kividb 是一個快速的 Rust 寫成的 Redis 替代品，支援全文和向量搜尋。
-- [sergqwer/strata-nvfp4](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sergqwer-strata-nvfp4/) — Qwen3.8-Flash-Next 125B MoE模型的改進版本，可在單張RTX卡上執行。
+- [WJZ-P/gemini-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wjz-p-gemini-skill/) — 透過瀏覽器繪製Gemini圖形，支援MCP協議和開放爪機器人。
+- [ralksta/ComfyUI-Photoshoot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ralksta-comfyui-photoshoot/) — 建立一致的角色，拍攝不同姿勢和角度的照片。
+- [pallavi-shekhar/ai-engineering-interview-questions-company-wise](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/pallavi-shekhar-ai-engineering-interview-questions-company-wise/) — AI工程師面試 cheatsheet，提供各大公司的面試題目與解答。
+- [op7418/guizang-product-video-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/op7418-guizang-product-video-skill/) — 用程式碼製作產品更新宣傳片的技能，包含文案、配樂和動作音效。
+- [OneMoh/html-explainer](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/onemoh-html-explainer/) — 將主題轉換為有配音和字幕的HTML影片。
+- [suoha888/Trader-Archives](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/suoha888-trader-archives/) — 公開交易員推文的資料湖。
+- [HoppouAI/Breeze-TTS-2.cpp](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hoppouai-breeze-tts-2-cpp/) — Breeze-TTS-2.cpp 是一個雙語文字轉語音的 C++ 模型，支援英語和中文。
+- [PotionUI/PotionUI](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/potionui-potionui/) — 自建的影像、影片和音訊生成工作室，使用擴散模型。
+- [igrbible/Ruach_Studio](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/igrbible-ruach-studio/) — Ruach_Studio 是一個完整的音樂工作室，支援樂譜生成、LoRA 訓練等。
+- [openspline/openspline](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/openspline-openspline/) — 使用五行程式碼生成與聲音同步的即時動畫。
+- [Indras-Mirror/Xolotl](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/indras-mirror-xolotl/) — 基於 DeepSeek-V4.1 的深度學習模型，可在單一遊戲 PC 上執行。
 - [vanzll/DiffusionART](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vanzll-diffusionart/) — 一種高效的增強擴散模型的強化學習方法，適用於影像到影片的轉換。
-- [Sallyn0225/eidolon-sc](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sallyn0225-eidolon-sc/) — 《偶像大師 閃耀色彩》的AI角色分身，提供日語原聲和中文字幕的對話功能，支援跨角色記憶共享。
-- [ZLHad/OpenVideoHarness](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zlhad-openvideoharness/) — 為Claude和Codex等AI代理提供影片創作平臺，代理可編寫渲染影片的程式碼。
-- [Polytutor-AI-Labs/polymarket-black-scholes-hft-bot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/polytutor-ai-labs-polymarket-black-scholes-hft-bot/) — 一個結合多個交易所價格和模型的即時高頻交易機器人。
-- [junxchan54-maker/mcd-cn-assistant](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/junxchan54-maker-mcd-cn-assistant/) — 麥當勞中國官方MCP智慧助手，提供活動推送、聯名關注、點餐和群點聚合帳單功能。
-- [huuan26/polars-anta](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/huuan26-polars-anta/) — 為Polars設計的超快速零成本技術分析庫。
-- [beckettharriman/openfill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/beckettharriman-openfill/) — openfill 是一個基於 ComfyUI 的影像生成和編輯工具，支援 GIMP 3。
-- [cathrynlavery/yap-studio](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/cathrynlavery-yap-studio/) — Claude Code影片編輯器，支援手機和Mac跨平臺操作。
-- [yanstd888/institutional-smc-scalper-mt5](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/yanstd888-institutional-smc-scalper-mt5/) — 適合機構使用的MetaTrader 5智慧交易系統，專門用於黃金波動交易。
-- [DelphiMan68/PineEngine](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/delphiman68-pineengine/) — Delphi和Free Pascal編寫的Pine Script解析器，返回JSON結果。
+- [aa1143/NamiGPT](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/aa1143-namigpt/) — 從零開始手寫GPT-2教程，適合初學大模型開發。
 - [shipwords-dev/shipwords](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/shipwords-dev-shipwords/) — 自動化建立賺錢的AI網站，適用於SEO和內容行銷。
-- [k45sle/Claude-auto-pause](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/k45sle-claude-auto-pause/) — Claude Code外掛，自動暫停Claude並儲存交接筆記。
-- [CacheCarti/Crypto-Strategies](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/cachecarti-crypto-strategies/) — 加密貨幣交易策略庫。
-- [Mafdet-AI/mafdet](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mafdet-ai-mafdet/) — 本地 LLM，邊打字邊進行閱讀和思考。
-- [FireTable/comfy-colab-kit](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/firetable-comfy-colab-kit/) — 在 Google Colab 上使用 ComfyUI 的零 GPU 空閒門戶。
+- [sepehr071/iran-mcp](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sepehr071-iran-mcp/) — 提供伊朗網站服務的AI代理，涵蓋購物、美食、法律等多個領域。
+- [wanghao-SunSky/cs329z-chinese](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wanghao-sunsky-cs329z-chinese/) — 斯坦福 CS329Z 工程 AI 代理中文教程，涵蓋 LLM、RAG、工具呼叫等。
+- [brewed-ops/talking-explainer](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/brewed-ops-talking-explainer/) — 將主題轉換為動畫講解影片，動畫角色會根據您的語音進行唇語同步。
 - [WallStreetPete/awesome-open-source-trading](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wallstreetpete-awesome-open-source-trading/) — Awesome-Open-Source-Trading 是一個整理了 450 多個開源交易專案和 110 多個量化策略論文的清單。
-- [chanlunym666/chanlun-engine](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/chanlunym666-chanlun-engine/) — Chanlun Engine 是一個用 Rust 實現的技術分析引擎，支援通達信和 MT4 平臺。
-- [ruc-datalab/EvoOntology](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ruc-datalab-evoontology/) — 為Claude Code/Codex設計的自進化本體層，增強資料代理功能。
-- [walkskysu/digital-human-koubo-comfyui](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/walkskysu-digital-human-koubo-comfyui/) — 從單張照片生成AI數字人口播影片。
-- [Valen-Team/Valen](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/valen-team-valen/) — 開放多模態決策模型，支援文字、影像和影片，提供自由 API 和 ONNX 格式。
-- [riecodes/free247editor](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/riecodes-free247editor/) — 免費的個人 AI 影片編輯器，適用於 Claude。
-- [scumble-app/scumble](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/scumble-app-scumble/) — 免費的 AI 上色桌面編輯器，支援多種 AI 模型。
-- [MT5-Automation-Labs/mt5-gold-scalper-ea](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mt5-automation-labs-mt5-gold-scalper-ea/) — MetaTrader 5黃金M1級別自動交易機器人，採用動態風險管理。
-- [Electricitysheep/dsh-handbook](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/electricitysheep-dsh-handbook/) — DeepSeek Harness的深度手冊，涵蓋安裝和效能調優。
+- [Dongbumlee/ontosmith](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dongbumlee-ontosmith/) — 基於決策模型的知識圖譜構建工具。
+- [Pinvou/pinvou-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/pinvou-pinvou-agent/) — 開源桌面AI代理，管理工具、檔案、知識和工作流程。
+- [jackson-cmd/risk-aware-trading-agents](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jackson-cmd-risk-aware-trading-agents/) — 風險意識的AI交易代理，適用於美國股票市場。
+- [ugolbck/supaffi](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ugolbck-supaffi/) — 簡單的自託管聯盟軟體，幫助SaaS業務成長。
+- [NVlabs/alpamayo2-edge](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nvlabs-alpamayo2-edge/) — NVIDIA 的 Alpamayo 2 Edge 是一個 20 億引數的車載推理視覺語言行動模型。
+- [Astrmira/Varin](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/astrmira-varin/) — 開源代理元件，具備深度定製能力，適用於程式碼、研究和辦公室工作。
+- [fendouai/ViralForge](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/fendouai-viralforge/) — AI 原生病毒影片工作室，自動生成病毒影片。
+- [openpromoter/openpromoter](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/openpromoter-openpromoter/) — 開源的聯盟和推薦程式軟體。
+- [mvanhorn/printing-press-library](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mvanhorn-printing-press-library/) — 由 CLI 印刷機生成的官方 CLI 工具庫，經認證與測試。
+- [z91772524-ai/pojia-next](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/z91772524-ai-pojia-next/) — 用於AI客戶端的內建提示詞快速替換工具，免安裝單檔案執行。
+- [withcoral/coral](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/withcoral-coral/) — 為AI代理提供安全執行框架，讓其能與企業敏感系統安全互動。
 - [phil-haderer/pxc](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/phil-haderer-pxc/) — 透過ComfyUI使用本地AI模型進行影像生成和編輯的工具。
-- [Shaitrish/37studio](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/shaitrish-37studio/) — 開源AI替代方案，自動生成品牌一致的影片並釋出到多平臺。
-- [Xiangyu-CAS/ReaCut](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/xiangyu-cas-reacut/) — 開源AI影片編輯器，CapCut替代品，使用REA構建。
+- [interviewflowai/talking-avatar](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/interviewflowai-talking-avatar/) — Talking Avatar 是一個將任何語音轉換為真人頭像的工具。
+- [dualverse-ai/pocketrl](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dualverse-ai-pocketrl/) — 使用RLVR技術低成本訓練大型語言模型，適用於資源有限的環境。
+- [hemekci/AIE640](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hemekci-aie640/) — 哈奇埃佩大學資訊學研究所的人工智慧應用實務課程，涵蓋大型語言模型（LLMs）的轉換器等主題。
+- [Classic298/open-webui-plugins](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/classic298-open-webui-plugins/) — 擴充套件AI聊天體驗的外掛集合。
+- [nvk/llm-wiki](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nvk-llm-wiki/) — LLM 編譯知識庫，用於 AI 代理的平行多代理研究和文件編輯。
+- [guanyang/open-agent-hub](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/guanyang-open-agent-hub/) — 輕量級CLI工具，管理AI程式設計助手的能力。
+- [kklimuk/docx-cli](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kklimuk-docx-cli/) — 讓 AI 代理可以讀取、編輯和評論 .docx 檔案的命令列工具。
+- [adambenhassen/minimax-music-ui](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/adambenhassen-minimax-music-ui/) — 自託伺服器的MiniMax-Music3推論介面。
+- [Spielewoy/autoprompt-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/spielewoy-autoprompt-skill/) — 自動提示技能，減少代理程式碼任務失敗率。
+- [activeing123/mcptoon](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/activeing123-mcptoon/) — mcptoon 是一個高效的工具發現 CLI，支援所有 AI 代理。
+- [hzy1522/tickflow-stock-panel](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hzy1522-tickflow-stock-panel/) — 多市場智慧量化交易平臺，支援A股、港股及美股，提供選股、監控及回測功能。
+- [Saganaki22/ComfyUI-Breeze-TTS-2](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/saganaki22-comfyui-breeze-tts-2/) — ComfyUI的Breeze TTS 2節點，支援雙語語音克隆和設計。
+- [node9-ai/node9-proxy](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/node9-ai-node9-proxy/) — 為自主 AI 代理提供確定性治理和審計日誌的安全層。
+- [AmazingDraw/AmazingDraw](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/amazingdraw-amazingdraw/) — AmazingDraw 是一個本地 ComfyUI 抽卡引擎，解決不會寫提示詞的問題。
+- [AgriciDaniel/keywordpro](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/agricidaniel-keywordpro/) — keywordpro 是一個本地優先的關鍵字研究工具，提供報告、圖表和資料匯出。
+- [Omni-Scientist/Awesome-AI-Scientist](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/omni-scientist-awesome-ai-scientist/) — Awesome-AI-Scientist 是一個包含AI科學家相關資源的清單。
+- [ARahim3/kaggle-tpu-lab](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/arahim3-kaggle-tpu-lab/) — 在免費的 Kaggle TPU 上執行 Qwen3.8-27B，支援 Claude Code 等。
+- [TokenRhythm/NeoHorse](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tokenrhythm-neohorse/) — 一個通過代理後訓練實現自我改進的大型語言模型。
+- [Yzw202011/OmniSpace](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/yzw202011-omnispace/) — 本地優先的 AI 漫畫創作工作站，支援多引擎本地推理。
+- [residual-lab/alpha-harness](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/residual-lab-alpha-harness/) — 專門的量化金融研究工作區，自動化策略發現和測試。
+- [FuRongJun-1999/dsh-memory](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/furongjun-1999-dsh-memory/) — 白箱AGI架構探索，包含元認知、持續學習、世界模型、自我改進等模組。
+- [NoizAI/YuE2-Turbo](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/noizai-yue2-turbo/) — 加速版 YuE2 音樂生成器，大幅提升每首歌的生成速度和效率。
+- [sunmughan/meta-automation](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sunmughan-meta-automation/) — 自動化 AI 市場推廣工具，適用於 Threads 和 Instagram。
+- [tswawa/xianyu-saas](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tswawa-xianyu-saas/) — 閒魚多店舖智慧運營系統，整合AI客服和自動發貨。
+- [v-modal/awesome-jev-tools](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/v-modal-awesome-jev-tools/) — 整理好的工具清單，專為 TypeSafe AI 的 Jev 模型打造，用於進行型別化決策。
+- [StayLameBro/backburner](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/staylamebro-backburner/) — backburner 是一個利用 iPhone 助力 Mac 執行 27B 模型的工具，通過 USB-C 線加速提示讀取和上下文處理。
+- [jeokeo011222/quantbot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jeokeo011222-quantbot/) — 基於 Go 和 React 的 A 股量化交易圖形介面。
+- [assafkip/claudemy](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/assafkip-claudemy/) — Claude 教育平臺，根據主題生成網路上的課程。
+- [PedroMarinhoDev/ComfyUI-Drama3](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/pedromarinhodev-comfyui-drama3/) — Fish Audio Drama 3 文字轉語音外掛，支援語音克隆。
+- [ant-research/AntOmniEvo](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ant-research-antomnievo/) — 自動演化框架，最佳化任何系統。
+- [Zen4-bit/Proxima](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zen4-bit-proxima/) — 多AI MCP伺服器，連線ChatGPT、Claude、Gemini和Perplexity到您的程式設計工具。
+- [FengZhenfei/carrel](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/fengzhenfei-carrel/) — carrel 是一個增強 AI 機器人技能的知識圖譜生成系統。
+- [sergqwer/strata-nvfp4](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sergqwer-strata-nvfp4/) — Qwen3.8-Flash-Next 125B MoE模型的改進版本，可在單張RTX卡上執行。
+- [vatavale/folivox](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vatavale-folivox/) — 將電子書轉換為有聲書的本地應用，支援多種語言和語音。
+- [timoncool/speech-studio](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/timoncool-speech-studio/) — speech-studio 是一個適用於 Windows 的離線 AI 語音工作室，提供文字轉語音和語音辨識功能。
+- [ChromaDotNet/ChromaDB.Client](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/chromadotnet-chromadb-client/) — .NET客戶端庫，用於Chroma和Chroma Cloud。
+- [oficcejo/2pa-agent-rust](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/oficcejo-2pa-agent-rust/) — 基於價格行為學理論的高頻交易系統，支援多種資產型別。
+- [duhu2000/dsh-mcp-connector](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/duhu2000-dsh-mcp-connector/) — 連線伺服器和搜尋工具的管理器，支援OAuth 2.0 PKCE和API金鑰。
+- [alexturkey/voxcpm2-turkce-ses-tasarimi](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/alexturkey-voxcpm2-turkce-ses-tasarimi/) — 使用VoxCPM2在4GB GPU上設計土耳其語音。
+- [hehehai/AudioSmith](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hehehai-audiosmith/) — 在 Mac 上製作語音、故事、有聲書等，支援轉錄和合成。
+- [davidalmeida90/glassbench](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/davidalmeida90-glassbench/) — 連線和評估金融代理系統的開放平臺。
+- [yeufonic/yeufonic](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/yeufonic-yeufonic/) — YuE2的網頁介面，可從提示生成音樂，編輯樂譜，建立LoRA。
+- [yanstd888/institutional-smc-scalper-mt5](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/yanstd888-institutional-smc-scalper-mt5/) — 適合機構使用的MetaTrader 5智慧交易系統，專門用於黃金波動交易。
+- [LeoYeAI/agent-master-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/leoyeai-agent-master-skills/) — 包含 2700 多種 AI 技能的收藏，涵蓋程式設計、行銷、設計、金融等領域，適用於多種代理系統。
+- [AllenPan-Git/SimpleQuant](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/allenpan-git-simplequant/) — 低程式碼的中國A股量化回測工具，適用於股票量化分析。
+- [bodepudimuneendra-netizen/ConsciousDB](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/bodepudimuneendra-netizen-consciousdb/) — 無需特定資料庫的代理圖框架，支援本地和雲端模型。
+- [zhtyyx/codex-seo](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zhtyyx-codex-seo/) — 在OpenAI Codex CLI中提供免費的開源SEO審核工具。
+- [marcosmodly/marketing-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/marcosmodly-marketing-skill/) — Claude Code外掛，提供14種可組合的市場營銷技能。
+- [YOLOW92/pagesift](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/yolow92-pagesift/) — 自建網頁抓取器，支援 URL、PDF、Office 檔案轉換為清潔的 Markdown/JSON。
+- [FireTable/comfy-colab-kit](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/firetable-comfy-colab-kit/) — 在 Google Colab 上使用 ComfyUI 的零 GPU 空閒門戶。
+- [NJohansen/handle-mcp](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/njohansen-handle-mcp/) — 丹麥超市網站的MCP伺服器，提供商品搜尋和價格比較。
+- [Xin-YuXiao/Awesome-AI-for-Astronomy](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/xin-yuxiao-awesome-ai-for-astronomy/) — 整理天文學中 AI 相關論文的清單。
+- [hollisorg/iv-studio](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hollisorg-iv-studio/) — 在個人電腦上執行的免費開源AI電影工作室，支援角色一致性、語音和音樂生成。
+- [jmanico/grim-prompter](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jmanico-grim-prompter/) — grim-prompter 是一個用於AI代理的安全威脅建模工具。
+- [0xS4N4TG/papercut-explainer](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/0xs4n4tg-papercut-explainer/) — papercut-explainer 是一個使用程式碼代理生成剪紙風格的解說影片工具。
+- [workingprototype/Fuobe](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/workingprototype-fuobe/) — 一個基於 ComfyUI 的開放式創意工作室，可在本地或雲端 GPU 上生成影像、影片、3D 和音訊。
+- [tradoor-terminal/tradoor](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tradoor-terminal-tradoor/) — 開源加密貨幣交易終端，提供多交易所資料和自定義指標。
+- [YeJe-cpu/easy-jianying](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/yeje-cpu-easy-jianying/) — AI 製作剪映草稿，使用者可在 macOS 上編輯。
+- [riecodes/free247editor](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/riecodes-free247editor/) — 免費的個人 AI 影片編輯器，適用於 Claude。
+- [Jakeschincariol/master-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jakeschincariol-master-skills/) — 提供編輯影片、促銷影片和建立內容的工具。
+- [scumble-app/scumble](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/scumble-app-scumble/) — 免費的 AI 上色桌面編輯器，支援多種 AI 模型。
+- [YanNyeinHtet/EggLab](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/yannyeinhtet-egglab/) — 在 Windows 上使用 Qwen-Image-2.1 生成和編輯影像的本地 AI 工具。
+- [2827173579/us-market-radar](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/2827173579-us-market-radar/) — 美股量化交易與 AI 預測工具，提供 LightGBM 預測與多空分析。
+- [MT5-Automation-Labs/mt5-gold-scalper-ea](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mt5-automation-labs-mt5-gold-scalper-ea/) — MetaTrader 5黃金M1級別自動交易機器人，採用動態風險管理。
+- [Viralway/viral-farm](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/viralway-viral-farm/) — 用於TikTok自動化的手機農場工具。
+- [pgsty/vchord](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/pgsty-vchord/) — 在Postgres資料庫中進行快速向量搜尋的擴充套件。
+- [Electricitysheep/dsh-handbook](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/electricitysheep-dsh-handbook/) — DeepSeek Harness的深度手冊，涵蓋安裝和效能調優。
+- [syydaniel/kaikou](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/syydaniel-kaikou/) — 開源聲音克隆技術，生成自然語音。
+- [openairlabs/fleo-by-flyweel](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/openairlabs-fleo-by-flyweel/) — 開源AI內容引擎，支援SEO和AEO內容自動化。
+- [fishaudio/fish-audio-hermes](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/fishaudio-fish-audio-hermes/) — Hermes代理使用Fish Audio提供多語言語音合成和辨識。
+- [ChloePike/depth](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/chloepike-depth/) — Depth 是一個開源的加密貨幣交易終端，支援多個交易所。
+- [ValeriiZhyla/job-radar](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/valeriizhyla-job-radar/) — 自建AI職位搜尋工作空間，提供職位追蹤和警報功能。
+- [XHToken/Spark-X2.6](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/xhtoken-spark-x2-6/) — Spark-X2.6 開源模型系列，專注於提升裝置端 AI 代理的能力。
+- [Boltdiaqueduct/VoiceStudio-Local](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/boltdiaqueduct-voicestudio-local/) — 社群分支的 VoiceStudio，開源的本地化語音克隆和轉錄工具。
+- [Spymcconnector/hyperframes-studio-plus](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/spymcconnector-hyperframes-studio-plus/) — 社群分支的 HyperFrames，開源 AI 影片編輯器。
 - [social-media-skills/instagram-carousel-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/social-media-skills-instagram-carousel-skill/) — 免費的 Instagram 輪播生成技能。
-- [nazribenla/jastxmarket](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nazribenla-jastxmarket/) — 由 NOKI 研究組開發的 AI 原生量化交易系統。
-- [GoldenLoaf24h/browserpaw](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/goldenloaf24h-browserpaw/) — BrowserPaw 是一個本地控制的 AI 代理，用於自動化 Chrome 瀏覽器的真實會話。
+- [hanxiao/low-budget-high-performance](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hanxiao-low-budget-high-performance/) — 在低成本 GPU 上訓練 RSI 機器人，適用於多種模型。

@@ -4,5 +4,5 @@ Free, open-source Windows text-to-speech and voice cloning app based on GPT-SoVI
 
 **Commercial license**：License unclear — 未標示授權 — 商用前務必確認(預設視為保留所有權利)
 
-**Stars**：102
+**Stars**：106
 **Source**：https://github.com/Turing-Mirror/GPT-SoVITS-Fabric

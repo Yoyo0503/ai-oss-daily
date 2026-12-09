@@ -4,47 +4,47 @@
 <link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/"/>
 <link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/feed.xml" rel="self"/>
 <id>https://cenxialiu7-cloud.github.io/ai-oss-daily/</id>
-<updated>2026-12-08T08:00:00+00:00</updated>
+<updated>2026-12-09T08:00:00+00:00</updated>
 <entry>
-<title>GensPI/Vidu-S3</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-genspi-vidu-s3/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-genspi-vidu-s3/</id>
-<updated>2026-12-08T08:00:00+00:00</updated>
-<summary>將影像轉換為影片的 PyTorch 模型，支援即時編輯。</summary>
+<title>RitOnchain/awesome-claude-trading</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ritonchain-awesome-claude-trading/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ritonchain-awesome-claude-trading/</id>
+<updated>2026-12-09T08:00:00+00:00</updated>
+<summary>整理優質的克勞德交易資源列表。</summary>
 </entry>
 <entry>
-<title>jesdga/Qwen4-35B-A3B-Basalt</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-jesdga-qwen4-35b-a3b-basalt/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-jesdga-qwen4-35b-a3b-basalt/</id>
-<updated>2026-12-08T08:00:00+00:00</updated>
-<summary>大型語言模型／權重（依標籤自動歸類，詳細看下方原文）</summary>
+<title>SyzygyResearch/Majorana-1</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-syzygyresearch-majorana-1/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-syzygyresearch-majorana-1/</id>
+<updated>2026-12-09T08:00:00+00:00</updated>
+<summary>影像文字轉文字模型，支援多專家混合和量化。</summary>
 </entry>
 <entry>
-<title>onuncapca1973/patchmind-free-api-for-blender</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/onuncapca1973-patchmind-free-api-for-blender/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/onuncapca1973-patchmind-free-api-for-blender/</id>
-<updated>2026-12-08T08:00:00+00:00</updated>
-<summary>Blender 的免費 AI 外掛，可選擇性地重新材質、風格或雕塑。</summary>
+<title>mostafamo7amed10/flowise-ai-cuda</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mostafamo7amed10-flowise-ai-cuda/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mostafamo7amed10-flowise-ai-cuda/</id>
+<updated>2026-12-09T08:00:00+00:00</updated>
+<summary>使用 CUDA 加速執行的 AI 工作流程設計工具。</summary>
 </entry>
 <entry>
-<title>morluto/rea</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/</id>
-<updated>2026-12-08T08:00:00+00:00</updated>
-<summary>rea 是一個用於逆向工程的工具，支援從應用程式行為到原生二進位碼的分析。</summary>
+<title>elementalsouls/Claude-BugHunter</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/elementalsouls-claude-bughunter/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/elementalsouls-claude-bughunter/</id>
+<updated>2026-12-09T08:00:00+00:00</updated>
+<summary>Claude Code 程式設計技能包：漏洞狩獵和外部紅隊工作</summary>
 </entry>
 <entry>
-<title>ccch1mneyyy/dsh-Go</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ccch1mneyyy-dsh-go/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ccch1mneyyy-dsh-go/</id>
-<updated>2026-12-08T08:00:00+00:00</updated>
-<summary>DeepSeek手機應用，可在手機上執行並遙控電腦。</summary>
+<title>tt-a1i/archify</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tt-a1i-archify/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tt-a1i-archify/</id>
+<updated>2026-12-09T08:00:00+00:00</updated>
+<summary>將資料流圖形轉換成美麗且可驗證的HTML圖表，適用於Claude Code等AI代理。</summary>
 </entry>
 <entry>
-<title>abenzerps/Qwen-Image-2.1-Uncensored-GGUF</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/</id>
-<updated>2026-12-08T08:00:00+00:00</updated>
-<summary>基於 Qwen 的影像生成模型，支援從文本生成影像。</summary>
+<title>PrunaAI/P-H3-Image-Comfy</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-prunaai-p-h3-image-comfy/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-prunaai-p-h3-image-comfy/</id>
+<updated>2026-12-09T08:00:00+00:00</updated>
+<summary>使用 ComfyUI 的文本生成影像模型。</summary>
 </entry>
 </feed>

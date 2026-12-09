@@ -4,5 +4,5 @@ VoiceBag— 最好用的 Android 离线多模型 TTS 与音色克隆（误），
 
 **Commercial license**：Commercial OK — 傳染性！整合進專案可能要求全專案開源(AGPL 連 SaaS 也算)，商用需謹慎
 
-**Stars**：635
+**Stars**：683
 **Source**：https://github.com/Renakoni/VoiceBag

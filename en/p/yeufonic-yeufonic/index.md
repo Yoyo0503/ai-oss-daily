@@ -4,5 +4,5 @@ A frontend for YuE2: cover a recording or write a song from a prompt, edit the s
 
 **Commercial license**：License unclear — 未標示授權 — 商用前務必確認(預設視為保留所有權利)
 
-**Stars**：78
+**Stars**：79
 **Source**：https://github.com/yeufonic/yeufonic

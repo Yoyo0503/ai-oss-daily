@@ -4,5 +4,5 @@ Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE
 
 **Commercial license**：Commercial OK — 傳染性！整合進專案可能要求全專案開源(AGPL 連 SaaS 也算)，商用需謹慎
 
-**Stars**：9,683
+**Stars**：9,820
 **Source**：https://github.com/beenuar/AiSOC
