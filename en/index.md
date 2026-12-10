@@ -1,6 +1,6 @@
 # AI OSS Daily — Today's Picks
 
-_Last updated: 2026-12-09 09:06 CST_
+_Last updated: 2026-12-10 10:22 CST_
 
 - [bookwjitchieni1986/blender-ai-mcp-addon](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/bookwjitchieni1986-blender-ai-mcp-addon/) — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/…
 - [EL4CTEO/fast-anything](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/el4cteo-fast-anything/) — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your codi…
@@ -21,17 +21,17 @@ _Last updated: 2026-12-09 09:06 CST_
 - [canberkkkkkk/ema-lightning](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-canberkkkkkk-ema-lightning/) — text-to-speech · ema-lightning, text-to-speech, tts
 - [black-forest-labs/flux-3-image-klein](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-black-forest-labs-flux-3-image-klein/) — image-to-image · diffusers, safetensors, image-generation
 - [RitOnchain/awesome-claude-trading](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/ritonchain-awesome-claude-trading/) — Curated list of awesome Claude trading resources.
+- [swarmbaserecord93/FreqtradeEnhanced](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/swarmbaserecord93-freqtradeenhanced/) — Unofficial self-contained Windows distribution of the Freqtrade crypto trading bot, with a web UI, FreqAI, sa…
 - [MalcolmMcGough/polymarket-trading-bot-scalping](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/malcolmmcgough-polymarket-trading-bot-scalping/) — A high-perforomance automated trading bot for Polymarket's ultra-short crypto prediction markets - 5-minute a…
 - [misasimmons/trust-wallet-metamask-seed-recovery](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/misasimmons-trust-wallet-metamask-seed-recovery/) — Trust Wallet Metamask Seed Recovery [2026] — Standalone Windows 10/11 (x64) Release, Setup & Config
 - [piyushverse001/quantconnect-lean-selvon-research](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/piyushverse001-quantconnect-lean-selvon-research/) — Quantconnect Lean Selvon Research: structured environment for strategy experiments and backtesting
 - [pgmergulhao75-dot/openbb-calvona-market-research](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/pgmergulhao75-dot-openbb-calvona-market-research/) — Openbb Calvona Market Research delivers structured market data analysis and research workflows.
-- [dianenelson33/kalshi-polymarket-cross-exchange-arb-bot](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dianenelson33-kalshi-polymarket-cross-exchange-arb-bot/) — Kalshi Polymarket Cross Exchange Arb Bot [2026] — Standalone Windows 10/11 (x64) Release, Setup & Config
 - [RagnheavenDusk/content-machine-respocket](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/ragnheavendusk-content-machine-respocket/) — CLI-first automated short-form video generator for TikTok, Reels, and Shorts (npm: @45ck/content-machine)
 - [GrimOrbita/rpocket-team-meeting-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/grimorbita-rpocket-team-meeting-agent/) — AI notetaker that joins Microsoft Teams and Google Meet calls, understands Hindi, Telugu, English and mixed s…
 - [Def28641eatclaw/Restaurant-Ai-Agent-rpocket](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/def28641eatclaw-restaurant-ai-agent-rpocket/) — Built an AI ordering assistant with n8n, OpenRouter, Google Sheets, and Telegram. Customers order in natural …
-- [achun1107/xianyu-auto-listing](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/achun1107-xianyu-auto-listing/) — 闲鱼自动化上架工具：输一句「城市 明星」自动出图、算标题/分类/规格并发布到闲鱼店铺（Xianyu / Goofish auto listing for proxy-bidding & ticketing）
-- [ankurmans/caldrin-search-oss](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/ankurmans-caldrin-search-oss/) — SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.
 - [TraceCohenTech/ai-seo-playbook](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/tracecohentech-ai-seo-playbook/) — The complete AI SEO playbook: methodology, scripts, and safety guards behind a 4.6M-impression content engine…
+- [ankurmans/caldrin-search-oss](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/ankurmans-caldrin-search-oss/) — SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.
+- [meka-im/google-trends-for-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/meka-im-google-trends-for-agent/) — Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Googl…
 - [autotrust/GEV-26B-Decide](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-autotrust-gev-26b-decide/) — text-classification · transformers, safetensors, gemma4
 - [Qwen/Qwen4-35B-A3B](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-qwen-qwen4-35b-a3b/) — image-text-to-text · transformers, safetensors, qwen4_moe
 - [openbmb/MiniCPM-V-4.7-35B-A3B](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-openbmb-minicpm-v-4-7-35b-a3b/) — image-text-to-text · transformers, safetensors, minicpmv4_7

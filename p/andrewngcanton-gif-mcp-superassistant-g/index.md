@@ -2,9 +2,9 @@
 
 將Gemini Web轉換為本地程式碼代理。
 
-**為何上榜**：近一日新增 58★（現 669★）
+**為何上榜**：近一日新增 44★（現 713★）
 
 **商用授權**：可商用 — 傳染性！整合進專案可能要求全專案開源(AGPL 連 SaaS 也算)，商用需謹慎
 
-**Stars**：669
+**Stars**：713
 **原始連結**：https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G

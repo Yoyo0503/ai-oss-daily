@@ -4,5 +4,5 @@ nanoMuse: an open-source personal agent for every device you own. One agent with
 
 **Commercial license**：Commercial OK — 傳染性！整合進專案可能要求全專案開源(AGPL 連 SaaS 也算)，商用需謹慎
 
-**Stars**：4,214
+**Stars**：4,321
 **Source**：https://github.com/nano-muse/nanoMuse

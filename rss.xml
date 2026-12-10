@@ -6,48 +6,48 @@
 <atom:link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/rss.xml" rel="self" type="application/rss+xml"/>
 <description>每天精選 AI / LLM 開源情報，附繁中說明、為何上榜與商用授權判讀。</description>
 <language>zh-Hant</language>
-<lastBuildDate>09 Dec 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>10 Dec 2026 08:00:00 +0000</lastBuildDate>
 <item>
-<title>RitOnchain/awesome-claude-trading</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ritonchain-awesome-claude-trading/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ritonchain-awesome-claude-trading/</guid>
-<pubDate>09 Dec 2026 08:00:00 +0000</pubDate>
-<description>整理優質的克勞德交易資源列表。</description>
+<title>ideogram-ai/Ideogram-4.6-dev</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev/</guid>
+<pubDate>10 Dec 2026 08:00:00 +0000</pubDate>
+<description>影像轉影像的擴散模型，用於影像編輯和生成。</description>
 </item>
 <item>
-<title>SyzygyResearch/Majorana-1</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-syzygyresearch-majorana-1/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-syzygyresearch-majorana-1/</guid>
-<pubDate>09 Dec 2026 08:00:00 +0000</pubDate>
-<description>影像文字轉文字模型，支援多專家混合和量化。</description>
+<title>LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-lpfchan-qwen4-35b-a3b-multilingual-fix-lora/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-lpfchan-qwen4-35b-a3b-multilingual-fix-lora/</guid>
+<pubDate>10 Dec 2026 08:00:00 +0000</pubDate>
+<description>Qwen4多語言模型，用於影像文字轉純文字。</description>
 </item>
 <item>
-<title>mostafamo7amed10/flowise-ai-cuda</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mostafamo7amed10-flowise-ai-cuda/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mostafamo7amed10-flowise-ai-cuda/</guid>
-<pubDate>09 Dec 2026 08:00:00 +0000</pubDate>
-<description>使用 CUDA 加速執行的 AI 工作流程設計工具。</description>
+<title>swarmbaserecord93/FreqtradeEnhanced</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/swarmbaserecord93-freqtradeenhanced/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/swarmbaserecord93-freqtradeenhanced/</guid>
+<pubDate>10 Dec 2026 08:00:00 +0000</pubDate>
+<description>Windows版加密貨幣交易機器人，附帶網頁介面和模擬模式。</description>
 </item>
 <item>
-<title>elementalsouls/Claude-BugHunter</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/elementalsouls-claude-bughunter/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/elementalsouls-claude-bughunter/</guid>
-<pubDate>09 Dec 2026 08:00:00 +0000</pubDate>
-<description>Claude Code 程式設計技能包：漏洞狩獵和外部紅隊工作</description>
+<title>lexmount/moli</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lexmount-moli/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lexmount-moli/</guid>
+<pubDate>10 Dec 2026 08:00:00 +0000</pubDate>
+<description>Moli 是一個輕量級、快速且相容性高的無頭瀏覽器，專為 AI 代理設計。</description>
 </item>
 <item>
-<title>tt-a1i/archify</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tt-a1i-archify/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tt-a1i-archify/</guid>
-<pubDate>09 Dec 2026 08:00:00 +0000</pubDate>
-<description>將資料流圖形轉換成美麗且可驗證的HTML圖表，適用於Claude Code等AI代理。</description>
+<title>BaaRai/ARTEX</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/</guid>
+<pubDate>10 Dec 2026 08:00:00 +0000</pubDate>
+<description>一個自動化的 AI 滲透測試系統，使用 Golang 和 Next.js 開發。</description>
 </item>
 <item>
-<title>PrunaAI/P-H3-Image-Comfy</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-prunaai-p-h3-image-comfy/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-prunaai-p-h3-image-comfy/</guid>
-<pubDate>09 Dec 2026 08:00:00 +0000</pubDate>
-<description>使用 ComfyUI 的文本生成影像模型。</description>
+<title>Edge0/Audio8-ASR-Infinite</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-edge0-audio8-asr-infinite/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-edge0-audio8-asr-infinite/</guid>
+<pubDate>10 Dec 2026 08:00:00 +0000</pubDate>
+<description>自動語音辨識模型，支援即時語音轉文字。</description>
 </item>
 </channel>
 </rss>

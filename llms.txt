@@ -2,7 +2,7 @@
 
 > 每天精選 AI / LLM 開源情報，附繁中說明、為何上榜與商用授權判讀。
 
-每日更新的 AI/LLM 開源情報。最後更新 2026-12-09 09:06 CST。每頁皆有同址 index.md 乾淨 Markdown 版，歡迎引用。
+每日更新的 AI/LLM 開源情報。最後更新 2026-12-10 10:22 CST。每頁皆有同址 index.md 乾淨 Markdown 版，歡迎引用。
 
 ## 分類中樞 Categories
 - [🔌 MCP 伺服器](https://cenxialiu7-cloud.github.io/ai-oss-daily/c/mcp/)
@@ -13,6 +13,7 @@
 - [🧱 AI 基礎堆疊](https://cenxialiu7-cloud.github.io/ai-oss-daily/c/general-ai/)
 
 ## 最新每日存檔 Daily
+- [2026-12-10](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-10/)
 - [2026-12-09](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-09/)
 - [2026-12-08](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-08/)
 - [2026-12-07](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-07/)
@@ -26,15 +27,14 @@
 - [2026-11-29](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-29/)
 - [2026-11-28](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-28/)
 - [2026-11-27](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-27/)
-- [2026-11-26](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-26/)
 
 ## 今日精選 Today's picks
-- [RitOnchain/awesome-claude-trading](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ritonchain-awesome-claude-trading/)
-- [SyzygyResearch/Majorana-1](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-syzygyresearch-majorana-1/)
-- [mostafamo7amed10/flowise-ai-cuda](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mostafamo7amed10-flowise-ai-cuda/)
-- [elementalsouls/Claude-BugHunter](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/elementalsouls-claude-bughunter/)
-- [tt-a1i/archify](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tt-a1i-archify/)
-- [PrunaAI/P-H3-Image-Comfy](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-prunaai-p-h3-image-comfy/)
+- [ideogram-ai/Ideogram-4.6-dev](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev/)
+- [LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-lpfchan-qwen4-35b-a3b-multilingual-fix-lora/)
+- [swarmbaserecord93/FreqtradeEnhanced](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/swarmbaserecord93-freqtradeenhanced/)
+- [lexmount/moli](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lexmount-moli/)
+- [BaaRai/ARTEX](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/)
+- [Edge0/Audio8-ASR-Infinite](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-edge0-audio8-asr-infinite/)
 
 ## AI 組合企劃 Build ideas
 - [AI 短影音工廠（批量產內容 → 流量變現）](https://cenxialiu7-cloud.github.io/ai-oss-daily/proposals/P001/)

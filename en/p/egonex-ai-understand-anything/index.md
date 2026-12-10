@@ -4,5 +4,5 @@ Graphs that teach > graphs that impress. Turn any code into an interactive knowl
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：95,911
+**Stars**：96,012
 **Source**：https://github.com/Egonex-AI/Understand-Anything

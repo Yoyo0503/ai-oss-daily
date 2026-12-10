@@ -1250,7 +1250,6 @@ _每日存檔 · 2026-11-24_
 - [jaisurya-dev-art/rigby2d](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jaisurya-dev-art-rigby2d/) — 一個開源的 2D 動畫編輯器，支援骨骼動畫和物理模擬。
 - [workingprototype/Fuobe](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/workingprototype-fuobe/) — 一個基於 ComfyUI 的開放式創意工作室，可在本地或雲端 GPU 上生成影像、影片、3D 和音訊。
 - [AbyssBehindPhoton/Youtube-resocket-Automation-Suite](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/abyssbehindphoton-youtube-resocket-automation-suite/) — Youtube-resocket-Automation-Suite 是一個跨平臺的 YouTube 自動化工具，支援 GUI 和 CLI。
-- [Leonxlnx/earshot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/leonxlnx-earshot/) — 讓 AI 聽取、審查和生成聲音的程式設計代理耳機，純 CPU 開源。
 - [ministere-culture/comparia-fr-arena](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-ministere-culture-comparia-fr-arena/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [bx0idu7sqebwpgu8/grokimagine2.0-grok-imagine-2.0-prompts](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/bx0idu7sqebwpgu8-grokimagine2-0-grok-imagine-2-0-prompts/) — grok-imagine-2.0 API 提供模型 ID、設定、curl 和 Python 示例，支援按次計費。
 - [codeparrot/github-code](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-codeparrot-github-code/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）

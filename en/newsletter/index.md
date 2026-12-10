@@ -2,6 +2,7 @@
 
 Auto-updated daily around 09:00 and pushed straight to your Telegram — free, no ads, unsubscribe anytime.
 
+- [2026-12-10](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/newsletter/2026-12-10/)
 - [2026-12-09](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/newsletter/2026-12-09/)
 - [2026-12-08](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/newsletter/2026-12-08/)
 - [2026-12-07](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/newsletter/2026-12-07/)

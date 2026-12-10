@@ -4,5 +4,5 @@ ComfyUI 节点：Krea2 白垩光长文提示词自动装配 · 710 母题 × 243
 
 **Commercial license**：License unclear — 未標示授權 — 商用前務必確認(預設視為保留所有權利)
 
-**Stars**：162
+**Stars**：173
 **Source**：https://github.com/lingdongbudong/Comfyui-K2-Editorial

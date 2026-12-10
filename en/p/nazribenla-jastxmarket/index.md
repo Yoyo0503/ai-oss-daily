@@ -4,5 +4,5 @@ JASTX Market - AI-native quantitative trading system by NOKI Research Group. Pro
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：220
+**Stars**：221
 **Source**：https://github.com/nazribenla/jastxmarket
