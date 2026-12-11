@@ -4,5 +4,5 @@ Experience-Driven Black-Box Cost Control for Coding Agents
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：8,508
+**Stars**：8,700
 **Source**：https://github.com/microsoft/TokenEconomizer

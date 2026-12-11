@@ -2,9 +2,9 @@
 
 免費的 Instagram 輪播生成技能。
 
-**為何上榜**：近期新建立，已獲 25★
+**為何上榜**：近一日新增 1★（現 26★）
 
 **商用授權**：可商用 — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：25
+**Stars**：26
 **原始連結**：https://github.com/social-media-skills/instagram-carousel-skill

@@ -1,6 +1,6 @@
 # GensPI/Vidu-S3
 
-image-to-video · pytorch, safetensors, avatar
+image-to-video · vidu-s3, safetensors, avatar
 
 **Commercial license**：Non-commercial — 非商用或受限授權(如 CC-NC / OpenRAIL / Llama 社群授權)，商用前必讀條款
 

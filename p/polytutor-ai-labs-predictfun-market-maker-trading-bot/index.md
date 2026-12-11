@@ -2,9 +2,9 @@
 
 Passive市場做市交易機器人，適用於Predict.fun平臺。
 
-**為何上榜**：210★ · 近期活躍
+**為何上榜**：209★ · 近期活躍
 
 **商用授權**：授權未明 — 未標示授權 — 商用前務必確認(預設視為保留所有權利)
 
-**Stars**：210
+**Stars**：209
 **原始連結**：https://github.com/Polytutor-AI-Labs/predictfun-market-maker-trading-bot

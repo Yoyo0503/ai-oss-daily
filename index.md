@@ -1,6 +1,6 @@
 # AI 開源日報 — 今日精選
 
-_最後更新: 2026-12-10 10:22 CST_
+_最後更新: 2026-12-11 09:32 CST_
 
 - [bookwjitchieni1986/blender-ai-mcp-addon](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/bookwjitchieni1986-blender-ai-mcp-addon/) — Blender的AI助手外掛，支援多種AI對話和工作流程。
 - [EL4CTEO/fast-anything](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/el4cteo-fast-anything/) — 使用 AI 代理最佳化應用程式效能的工具。
@@ -24,16 +24,16 @@ _最後更新: 2026-12-10 10:22 CST_
 - [swarmbaserecord93/FreqtradeEnhanced](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/swarmbaserecord93-freqtradeenhanced/) — Windows版加密貨幣交易機器人，附帶網頁介面和模擬模式。
 - [MalcolmMcGough/polymarket-trading-bot-scalping](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/malcolmmcgough-polymarket-trading-bot-scalping/) — 用於Polymarket超短期市場的自動化交易機器人。
 - [misasimmons/trust-wallet-metamask-seed-recovery](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/misasimmons-trust-wallet-metamask-seed-recovery/) — 用於恢復Trust Wallet和MetaMask種子字的工具。
+- [51bodila/quant-trading-math](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/51bodila-quant-trading-math/) — 量化交易模型的數學原理，包含Python函式和麵試題。
 - [piyushverse001/quantconnect-lean-selvon-research](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/piyushverse001-quantconnect-lean-selvon-research/) — 用於策略實驗和回測的量化交易研究環境。
-- [pgmergulhao75-dot/openbb-calvona-market-research](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/pgmergulhao75-dot-openbb-calvona-market-research/) — 提供結構化市場資料分析和研究工作流程的工具。
 - [RagnheavenDusk/content-machine-respocket](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ragnheavendusk-content-machine-respocket/) — content-machine-respocket 是一個自動生成短影片的 CLI 工具，支援 TikTok、Reels 和 Shorts。
 - [GrimOrbita/rpocket-team-meeting-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/grimorbita-rpocket-team-meeting-agent/) — 加入會議並生成英文報告的AI筆記工具。
 - [Def28641eatclaw/Restaurant-Ai-Agent-rpocket](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/def28641eatclaw-restaurant-ai-agent-rpocket/) — 餐廳AI點餐助手，支援自然語言訂餐、對話記憶和自動紀錄。
 - [TraceCohenTech/ai-seo-playbook](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tracecohentech-ai-seo-playbook/) — AI SEO 手冊，涵蓋方法論、指令碼和安全防護。
 - [ankurmans/caldrin-search-oss](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ankurmans-caldrin-search-oss/) — 一個自建的 SEO 和 AI 能見度平臺，可在 Cloudflare 上自託管。
 - [meka-im/google-trends-for-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/meka-im-google-trends-for-agent/) — AI 代理使用的開源 pytrends 替代方案。
-- [autotrust/GEV-26B-Decide](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-autotrust-gev-26b-decide/) — 進行文本分類的模型。
 - [Qwen/Qwen4-35B-A3B](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-qwen-qwen4-35b-a3b/) — 影像文字轉文字模型，支援多模態任務。
+- [autotrust/GEV-26B-Decide](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-autotrust-gev-26b-decide/) — 進行文本分類的模型。
 - [openbmb/MiniCPM-V-4.7-35B-A3B](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-openbmb-minicpm-v-4-7-35b-a3b/) — 將影像和文字轉換為文字的模型。
 - [autotrust/JEV-27B-VL](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-autotrust-jev-27b-vl/) — 將影像和文字轉換為文字的模型。
 - [ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ista-daslab-deepseek-v4-1-flash-1017-gsq-rco-gguf/) — 文字生成模型，使用混合精度和量化技術。

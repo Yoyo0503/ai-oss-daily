@@ -2,9 +2,9 @@
 
 Awesome-Open-Source-Trading 是一個整理了 450 多個開源交易專案和 110 多個量化策略論文的清單。
 
-**為何上榜**：65★ · 近期活躍
+**為何上榜**：近一日新增 1★（現 66★）
 
 **商用授權**：可商用 — 可商用，CC-BY 類需署名
 
-**Stars**：65
+**Stars**：66
 **原始連結**：https://github.com/WallStreetPete/awesome-open-source-trading

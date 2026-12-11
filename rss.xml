@@ -6,48 +6,48 @@
 <atom:link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/rss.xml" rel="self" type="application/rss+xml"/>
 <description>每天精選 AI / LLM 開源情報，附繁中說明、為何上榜與商用授權判讀。</description>
 <language>zh-Hant</language>
-<lastBuildDate>10 Dec 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>11 Dec 2026 08:00:00 +0000</lastBuildDate>
 <item>
-<title>ideogram-ai/Ideogram-4.6-dev</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev/</guid>
-<pubDate>10 Dec 2026 08:00:00 +0000</pubDate>
-<description>影像轉影像的擴散模型，用於影像編輯和生成。</description>
+<title>ideogram-ai/Ideogram-4.6-dev-Comfy</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev-comfy/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev-comfy/</guid>
+<pubDate>11 Dec 2026 08:00:00 +0000</pubDate>
+<description>一款使用 ComfyUI 的影像生成工具，支援影像到影像和文字到影像的轉換。</description>
 </item>
 <item>
-<title>LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-lpfchan-qwen4-35b-a3b-multilingual-fix-lora/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-lpfchan-qwen4-35b-a3b-multilingual-fix-lora/</guid>
-<pubDate>10 Dec 2026 08:00:00 +0000</pubDate>
-<description>Qwen4多語言模型，用於影像文字轉純文字。</description>
+<title>weightspacelabs/theta-3B</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-weightspacelabs-theta-3b/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-weightspacelabs-theta-3b/</guid>
+<pubDate>11 Dec 2026 08:00:00 +0000</pubDate>
+<description>一個基於 PyTorch 的基礎模型，適用於權重空間學習。</description>
 </item>
 <item>
-<title>swarmbaserecord93/FreqtradeEnhanced</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/swarmbaserecord93-freqtradeenhanced/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/swarmbaserecord93-freqtradeenhanced/</guid>
-<pubDate>10 Dec 2026 08:00:00 +0000</pubDate>
-<description>Windows版加密貨幣交易機器人，附帶網頁介面和模擬模式。</description>
+<title>facebook/universal-brain-base</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-facebook-universal-brain-base/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-facebook-universal-brain-base/</guid>
+<pubDate>11 Dec 2026 08:00:00 +0000</pubDate>
+<description>用於腦解碼的模型，支援 EEG、fMRI 等資料。</description>
 </item>
 <item>
-<title>lexmount/moli</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lexmount-moli/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lexmount-moli/</guid>
-<pubDate>10 Dec 2026 08:00:00 +0000</pubDate>
-<description>Moli 是一個輕量級、快速且相容性高的無頭瀏覽器，專為 AI 代理設計。</description>
+<title>morluto/rea</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/</guid>
+<pubDate>11 Dec 2026 08:00:00 +0000</pubDate>
+<description>rea 是一個用於逆向工程的工具，支援從應用程式行為到原生二進位碼的分析。</description>
 </item>
 <item>
-<title>BaaRai/ARTEX</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/</guid>
-<pubDate>10 Dec 2026 08:00:00 +0000</pubDate>
-<description>一個自動化的 AI 滲透測試系統，使用 Golang 和 Next.js 開發。</description>
+<title>ccch1mneyyy/dsh-Go</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ccch1mneyyy-dsh-go/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ccch1mneyyy-dsh-go/</guid>
+<pubDate>11 Dec 2026 08:00:00 +0000</pubDate>
+<description>DeepSeek手機應用，可在手機上執行並遙控電腦。</description>
 </item>
 <item>
-<title>Edge0/Audio8-ASR-Infinite</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-edge0-audio8-asr-infinite/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-edge0-audio8-asr-infinite/</guid>
-<pubDate>10 Dec 2026 08:00:00 +0000</pubDate>
-<description>自動語音辨識模型，支援即時語音轉文字。</description>
+<title>abenzerps/Qwen-Image-2.1-Uncensored-GGUF</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/</guid>
+<pubDate>11 Dec 2026 08:00:00 +0000</pubDate>
+<description>基於 Qwen 的影像生成模型，支援從文本生成影像。</description>
 </item>
 </channel>
 </rss>

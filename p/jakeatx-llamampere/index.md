@@ -2,9 +2,9 @@
 
 針對NVIDIA Ampere GPU最佳化的llama.cpp分支。
 
-**為何上榜**：近一日新增 9★（現 524★）
+**為何上榜**：近一日新增 18★（現 542★）
 
 **商用授權**：可商用 — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：524
+**Stars**：542
 **原始連結**：https://github.com/JakeATX/llamAmpere

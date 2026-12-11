@@ -4,5 +4,5 @@ Strata fork for one RTX 20-50 card: Qwen3.8-Flash-Next 125B MoE in NVFP4 (12 GB+
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：279
+**Stars**：282
 **Source**：https://github.com/sergqwer/strata-nvfp4

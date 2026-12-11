@@ -4,5 +4,5 @@ Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cu
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：5,118
+**Stars**：5,266
 **Source**：https://github.com/INK-Q/agy-fast
