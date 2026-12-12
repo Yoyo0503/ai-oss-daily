@@ -4,5 +4,5 @@ Open-source desktop SQL workspace with 3 built-in database drivers and 30 instal
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：5,649
+**Stars**：5,657
 **Source**：https://github.com/TabularisDB/tabularis

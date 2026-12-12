@@ -2,9 +2,9 @@
 
 Blender 的免費 AI 外掛，可選擇性地重新材質、風格或雕塑。
 
-**為何上榜**：近一日新增 1★（現 714★）
+**為何上榜**：近一日新增 1★（現 715★）
 
 **商用授權**：可商用 — 傳染性！整合進專案可能要求全專案開源(AGPL 連 SaaS 也算)，商用需謹慎
 
-**Stars**：714
+**Stars**：715
 **原始連結**：https://github.com/onuncapca1973/patchmind-free-api-for-blender

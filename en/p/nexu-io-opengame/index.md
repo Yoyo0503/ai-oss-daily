@@ -4,5 +4,5 @@ The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：6,610
+**Stars**：6,710
 **Source**：https://github.com/nexu-io/opengame

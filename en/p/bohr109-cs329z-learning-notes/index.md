@@ -4,5 +4,5 @@ Unofficial community study wiki for Stanford's CS 329Z: lecture guides, field no
 
 **Commercial license**：Commercial OK — 可商用，CC-BY 類需署名
 
-**Stars**：458
+**Stars**：554
 **Source**：https://github.com/bohr109/cs329z-learning-notes

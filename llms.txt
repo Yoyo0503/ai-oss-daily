@@ -2,7 +2,7 @@
 
 > 每天精選 AI / LLM 開源情報，附繁中說明、為何上榜與商用授權判讀。
 
-每日更新的 AI/LLM 開源情報。最後更新 2026-12-11 09:32 CST。每頁皆有同址 index.md 乾淨 Markdown 版，歡迎引用。
+每日更新的 AI/LLM 開源情報。最後更新 2026-12-12 09:30 CST。每頁皆有同址 index.md 乾淨 Markdown 版，歡迎引用。
 
 ## 分類中樞 Categories
 - [🔌 MCP 伺服器](https://cenxialiu7-cloud.github.io/ai-oss-daily/c/mcp/)
@@ -13,6 +13,7 @@
 - [🧱 AI 基礎堆疊](https://cenxialiu7-cloud.github.io/ai-oss-daily/c/general-ai/)
 
 ## 最新每日存檔 Daily
+- [2026-12-12](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-12/)
 - [2026-12-11](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-11/)
 - [2026-12-10](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-10/)
 - [2026-12-09](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-09/)
@@ -26,15 +27,14 @@
 - [2026-12-01](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-01/)
 - [2026-11-30](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-30/)
 - [2026-11-29](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-29/)
-- [2026-11-28](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-28/)
 
 ## 今日精選 Today's picks
-- [ideogram-ai/Ideogram-4.6-dev-Comfy](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev-comfy/)
-- [weightspacelabs/theta-3B](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-weightspacelabs-theta-3b/)
-- [facebook/universal-brain-base](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-facebook-universal-brain-base/)
-- [morluto/rea](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/)
-- [ccch1mneyyy/dsh-Go](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ccch1mneyyy-dsh-go/)
-- [abenzerps/Qwen-Image-2.1-Uncensored-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/)
+- [ACE-Music/ACE-Music-V1-Flash](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ace-music-ace-music-v1-flash/)
+- [shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-shinmegamiboson-qwen4-35b-a3b-lookatmyquant-3-5-10-6gb/)
+- [SteelmanLabs/Dexter-1-0.8B](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-steelmanlabs-dexter-1-0-8b/)
+- [tt-a1i/archify](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tt-a1i-archify/)
+- [DietrichGebert/ponytail](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dietrichgebert-ponytail/)
+- [PrunaAI/P-H3-Image-Comfy](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-prunaai-p-h3-image-comfy/)
 
 ## AI 組合企劃 Build ideas
 - [AI 短影音工廠（批量產內容 → 流量變現）](https://cenxialiu7-cloud.github.io/ai-oss-daily/proposals/P001/)

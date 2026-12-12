@@ -4,5 +4,5 @@ Turn AI-generated stills into directable cel animation — no re-rolling. 用 AI
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：30
+**Stars**：37
 **Source**：https://github.com/lovemage/xsheet-studio

@@ -4,5 +4,5 @@ ComfyUI nodes for MiniMax H3: seamless multi-segment continuation, audio-driven 
 
 **Commercial license**：Commercial OK — 傳染性！整合進專案可能要求全專案開源(AGPL 連 SaaS 也算)，商用需謹慎
 
-**Stars**：152
+**Stars**：154
 **Source**：https://github.com/alinuo666/ComfyUI-Banzhang-All
