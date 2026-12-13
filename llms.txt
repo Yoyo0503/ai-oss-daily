@@ -2,7 +2,7 @@
 
 > 每天精選 AI / LLM 開源情報，附繁中說明、為何上榜與商用授權判讀。
 
-每日更新的 AI/LLM 開源情報。最後更新 2026-12-12 09:30 CST。每頁皆有同址 index.md 乾淨 Markdown 版，歡迎引用。
+每日更新的 AI/LLM 開源情報。最後更新 2026-12-13 09:05 CST。每頁皆有同址 index.md 乾淨 Markdown 版，歡迎引用。
 
 ## 分類中樞 Categories
 - [🔌 MCP 伺服器](https://cenxialiu7-cloud.github.io/ai-oss-daily/c/mcp/)
@@ -13,6 +13,7 @@
 - [🧱 AI 基礎堆疊](https://cenxialiu7-cloud.github.io/ai-oss-daily/c/general-ai/)
 
 ## 最新每日存檔 Daily
+- [2026-12-13](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-13/)
 - [2026-12-12](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-12/)
 - [2026-12-11](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-11/)
 - [2026-12-10](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-10/)
@@ -26,15 +27,14 @@
 - [2026-12-02](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-02/)
 - [2026-12-01](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-01/)
 - [2026-11-30](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-30/)
-- [2026-11-29](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-11-29/)
 
 ## 今日精選 Today's picks
-- [ACE-Music/ACE-Music-V1-Flash](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ace-music-ace-music-v1-flash/)
-- [shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-shinmegamiboson-qwen4-35b-a3b-lookatmyquant-3-5-10-6gb/)
-- [SteelmanLabs/Dexter-1-0.8B](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-steelmanlabs-dexter-1-0-8b/)
-- [tt-a1i/archify](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tt-a1i-archify/)
-- [DietrichGebert/ponytail](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dietrichgebert-ponytail/)
-- [PrunaAI/P-H3-Image-Comfy](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-prunaai-p-h3-image-comfy/)
+- [blsssdsavip/ai-trading-desk](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/blsssdsavip-ai-trading-desk/)
+- [brokersocket/brokersocket-node](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/brokersocket-brokersocket-node/)
+- [Carm1ne6/quant-strategies](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/carm1ne6-quant-strategies/)
+- [BaaRai/ARTEX](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/)
+- [FareedKhan-dev/kimi-k3-in-c](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/fareedkhan-dev-kimi-k3-in-c/)
+- [ideogram-ai/Ideogram-4.6-dev](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev/)
 
 ## AI 組合企劃 Build ideas
 - [AI 短影音工廠（批量產內容 → 流量變現）](https://cenxialiu7-cloud.github.io/ai-oss-daily/proposals/P001/)

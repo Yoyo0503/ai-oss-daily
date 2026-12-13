@@ -15,14 +15,15 @@
 - [hamzabagirsakci/turkish-court-decisions](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-hamzabagirsakci-turkish-court-decisions/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [ankitjh4/bharat-government-documents](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-ankitjh4-bharat-government-documents/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [secemp9/arxiv-complete](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-secemp9-arxiv-complete/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
+- [gogoymh/ontology-anything](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/gogoymh-ontology-anything/) — 將各種資料轉換為驗證後的知識圖譜，支援多種資料格式。
 - [MaziyarPanahi/Jev-RAG-Claim-Verification-130K](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-maziyarpanahi-jev-rag-claim-verification-130k/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [joonion/pdf-rag-chatbot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-joonion-pdf-rag-chatbot/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [ducklelabs/duckle](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ducklelabs-duckle/) — 拖放式資料管道設計工具，編譯成 SQL 在 DuckDB 上執行。
 - [chase1225/anythingllm-verona-document-chat](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/chase1225-anythingllm-verona-document-chat/) — 基於 Verona 的檔案基礎聊天系統，整合 AnythingLLM 工作區。
 - [PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/polygonswordsmankink-gpt-crawler-site-knowledge/) — 收集網站文本並轉換為知識檔案，可用於自定義 GPT。
-- [weavon/weavon](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/weavon-weavon/) — Pandoc 的 Rust 編寫替代品，支援多種格式和功能。
 - [Ablation-Tool/ablation](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ablation-tool-ablation/) — AI 協助逆向工程框架，支援二進位分析。
 - [uw-math-ai/math-graph](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-uw-math-ai-math-graph/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
+- [weavon/weavon](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/weavon-weavon/) — Pandoc 的 Rust 編寫替代品，支援多種格式和功能。
 - [jsdhwfmax/EvalForge](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jsdhwfmax-evalforge/) — AI評估工具，生成JSON、JUnit和SARIF報告，適用於持續整合。
 - [mancingr21-creator/telegram-channel-forwarder-ai](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mancingr21-creator-telegram-channel-forwarder-ai/) — 社群開發的Telegram頻道轉發器，具備AI重寫功能，專為Windows設計。
 - [QuickButlerPace65/AnythingLLM-Desktop](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/quickbutlerpace65-anythingllm-desktop/) — 增強版AI桌面應用程式。
@@ -41,17 +42,17 @@
 - [dolev31/lasagna](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dolev31-lasagna/) — 測試 RAG 管道階段的效能，評估其組合效果。
 - [JEen-wang/Adaptive-rag](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jeen-wang-adaptive-rag/) — 自動分流的電商客服系統，根據問題複雜度進行多步驟處理。
 - [RyanCodrai/turbovec](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ryancodrai-turbovec/) — 基於 TurboQuant 的向量索引，使用 Rust 和 Python 結合。
-- [ronitgupta138/Vectra-Core](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ronitgupta138-vectra-core/) — 記憶體向量搜尋引擎，支援高吞吐量和快速近似最近鄰搜尋。
 - [lhh737/KnowledgeBase-RAG-LLM-System](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lhh737-knowledgebase-rag-llm-system/) — 輕量級知識庫系統，支援 LangChain 和 Chroma 技術。
 - [FutureUniant/WorkShadow](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/futureuniant-workshadow/) — 本地優先的桌面工作日誌應用，支援富文本記錄和語義檢索。
+- [ronitgupta138/Vectra-Core](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ronitgupta138-vectra-core/) — 記憶體向量搜尋引擎，支援高吞吐量和快速近似最近鄰搜尋。
 - [PriyanshuBh/DeepPr](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/priyanshubh-deeppr/) — 一個無伺服器的多代理 AI 程式碼審查系統，使用向量 RAG 和持久記憶。
 - [chenkanglin198904/Personal_External_Brain](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/chenkanglin198904-personal-external-brain/) — 個人知識圖譜工具，將筆記、網頁、PDF和音影片轉換為知識圖譜，完全在本地執行。
 - [hemekci/AIE640](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/hemekci-aie640/) — 哈奇埃佩大學資訊學研究所的人工智慧應用實務課程，涵蓋大型語言模型（LLMs）的轉換器等主題。
-- [Luofeng-Cloud/WeChat-AI-AutoReply](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/luofeng-cloud-wechat-ai-autoreply/) — 基於視覺感知和Win32技術的PC微信自動回覆助手。
 - [CortexReach/memory-lancedb-pro](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/cortexreach-memory-lancedb-pro/) — 增強版 LanceDB 記憶外掛，適用於 OpenClaw 的混合檢索。
+- [Luofeng-Cloud/WeChat-AI-AutoReply](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/luofeng-cloud-wechat-ai-autoreply/) — 基於視覺感知和Win32技術的PC微信自動回覆助手。
 - [deeplethe/utopia](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/deeplethe-utopia/) — 自託運知識平臺，基於知識圖譜，使用Rust和PostgreSQL。
-- [OceanOver/Tomechat](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/oceanover-tomechat/) — 基於 LangChain 的知識庫聊天應用，支援 OpenAI 和 Gemini。
 - [inkeep/open-knowledge](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/inkeep-open-knowledge/) — open-knowledge 是一個基於AI的Markdown IDE和LLM知識庫。
+- [OceanOver/Tomechat](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/oceanover-tomechat/) — 基於 LangChain 的知識庫聊天應用，支援 OpenAI 和 Gemini。
 - [ChromaDotNet/ChromaDB.Client](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/chromadotnet-chromadb-client/) — .NET客戶端庫，用於Chroma和Chroma Cloud。
 - [giancarloerra/SocratiCode](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/giancarloerra-socraticode/) — 企業級程式碼庫智慧外掛，提供混合語義搜尋及多語言依賴圖。
 - [openlake-project/openlake](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/openlake-project-openlake/) — 高效LLM推理和GPU訓練的高效能儲存引擎。
@@ -61,11 +62,11 @@
 - [syndicalt/llmff](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/syndicalt-llmff/) — llmff 提供可檢視的大型語言模型推理管道，支援離線執行和生成 JSONL 記錄。
 - [rollroyces/py-idp](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/rollroyces-py-idp/) — Python 的智慧檔案處理工具，支援多種 LLM 和自動模式發現。
 - [Johnson-Durui/Companion-Space](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/johnson-durui-companion-space/) — 一款本地優先的二次元陪伴學習應用，結合虛擬角色和語音AI，支援自我託管。
-- [kakagawa/llm-master-ua](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kakagawa-llm-master-ua/) — 烏克蘭版大型語言模型工程課程，涵蓋RAG、代理、微調等主題，附有126篇文章和可執行程式碼。
 - [heider-x/vela](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/heider-x-vela/) — AI驅動的創意寫作IDE，本地LLM和隱私優先。
-- [Jatin-Roopchandani/LORE](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jatin-roopchandani-lore/) — 將電子書轉換為知識圖譜，並能回答問題而不洩露後續章節內容。
+- [kakagawa/llm-master-ua](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kakagawa-llm-master-ua/) — 烏克蘭版大型語言模型工程課程，涵蓋RAG、代理、微調等主題，附有126篇文章和可執行程式碼。
 - [onyx-dot-app/EnterpriseRAG-Bench](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/onyx-dot-app-enterpriserag-bench/) — 企業內部檔案上使用的Retrieval-Augmented Generation資料集和評估基準。
 - [ibrahimqureshae/mdflux](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ibrahimqureshae-mdflux/) — 將檔案轉換為清潔的Markdown格式。
+- [Jatin-Roopchandani/LORE](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jatin-roopchandani-lore/) — 將電子書轉換為知識圖譜，並能回答問題而不洩露後續章節內容。
 - [arnsri33/embedflow](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/arnsri33-embedflow/) — 提供零中斷的嵌入式升級功能。
 - [likeslines-maker/VectorRAG.Net](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/likeslines-maker-vectorrag-net/) — .NET 向量資料庫，適用於語義搜尋和增強生成。
 - [DEEIX-AI/DEEIX-Chat](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/deeix-ai-deeix-chat/) — 企業級AI工作區，提供多模態聊天、檔案管理和計費功能。

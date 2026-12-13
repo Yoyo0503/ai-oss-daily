@@ -1,7 +1,7 @@
 # ⚡ Inference / Serving
 
-- [ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-ista-daslab-deepseek-v4-1-flash-1017-gsq-rco-gguf/) — text-generation · gguf, gsq, rco
 - [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-sc117-qwen4-35b-a3b-abliterated-ud-gguf/) — image-text-to-text · gguf, llama-cpp, abliterated
+- [ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-ista-daslab-deepseek-v4-1-flash-1017-gsq-rco-gguf/) — text-generation · gguf, gsq, rco
 - [strata-engine/Qwen4-35B-A3B-Strata](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-strata-engine-qwen4-35b-a3b-strata/) — text-generation · gguf, strata, qwen
 - [prism-ml/Ternary-Bonsai-2-27B-gguf](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-prism-ml-ternary-bonsai-2-27b-gguf/) — text-generation · llama.cpp, gguf, ternary
 - [AtomicChat/Inkling-2-Mini-Uncensored-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-atomicchat-inkling-2-mini-uncensored-gguf/) — image-text-to-text · gguf, llama.cpp, inkling2
@@ -26,14 +26,15 @@
 - [orcarouter/OrcaSAQ-2-27B](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-orcarouter-orcasaq-2-27b/) — text-generation · vllm, safetensors, qwen3_5
 - [autotrust/AutoTrust-JEV-27B-v1.1](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-autotrust-autotrust-jev-27b-v1-1/) — text-classification · vllm, safetensors, qwen3_5
 - [mradermacher/gemma-4-31B-it-ARA-heretic-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-mradermacher-gemma-4-31b-it-ara-heretic-gguf/) — · transformers, gguf, heretic
+- [shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-shinmegamiboson-qwen4-35b-a3b-lookatmyquant-3-5-10-6gb/) — text-generation · trellis, qwen4_moe, lookatmyquant
 - [prism-ml/Ternary-Bonsai-2-27B-mlx-2bit](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-prism-ml-ternary-bonsai-2-27b-mlx-2bit/) — text-generation · mlx, safetensors, prism_hadamard_qwen35
 - [ccore/Inkling-2-Mini-3D-Coder](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-ccore-inkling-2-mini-3d-coder/) — text-generation · safetensors, gguf, inkling2_loop
 - [incoai/Qwen3.8-27B-DFlash2-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-incoai-qwen3-8-27b-dflash2-gguf/) — text-generation · llama.cpp, gguf, dflash2
 - [orcarouter/OrcaCyber-Nano-1.0](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-orcarouter-orcacyber-nano-1-0/) — image-text-to-text · gguf, cybersecurity, security
+- [LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-lpfchan-qwen4-35b-a3b-multilingual-fix-lora/) — image-text-to-text · peft, safetensors, gguf
 - [unsloth/gemma-4-12b-it-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-unsloth-gemma-4-12b-it-gguf/) — image-text-to-text · gguf, gemma4, unsloth
 - [ccore/Qwen3.5-4B-3D-Coder](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-ccore-qwen3-5-4b-3d-coder/) — · safetensors, gguf, qwen3_5
 - [Cactus-Compute/needle3](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-cactus-compute-needle3/) — text-generation · cactus-needle, needle, tool-calling
-- [LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-lpfchan-qwen4-35b-a3b-multilingual-fix-lora/) — image-text-to-text · peft, safetensors, gguf
 - [Scantist/GLM-5.3-SLIM-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-scantist-glm-5-3-slim-gguf/) — text-generation · gguf, llama.cpp, glm_moe_dsa
 - [GnLOLot/MiniCPM5-1B-Claude-Opus-Fable5-Thinking-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-gnlolot-minicpm5-1b-claude-opus-fable5-thinking-gguf/) — text-generation · gguf, llama.cpp, quantized
 - [unsloth/gemma-4-12B-it-qat-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-unsloth-gemma-4-12b-it-qat-gguf/) — any-to-any · transformers, gguf, gemma4
@@ -42,7 +43,6 @@
 - [strata-engine/Inkling-2-Mini-Strata](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-strata-engine-inkling-2-mini-strata/) — image-text-to-text · inkling2_loop, strata, inkling-2-mini
 - [Jackrong/Qwopus3.8-27B-Flash-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-jackrong-qwopus3-8-27b-flash-gguf/) — image-text-to-text · transformers, gguf, llama.cpp
 - [vllm-sr/d3](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-vllm-sr-d3/) — zero-shot-classification · transformers, safetensors, qwen3_5
-- [shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-shinmegamiboson-qwen4-35b-a3b-lookatmyquant-3-5-10-6gb/) — text-generation · trellis, qwen4_moe, lookatmyquant
 - [LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-V7-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-luffythefox-qwen3-6-35b-a3b-uncensored-genesis-hermes-v7-gguf/) — image-text-to-text · hermes, gguf, uncensored
 - [huihui-ai/Huihui-GLM-5.2-abliterated-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-huihui-ai-huihui-glm-5-2-abliterated-gguf/) — text-generation · transformers, gguf, glm_moe_dsa
 - [Viggle/Viggle-Remake](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-viggle-viggle-remake/) — video-to-video · minimax-h3, gguf, video-editing
@@ -77,8 +77,8 @@
 - [audnai/penclaw-Kimi-K3.0-abliterated-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-audnai-penclaw-kimi-k3-0-abliterated-gguf/) — · region:us
 - [arudradey/qwen-image-2.1-uncensored-gguf](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-arudradey-qwen-image-2-1-uncensored-gguf/) — · gradio, mcp-server, region:us
 - [BugTraceAI/BugTraceAI-CORE-Ultra-27B-Q6](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-bugtraceai-bugtraceai-core-ultra-27b-q6/) — · gguf, qwen3, security
-- [51bodila/all-uncensored-ai](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/51bodila-all-uncensored-ai/) — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model…
 - [owensong/Inflect-v2](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-owensong-inflect-v2/) — · gradio, text-to-speech, local-tts
+- [51bodila/all-uncensored-ai](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/51bodila-all-uncensored-ai/) — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model…
 - [huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-huihui-ai-huihui-qwen3-8-27b-abliterated-gguf/) — image-text-to-text · transformers, gguf, abliterated
 - [build-small-hackathon/llm-cinema](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-build-small-hackathon-llm-cinema/) — · gradio, build-small-hackathon, thousand-token-wood
 - [HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-hauhaucs-qwen3-6-35b-a3b-uncensored-hauhaucs-aggressive/) — image-text-to-text · gguf, uncensored, qwen3.6
@@ -86,9 +86,9 @@
 - [Covex-Code/covex-neuron](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/covex-code-covex-neuron/) — Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.
 - [antirez/deepseek-v4-gguf](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-antirez-deepseek-v4-gguf/) — text-generation · gguf, quantized, deepseek
 - [DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-davidau-qwen3-5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-gguf/) — image-text-to-text · gguf, MTP GGUFS, Regular GGUFS
-- [Mr-Skeleton-Max/Ledger](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/mr-skeleton-max-ledger/) — Ledger: Sublinear KV-Cache Attention via Token Last Occurrences
 - [wiseaser/qwen4-35b-on-8gb-vram-80toks](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/wiseaser-qwen4-35b-on-8gb-vram-80toks/) — Qwen4-35B-A3B (UD-IQ4_XS) on a single RTX 3060 8GB + 32GB RAM with the Strata 0.1.74 engine: 87 tok/s peak de…
 - [opensetlabs/openset-llm](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/opensetlabs-openset-llm/) — Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
+- [Mr-Skeleton-Max/Ledger](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/mr-skeleton-max-ledger/) — Ledger: Sublinear KV-Cache Attention via Token Last Occurrences
 - [RavichandranJ/Dolphin3-Cyber-8B-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-ravichandranj-dolphin3-cyber-8b-gguf/) — text-generation · transformers, gguf, llama
 - [infercrane/infercrane](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/infercrane-infercrane/) — Open-source infrastructure for the full inference lifecycle: deploy, observe, scale, optimize, and safely rel…
 - [senickimoro-art/pinokio-olvara-ai-workspace](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/senickimoro-art-pinokio-olvara-ai-workspace/) — A modular desktop workspace for configuring and running local AI models.
@@ -112,8 +112,8 @@
 - [surya-koritala/Glyd](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/surya-koritala-glyd/) — Lossless AI compression: 33% less GPU memory, bit for bit.
 - [avifenesh/memra](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/avifenesh-memra/) — Rust + CUDA inference engine for NVIDIA RTX PRO 6000 Blackwell and RTX 5090. Serves safetensors and GGUF over…
 - [StartLuxLabs/StartLux-Prism](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/startluxlabs-startlux-prism/) — Fast, exact inference for StartLux-Decision models on NVIDIA GPUs: the released GGUF files on int8 and 4-bit …
-- [Zihao-Wu06/distillops](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/zihao-wu06-distillops/) — Black-box LLM distillation for any verifiable task, with text or image inputs: teacher API -> rejection sampl…
 - [yanun0323/Whallm](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/yanun0323-whallm/) — DeepSeek-V4-Flash-0731 284B inference in ~25 GB of RAM / Qwen3.8-Next-Flash-FP8 inference in ~18 GB of RAM on…
+- [Zihao-Wu06/distillops](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/zihao-wu06-distillops/) — Black-box LLM distillation for any verifiable task, with text or image inputs: teacher API -> rejection sampl…
 - [StayLameBro/backburner](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/staylamebro-backburner/) — Your iPhone helps your Mac run a 27B model: faster prompt reading and more context over a USB-C cable
 - [incoai/splash](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/incoai-splash/) — A local inference engine for Apple silicon, built around the model.
 - [shtjww/llm-inference-capacity-handbook](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/shtjww-llm-inference-capacity-handbook/) — 大模型推理案头手册（开源版）：给定 GPU 算力，一个模型能扛多少 QPS？三层模型 × 三面墙 × 排队论 × 开环压测
@@ -130,9 +130,9 @@
 - [yalun753/moe-l2](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/yalun753-moe-l2/) — MoE expert offload for low-VRAM GPUs — run 100B+ MoE models (DeepSeek, Qwen, Mixtral) on 8 GB cards. Expert c…
 - [dnv2003/v100-skinny](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dnv2003-v100-skinny/) — Hand-written NVFP4 W4A16 CUDA kernels for Volta
 - [raullenchai/twinspark](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/raullenchai-twinspark/) — Production-grade recipe for DeepSeek-V4-Flash-0731 (284B MoE) on 2x NVIDIA DGX Spark: self-healing 2-node vLL…
-- [NVlabs/alpamayo2-edge](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/nvlabs-alpamayo2-edge/) — NVIDIA Alpamayo 2 Edge is a 2B-parameter in-vehicle reasoning vision-language-action model using adaptive rea…
 - [jundot/omlx](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/jundot-omlx/) — LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu b…
 - [sergqwer/strata-nvfp4](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/sergqwer-strata-nvfp4/) — Strata fork for one RTX 20-50 card: Qwen3.8-Flash-Next 125B MoE in NVFP4 (12 GB+ VRAM, 64 GB+ RAM) and Qwen4-…
+- [NVlabs/alpamayo2-edge](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/nvlabs-alpamayo2-edge/) — NVIDIA Alpamayo 2 Edge is a 2B-parameter in-vehicle reasoning vision-language-action model using adaptive rea…
 - [lidge-jun/opencodex](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/lidge-jun-opencodex/) — Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…
 - [scouttyg/writekin](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/scouttyg-writekin/) — Writing that's kin to yours
 - [v-modal/awesome-jev-tools](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/v-modal-awesome-jev-tools/) — A curated list of tools built for Jev — TypeSafe AI's System One model for typed decisions.

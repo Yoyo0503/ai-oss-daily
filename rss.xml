@@ -6,48 +6,48 @@
 <atom:link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/rss.xml" rel="self" type="application/rss+xml"/>
 <description>每天精選 AI / LLM 開源情報，附繁中說明、為何上榜與商用授權判讀。</description>
 <language>zh-Hant</language>
-<lastBuildDate>12 Dec 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>13 Dec 2026 08:00:00 +0000</lastBuildDate>
 <item>
-<title>ACE-Music/ACE-Music-V1-Flash</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ace-music-ace-music-v1-flash/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ace-music-ace-music-v1-flash/</guid>
-<pubDate>12 Dec 2026 08:00:00 +0000</pubDate>
-<description>將文字轉換成音樂的模型。</description>
+<title>blsssdsavip/ai-trading-desk</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/blsssdsavip-ai-trading-desk/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/blsssdsavip-ai-trading-desk/</guid>
+<pubDate>13 Dec 2026 08:00:00 +0000</pubDate>
+<description>一個涵蓋各種模型的完整 AI 證券交易臺，包括 Grok Bots、開源機器人、MCP 伺服器等。</description>
 </item>
 <item>
-<title>shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-shinmegamiboson-qwen4-35b-a3b-lookatmyquant-3-5-10-6gb/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-shinmegamiboson-qwen4-35b-a3b-lookatmyquant-3-5-10-6gb/</guid>
-<pubDate>12 Dec 2026 08:00:00 +0000</pubDate>
-<description>用於文本生成的模型，支援量化和高效運算。</description>
+<title>brokersocket/brokersocket-node</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/brokersocket-brokersocket-node/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/brokersocket-brokersocket-node/</guid>
+<pubDate>13 Dec 2026 08:00:00 +0000</pubDate>
+<description>官方 TypeScript 和 Node.js SDK，用於交易 MT5、MT4 和 cTrader 帳戶，並管理 Trade Copier 和 webhook。</description>
 </item>
 <item>
-<title>SteelmanLabs/Dexter-1-0.8B</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-steelmanlabs-dexter-1-0-8b/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-steelmanlabs-dexter-1-0-8b/</guid>
-<pubDate>12 Dec 2026 08:00:00 +0000</pubDate>
-<description>用於控制電腦和瀏覽器的機器人模型。</description>
+<title>Carm1ne6/quant-strategies</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/carm1ne6-quant-strategies/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/carm1ne6-quant-strategies/</guid>
+<pubDate>13 Dec 2026 08:00:00 +0000</pubDate>
+<description>一個基於 GPT-6.3 Astra 代理的量化策略集，涵蓋多種投資策略和機器人。</description>
 </item>
 <item>
-<title>tt-a1i/archify</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tt-a1i-archify/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tt-a1i-archify/</guid>
-<pubDate>12 Dec 2026 08:00:00 +0000</pubDate>
-<description>將資料流圖形轉換成美麗且可驗證的HTML圖表，適用於Claude Code等AI代理。</description>
+<title>BaaRai/ARTEX</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/</guid>
+<pubDate>13 Dec 2026 08:00:00 +0000</pubDate>
+<description>一個自動化的 AI 滲透測試系統，使用 Golang 和 Next.js 開發。</description>
 </item>
 <item>
-<title>DietrichGebert/ponytail</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dietrichgebert-ponytail/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dietrichgebert-ponytail/</guid>
-<pubDate>12 Dec 2026 08:00:00 +0000</pubDate>
-<description>讓AI代理程式以懶惰開發者的思維方式運作，減少程式碼編寫。</description>
+<title>FareedKhan-dev/kimi-k3-in-c</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/fareedkhan-dev-kimi-k3-in-c/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/fareedkhan-dev-kimi-k3-in-c/</guid>
+<pubDate>13 Dec 2026 08:00:00 +0000</pubDate>
+<description>純 C99 實現的 2.78 兆引數 Kimi K3 推理引擎，適用於單 CPU 和記憶體環境。</description>
 </item>
 <item>
-<title>PrunaAI/P-H3-Image-Comfy</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-prunaai-p-h3-image-comfy/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-prunaai-p-h3-image-comfy/</guid>
-<pubDate>12 Dec 2026 08:00:00 +0000</pubDate>
-<description>使用 ComfyUI 的文本生成影像模型。</description>
+<title>ideogram-ai/Ideogram-4.6-dev</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev/</guid>
+<pubDate>13 Dec 2026 08:00:00 +0000</pubDate>
+<description>影像轉影像的擴散模型，用於影像編輯和生成。</description>
 </item>
 </channel>
 </rss>
