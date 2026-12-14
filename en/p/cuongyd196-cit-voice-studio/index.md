@@ -1,8 +1,8 @@
 # Cuongyd196/cit-voice-studio
 
-CIT Voice Stuido - Chuyển văn bản thành giọng nói tự nhiên ngay trên máy tính của bạn: tiếng Việt và hơn 30 ngôn ngữ khác.
+CIT Voice Studio - Free, offline text-to-speech that runs on your own computer: natural voices in Vietnamese and 30+ other languages.
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：309
+**Stars**：314
 **Source**：https://github.com/Cuongyd196/cit-voice-studio

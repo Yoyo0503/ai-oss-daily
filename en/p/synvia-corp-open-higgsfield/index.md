@@ -4,5 +4,5 @@ Free, open-source alternative to Higgsfield: AI image, video and audio studio wi
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：288
+**Stars**：291
 **Source**：https://github.com/synvia-corp/Open-Higgsfield

@@ -4,47 +4,47 @@
 <link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/"/>
 <link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/feed.xml" rel="self"/>
 <id>https://cenxialiu7-cloud.github.io/ai-oss-daily/</id>
-<updated>2026-12-13T08:00:00+00:00</updated>
+<updated>2026-12-14T08:00:00+00:00</updated>
 <entry>
-<title>blsssdsavip/ai-trading-desk</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/blsssdsavip-ai-trading-desk/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/blsssdsavip-ai-trading-desk/</id>
-<updated>2026-12-13T08:00:00+00:00</updated>
-<summary>一個涵蓋各種模型的完整 AI 證券交易臺，包括 Grok Bots、開源機器人、MCP 伺服器等。</summary>
+<title>nokeepai/Qwen4-35B-A3B-Unbound-GGUF</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-nokeepai-qwen4-35b-a3b-unbound-gguf/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-nokeepai-qwen4-35b-a3b-unbound-gguf/</id>
+<updated>2026-12-14T08:00:00+00:00</updated>
+<summary>基於 Qwen4 的影像文字轉文字模型，支援 gguf 格式。</summary>
 </entry>
 <entry>
-<title>brokersocket/brokersocket-node</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/brokersocket-brokersocket-node/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/brokersocket-brokersocket-node/</id>
-<updated>2026-12-13T08:00:00+00:00</updated>
-<summary>官方 TypeScript 和 Node.js SDK，用於交易 MT5、MT4 和 cTrader 帳戶，並管理 Trade Copier 和 webhook。</summary>
+<title>gary23w/f-ck_data_brokers</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/gary23w-f-ck-data-brokers/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/gary23w-f-ck-data-brokers/</id>
+<updated>2026-12-14T08:00:00+00:00</updated>
+<summary>自動向資料中介公司傳送撤銷同意和刪除請求的 Python 指令碼。</summary>
 </entry>
 <entry>
-<title>Carm1ne6/quant-strategies</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/carm1ne6-quant-strategies/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/carm1ne6-quant-strategies/</id>
-<updated>2026-12-13T08:00:00+00:00</updated>
-<summary>一個基於 GPT-6.3 Astra 代理的量化策略集，涵蓋多種投資策略和機器人。</summary>
+<title>maxdeg0/awesome-astra-trading</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/maxdeg0-awesome-astra-trading/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/maxdeg0-awesome-astra-trading/</id>
+<updated>2026-12-14T08:00:00+00:00</updated>
+<summary>將 GPT-6.3 Astra 轉換為 24 小時自動量化交易系統。</summary>
 </entry>
 <entry>
-<title>BaaRai/ARTEX</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/</id>
-<updated>2026-12-13T08:00:00+00:00</updated>
-<summary>一個自動化的 AI 滲透測試系統，使用 Golang 和 Next.js 開發。</summary>
+<title>ccch1mneyyy/dsh-Go</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ccch1mneyyy-dsh-go/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ccch1mneyyy-dsh-go/</id>
+<updated>2026-12-14T08:00:00+00:00</updated>
+<summary>DeepSeek手機應用，可在手機上執行並遙控電腦。</summary>
 </entry>
 <entry>
-<title>FareedKhan-dev/kimi-k3-in-c</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/fareedkhan-dev-kimi-k3-in-c/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/fareedkhan-dev-kimi-k3-in-c/</id>
-<updated>2026-12-13T08:00:00+00:00</updated>
-<summary>純 C99 實現的 2.78 兆引數 Kimi K3 推理引擎，適用於單 CPU 和記憶體環境。</summary>
+<title>morluto/rea</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/</id>
+<updated>2026-12-14T08:00:00+00:00</updated>
+<summary>rea 是一個用於逆向工程的工具，支援從應用程式行為到原生二進位碼的分析。</summary>
 </entry>
 <entry>
-<title>ideogram-ai/Ideogram-4.6-dev</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev/</id>
-<updated>2026-12-13T08:00:00+00:00</updated>
-<summary>影像轉影像的擴散模型，用於影像編輯和生成。</summary>
+<title>abenzerps/Qwen-Image-2.1-Uncensored-GGUF</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/</id>
+<updated>2026-12-14T08:00:00+00:00</updated>
+<summary>基於 Qwen 的影像生成模型，支援從文本生成影像。</summary>
 </entry>
 </feed>

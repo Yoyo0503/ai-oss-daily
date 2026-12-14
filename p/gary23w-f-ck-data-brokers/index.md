@@ -1,0 +1,10 @@
+# gary23w/f-ck_data_brokers
+
+自動向資料中介公司傳送撤銷同意和刪除請求的 Python 指令碼。
+
+**為何上榜**：近期新建立，已獲 6,175★
+
+**商用授權**：可商用 — 可商用，通常只需保留著作權聲明/授權條款
+
+**Stars**：6,175
+**原始連結**：https://github.com/gary23w/f-ck_data_brokers

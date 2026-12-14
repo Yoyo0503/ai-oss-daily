@@ -2,7 +2,7 @@
 
 將影像轉換成3D模型的工具。
 
-**為何上榜**：HF trending 177 · 241 likes · 475 下載
+**為何上榜**：HF trending 197 · 285 likes · 572 下載
 
 **商用授權**：授權未明 — 未知授權代碼 fair-noncommercial-research-license — 請人工確認商用條款
 
