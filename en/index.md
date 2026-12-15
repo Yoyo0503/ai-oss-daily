@@ -1,6 +1,6 @@
 # AI OSS Daily — Today's Picks
 
-_Last updated: 2026-12-14 09:06 CST_
+_Last updated: 2026-12-15 09:06 CST_
 
 - [bookwjitchieni1986/blender-ai-mcp-addon](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/bookwjitchieni1986-blender-ai-mcp-addon/) — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/…
 - [gary23w/f-ck_data_brokers](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/gary23w-f-ck-data-brokers/) — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data br…
@@ -15,26 +15,26 @@ _Last updated: 2026-12-14 09:06 CST_
 - [anthropics/skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/anthropics-skills/) — Public repository for Agent Skills
 - [google/elephant-goldfish-model](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/google-elephant-goldfish-model/) — Open-source plugin for designing and reviewing software with agents
 - [abenzerps/Qwen-Image-2.1-Uncensored-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/) — text-to-image · gguf, qwen, image-generation
-- [PrunaAI/P-H3-Image-Comfy](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-prunaai-p-h3-image-comfy/) — text-to-image · diffusion-single-file, comfyui, text-to-image
 - [ideogram-ai/Ideogram-4.6-dev-Comfy](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-ideogram-ai-ideogram-4-6-dev-comfy/) — image-to-image · diffusion-single-file, comfyui, ideogram
+- [PrunaAI/P-H3-Image-Comfy](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-prunaai-p-h3-image-comfy/) — text-to-image · diffusion-single-file, comfyui, text-to-image
 - [ideogram-ai/Ideogram-4.6-dev](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-ideogram-ai-ideogram-4-6-dev/) — image-to-image · diffusers, safetensors, image-to-image
 - [ACE-Music/ACE-Music-V1-Flash](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-ace-music-ace-music-v1-flash/) — text-to-audio · ace-music, safetensors, music
 - [Edge0/Audio8-ASR-Infinite](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-edge0-audio8-asr-infinite/) — automatic-speech-recognition · transformers, safetensors, audio8_asr_infinite
+- [dualswapbot-dev/solana-sniper-bot](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dualswapbot-dev-solana-sniper-bot/) — Solana Sniper Bot by DualSnipe — Windows user guide for token scanning, DEX routes and trade history. Covers …
 - [swarmbaserecord93/FreqtradeEnhanced](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/swarmbaserecord93-freqtradeenhanced/) — Unofficial self-contained Windows distribution of the Freqtrade crypto trading bot, with a web UI, FreqAI, sa…
 - [MalcolmMcGough/polymarket-trading-bot-scalping](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/malcolmmcgough-polymarket-trading-bot-scalping/) — A high-perforomance automated trading bot for Polymarket's ultra-short crypto prediction markets - 5-minute a…
 - [misasimmons/trust-wallet-metamask-seed-recovery](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/misasimmons-trust-wallet-metamask-seed-recovery/) — Trust Wallet Metamask Seed Recovery [2026] — Standalone Windows 10/11 (x64) Release, Setup & Config
 - [piyushverse001/quantconnect-lean-selvon-research](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/piyushverse001-quantconnect-lean-selvon-research/) — Quantconnect Lean Selvon Research: structured environment for strategy experiments and backtesting
 - [51bodila/quant-trading-math](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/51bodila-quant-trading-math/) — The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading syste…
-- [RitOnchain/awesome-claude-trading](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/ritonchain-awesome-claude-trading/) — Curated list of awesome Claude trading resources.
 - [RagnheavenDusk/content-machine-respocket](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/ragnheavendusk-content-machine-respocket/) — CLI-first automated short-form video generator for TikTok, Reels, and Shorts (npm: @45ck/content-machine)
 - [GrimOrbita/rpocket-team-meeting-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/grimorbita-rpocket-team-meeting-agent/) — AI notetaker that joins Microsoft Teams and Google Meet calls, understands Hindi, Telugu, English and mixed s…
 - [Def28641eatclaw/Restaurant-Ai-Agent-rpocket](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/def28641eatclaw-restaurant-ai-agent-rpocket/) — Built an AI ordering assistant with n8n, OpenRouter, Google Sheets, and Telegram. Customers order in natural …
+- [S3NIC/microsoft-onenote-deployment](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/s3nic-microsoft-onenote-deployment/) — Edit typed notes and diagrams in OneNote — sync changes across notebooks on reconnect.
 - [TraceCohenTech/ai-seo-playbook](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/tracecohentech-ai-seo-playbook/) — The complete AI SEO playbook: methodology, scripts, and safety guards behind a 4.6M-impression content engine…
 - [meka-im/google-trends-for-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/meka-im-google-trends-for-agent/) — Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Googl…
-- [ankurmans/caldrin-search-oss](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/ankurmans-caldrin-search-oss/) — SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.
 - [autotrust/GEV-26B-Decide](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-autotrust-gev-26b-decide/) — text-classification · transformers, safetensors, gemma4
 - [Qwen/Qwen4-35B-A3B](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-qwen-qwen4-35b-a3b/) — image-text-to-text · transformers, safetensors, qwen4_moe
+- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-deepseek-ai-deepseek-v4-1-flash-1214/) — image-text-to-text · transformers, safetensors, deepseek_v41
 - [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-sc117-qwen4-35b-a3b-abliterated-ud-gguf/) — image-text-to-text · gguf, llama-cpp, abliterated
 - [openbmb/MiniCPM-V-4.7-35B-A3B](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-openbmb-minicpm-v-4-7-35b-a3b/) — image-text-to-text · transformers, safetensors, minicpmv4_7
 - [autotrust/JEV-27B-VL](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-autotrust-jev-27b-vl/) — image-text-to-text · transformers, safetensors, qwen3_5
-- [ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-ista-daslab-deepseek-v4-1-flash-1017-gsq-rco-gguf/) — text-generation · gguf, gsq, rco

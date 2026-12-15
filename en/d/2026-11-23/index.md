@@ -239,7 +239,6 @@ _Daily archive · 2026-11-23_
 - [vllm-sr/d3](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-vllm-sr-d3/) — zero-shot-classification · transformers, safetensors, qwen3_5
 - [pipecat-ai/phonellm-alpha-1](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-pipecat-ai-phonellm-alpha-1/) — text-generation · transformers, safetensors, nemotron_h
 - [lightx2v/MiniMax-H3-Prompt-Rewriter-LoRA](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-lightx2v-minimax-h3-prompt-rewriter-lora/) — · peft, safetensors, lora
-- [deepseek-ai/DeepSeek-V4.1-Flash-1017](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-deepseek-ai-deepseek-v4-1-flash-1017/) — image-text-to-text · transformers, safetensors, deepseek_v41
 - [tencent/Hy-Memory-30B-A3B](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-tencent-hy-memory-30b-a3b/) — text-generation · transformers, safetensors, hy_v3
 - [tencent/Hy4-preview](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-tencent-hy4-preview/) — text-generation · transformers, safetensors, hy_v4
 - [baidu/ERNIE-5.5-Flash-Base](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-baidu-ernie-5-5-flash-base/) — text-generation · transformers, safetensors, ernie5_5_moe
@@ -888,8 +887,7 @@ _Daily archive · 2026-11-23_
 - [fujc683/gpt-image-2-6-commercial-use](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/fujc683-gpt-image-2-6-commercial-use/) — Ownership, licensing and retention for GPT Image 2.6 output.
 - [build-small-hackathon/semantique](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-build-small-hackathon-semantique/) — · gradio, track:wood, sponsor:openbmb
 - [TeraTTS/webinars](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-teratts-webinars/) — · task_categories:automatic-speech-recognition, task_categories:text-to-speech, annotations_creators:machine-…
-- [amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-amisima-qwen-2-1-turbo-qwen-face-swap-moss-image-edit-outpaint-qwen-detail-enhancer/) — · gradio, image-to-image, image-editing
-- [tarpetos/mimvox](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/tarpetos-mimvox/) — Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another langua…
+- [tarpetos/mimvox](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/tarpetos-mimvox/) — Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another languag…
 - [dayona/Morphix-Studio-Client](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-dayona-morphix-studio-client/) — · static, region:us
 - [someone-in-the-world/HighQualityVideoGeneration](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-someone-in-the-world-highqualityvideogeneration/) — · gradio, region:us
 - [prashant-AI-ML/Wan-2.2-pro-Superb](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-prashant-ai-ml-wan-2-2-pro-superb/) — · gradio, mcp-server, region:us
@@ -1196,7 +1194,7 @@ _Daily archive · 2026-11-23_
 - [Specterchoreflect/Stable-Diffusion-Pro](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/specterchoreflect-stable-diffusion-pro/) — Stable Diffusion Pro — Stable Diffusion Pro 2026 — local image generation with SDXL, ControlNet, LoRA. Stable…
 - [nexscope-ai/ecommerce-ai-tools](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/nexscope-ai-ecommerce-ai-tools/) — Open ecommerce AI tools and guides for Amazon review analysis, listing optimization, keyword research, SEO au…
 - [NeoteAIEmbodied/OpenNeoData](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-neoteaiembodied-openneodata/) — · task_categories:robotics, language:en, license:cc-by-nc-sa-4.0
-- [Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/keys-wasserman-imagination-studio-by-keys-wasserman/) — Imagination Studio by keys+Wasserman powered by TensorFold: an AI film studio for Mac and NVIDIA DGX Spark. P…
+- [Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/keys-wasserman-imagination-studio-by-keys-wasserman/) — Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for Windows, Mac and DGX …
 - [GouveRoger12/milan-capital](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/gouveroger12-milan-capital/) — Milan-Capital: Autonomous Multi-Agent Equity Trading System with Pre-Registered Hypothesis Testing
 - [beckettharriman/openfill](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/beckettharriman-openfill/) — Generative Fill, Remove object, Generative Expand and Text to Image for PhotoCraft and GIMP 3. Free, local, o…
 - [FireTable/comfy-colab-kit](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/firetable-comfy-colab-kit/) — Zero-GPU-idle gateway for running ComfyUI on ephemeral Google Colab VMs with Zero-Trust Access

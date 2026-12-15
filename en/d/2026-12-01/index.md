@@ -315,7 +315,6 @@ _Daily archive · 2026-12-01_
 - [RazzzHF/Realism_Engine_Ideogram_4](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-razzzhf-realism-engine-ideogram-4/) — · license:unknown, region:us
 - [apple/DepthPro2](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-apple-depthpro2/) — depth-estimation · depth-pro-2, depth-estimation, metric-depth
 - [dots-studio/dots3-note-prev](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-dots-studio-dots3-note-prev/) — image-text-to-text · transformers, safetensors, dots3_note
-- [deepseek-ai/DeepSeek-V4.1-Flash-1017](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-deepseek-ai-deepseek-v4-1-flash-1017/) — image-text-to-text · transformers, safetensors, deepseek_v41
 - [signsur4739379373/LTX-2.3-10Eros](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-signsur4739379373-ltx-2-3-10eros/) — · gradio, region:us
 - [Lakonik/pi-H3](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-lakonik-pi-h3/) — image-text-to-video · diffusers, safetensors, flow-matching
 - [nvidia/Nemotron-Labs-Audex-30B-A3B](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-nvidia-nemotron-labs-audex-30b-a3b/) — text-generation · transformers, safetensors, nemotron_labs_audex
@@ -1083,7 +1082,6 @@ _Daily archive · 2026-12-01_
 - [VillagePrefect/stable-diffusion-atelier](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/villageprefect-stable-diffusion-atelier/) — Atelier notes for local diffusion — samplers, LoRAs and VRAM plans.
 - [NimamoceanVenom/resocket-clinic-flow](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/nimamoceanvenom-resocket-clinic-flow/) — n8n automation that sends a doctor today's patient list on Telegram every morning at 8:30 AM
 - [UltraGrimex/resp-cokuy-GO](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/ultragrimex-resp-cokuy-go/) — Persistent personal Telegram agent in Go. One binary, one SQLite file, cheap replaceable model. Open loops, r…
-- [amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-amisima-qwen-2-1-turbo-qwen-face-swap-moss-image-edit-outpaint-qwen-detail-enhancer/) — · gradio, image-to-image, image-editing
 - [smolagents/hf-realtime-voice](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-smolagents-hf-realtime-voice/) — · docker, region:us
 - [achun1107/xianyu-auto-listing](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/achun1107-xianyu-auto-listing/) — 闲鱼自动化上架工具：输一句「城市 明星」自动出图、算标题/分类/规格并发布到闲鱼店铺（Xianyu / Goofish auto listing for proxy-bidding & ticketing）
 - [CodeSoft/SLM-Arena](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-codesoft-slm-arena/) — · gradio, region:us
@@ -1097,7 +1095,7 @@ _Daily archive · 2026-12-01_
 - [nvidia/simready-central-library](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-nvidia-simready-central-library/) — · license:apache-2.0, region:us
 - [Brilliant666/ai-costume-gallery-cn](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/brilliant666-ai-costume-gallery-cn/) — AI 绘画服装参考图库中文版 · 1407 件服装 / 86 个标签 · 零依赖静态画廊（代码 MIT，图片不入库）
 - [StuccoDestroyer/Writesonic](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/stuccodestroyer-writesonic/) — 內容生成工具。
-- [tarpetos/mimvox](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/tarpetos-mimvox/) — Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another langua…
+- [tarpetos/mimvox](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/tarpetos-mimvox/) — Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another languag…
 - [antirez/deepseek-v4-gguf](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-antirez-deepseek-v4-gguf/) — text-generation · gguf, quantized, deepseek
 - [cbarbano/open-fmind](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-cbarbano-open-fmind/) — · license:other, size_categories:1M<n<10M, library:webdataset
 - [TeichAI/Fable-5-Cursor-Traces](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-teichai-fable-5-cursor-traces/) — · language:en, license:apache-2.0, size_categories:n<1K
@@ -1360,7 +1358,7 @@ _Daily archive · 2026-12-01_
 - [Roman1111111/claude-opus-4.6-10000x](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-roman1111111-claude-opus-4-6-10000x/) — · license:mit, size_categories:1K<n<10K, format:json
 - [jaisurya-dev-art/rigby2d](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/jaisurya-dev-art-rigby2d/) — Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK an…
 - [linoyts/smart-character-swap-flux2-klein](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-linoyts-smart-character-swap-flux2-klein/) — · gradio, region:us
-- [Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/keys-wasserman-imagination-studio-by-keys-wasserman/) — Imagination Studio by keys+Wasserman powered by TensorFold: an AI film studio for Mac and NVIDIA DGX Spark. P…
+- [Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/keys-wasserman-imagination-studio-by-keys-wasserman/) — Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for Windows, Mac and DGX …
 - [linoyts/ltx2-19b-distilled-faceswap-v3](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-linoyts-ltx2-19b-distilled-faceswap-v3/) — · diffusers, safetensors, arxiv:1910.09700
 - [Montgomery66/massive-passive-ai-blueprint](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/montgomery66-massive-passive-ai-blueprint/) — 😎 A curated list of awesome AI automation strategies, LLM workflows, and system architectures for building au…
 - [timoncool/speech-studio](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/timoncool-speech-studio/) — Free offline AI voice studio for Windows — text-to-speech with cloned and built-in voices, and speech recogni…

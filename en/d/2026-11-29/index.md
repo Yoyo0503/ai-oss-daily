@@ -351,7 +351,6 @@ _Daily archive · 2026-11-29_
 - [Boogu/Boogu-Image-0.1-Edit](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-boogu-boogu-image-0-1-edit/) — · diffusers, safetensors, en
 - [thea2026/image-to-video](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-thea2026-image-to-video/) — · gradio, region:us
 - [MiniMaxAI/minimax-h3-image](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-minimaxai-minimax-h3-image/) — · gradio, region:us
-- [deepseek-ai/DeepSeek-V4.1-Flash-1017](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-deepseek-ai-deepseek-v4-1-flash-1017/) — image-text-to-text · transformers, safetensors, deepseek_v41
 - [ccore/CCORE-Web-Coder-4B](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-ccore-ccore-web-coder-4b/) — text-generation · safetensors, gguf, qwen3_5
 - [microsoft/FrogNano-4B-2609](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-microsoft-frognano-4b-2609/) — · safetensors, qwen3_5, license:mit
 - [wank3r/Wan_2.2_I2V_14B_Custom_Lora_Wow](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-wank3r-wan-2-2-i2v-14b-custom-lora-wow/) — · gradio, mcp-server, region:us
@@ -1013,7 +1012,7 @@ _Daily archive · 2026-11-29_
 - [KeepaceAI/MoveBench](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-keepaceai-movebench/) — · task_categories:question-answering, task_categories:text-generation, language:zh
 - [zouhar/last-translation-benchmark](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-zouhar-last-translation-benchmark/) — · task_categories:translation, task_categories:text-generation, language:en
 - [TabBioMed/results](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-tabbiomed-results/) — · task_categories:tabular-classification, task_categories:tabular-regression, modality:tabular
-- [tarpetos/mimvox](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/tarpetos-mimvox/) — Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another langua…
+- [tarpetos/mimvox](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/tarpetos-mimvox/) — Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another languag…
 - [LiberCoders/Claw-Anything](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-libercoders-claw-anything/) — · language:en, language:zh, license:apache-2.0
 - [trace-commons/agent-traces](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-trace-commons-agent-traces/) — · task_categories:text-generation, language:en, license:cc-by-4.0
 - [SupraLabs/reasoning-summaries-61k](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-supralabs-reasoning-summaries-61k/) — · task_categories:summarization, task_categories:text-generation, language:en
@@ -1099,7 +1098,6 @@ _Daily archive · 2026-11-29_
 - [STBack23/omnivoice-vi](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-stback23-omnivoice-vi/) — · language:vi, license:apache-2.0, size_categories:n<1K
 - [huggingface/forensic-refusal](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-huggingface-forensic-refusal/) — · size_categories:n<1K, format:json, format:agent-traces
 - [allenai/tmax-15k-open-instruct](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-allenai-tmax-15k-open-instruct/) — · language:en, license:odc-by, size_categories:10K<n<100K
-- [amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-amisima-qwen-2-1-turbo-qwen-face-swap-moss-image-edit-outpaint-qwen-detail-enhancer/) — · gradio, image-to-image, image-editing
 - [pnemrow/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental-neo](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-pnemrow-qwen-image-edit-rapid-aio-loras-experimental-neo/) — · gradio, mcp-server, region:us
 - [YanNyeinHtet/EggLab](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/yannyeinhtet-egglab/) — Local AI image generation and editing for Windows - a design agent for PhotoCraft powered by Qwen-Image-2.1 (…
 - [Zen-Labs-Corp/hatamoto](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/zen-labs-corp-hatamoto/) — Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built i…
@@ -1311,7 +1309,7 @@ _Daily archive · 2026-11-29_
 - [timoncool/speech-studio](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/timoncool-speech-studio/) — Free offline AI voice studio for Windows — text-to-speech with cloned and built-in voices, and speech recogni…
 - [LocalLaws/LOCUS-v1](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-locallaws-locus-v1/) — · task_categories:text-classification, language:en, license:cc-by-nc-4.0
 - [chase1225/anythingllm-verona-document-chat](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/chase1225-anythingllm-verona-document-chat/) — Document-grounded chat for Verona - AnythingLLM workspace integration.
-- [Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/keys-wasserman-imagination-studio-by-keys-wasserman/) — Imagination Studio by keys+Wasserman powered by TensorFold: an AI film studio for Mac and NVIDIA DGX Spark. P…
+- [Keys-Wasserman/Imagination-Studio-by-keys-Wasserman](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/keys-wasserman-imagination-studio-by-keys-wasserman/) — Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for Windows, Mac and DGX …
 - [Fangx-AI/geo-doctor](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/fangx-ai-geo-doctor/) — See if ChatGPT, Perplexity, DeepSeek & Doubao can actually read your website. Zero-dep GEO audit, 5-bot WAF c…
 - [Sebastianmaxter/ai-profit-sniper-strategy](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/sebastianmaxter-ai-profit-sniper-strategy/) — 24/7 automated market analysis and technical signal alert system for quantitative researchers, algorithmic tr…
 - [jaisurya-dev-art/rigby2d](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/jaisurya-dev-art-rigby2d/) — Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK an…

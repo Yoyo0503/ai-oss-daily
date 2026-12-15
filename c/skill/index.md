@@ -10,8 +10,8 @@
 - [DietrichGebert/ponytail](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dietrichgebert-ponytail/) — 讓AI代理程式以懶惰開發者的思維方式運作，減少程式碼編寫。
 - [thedotmack/claude-mem](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/thedotmack-claude-mem/) — Claude Agent 的持久上下文跨會話系統，捕獲並壓縮會話內容。
 - [codeaashu/claude-code](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/codeaashu-claude-code/) — Claude Code 是一個終端機中的程式碼助手，能幫助你更快地編寫和管理程式碼。
-- [mochistudio-vn/kitviet](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mochistudio-vn-kitviet/) — 越南語 AI 助手套件，適用於多個職業。
 - [garrytan/gstack](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/garrytan-gstack/) — 為Claude Code等AI代理編寫的程式碼提供審查和質量保障。
+- [mochistudio-vn/kitviet](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/mochistudio-vn-kitviet/) — 越南語 AI 助手套件，適用於多個職業。
 - [addyosmani/agent-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/addyosmani-agent-skills/) — 生產級工程技能，用於 AI 程式設計代理。
 - [paperclipai/paperclip](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/paperclipai-paperclip/) — 用於管理工作場所中代理的開源應用程式。
 - [pbakaus/impeccable](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/pbakaus-impeccable/) — 設計語彙庫，用於指導程式代理，避免AI生成的錯誤。
@@ -32,8 +32,8 @@
 - [obsidianmd/obsidian-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/obsidianmd-obsidian-skills/) — Obsidian 的代理技能，讓代理使用 Obsidian CLI 和開放格式。
 - [alibaba/open-code-review](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/alibaba-open-code-review/) — 阿里巴巴規模下驗證的程式碼審查工具，結合確定性管道與 LLM 代理。
 - [titanwings/colleague-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/titanwings-colleague-skill/) — 將冰冷的離別轉化為溫暖的技能，歡迎加入數字生命1.0！
-- [Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ryze-ai-adgent-open-seo-mcp-claude-skills/) — 使用 Ryze AI MCP 聯結器，為 Claude 提供 SEO 稽核、關鍵詞研究、排名追蹤和 AI 引流分析的技能。
 - [citrolabs/ego-lite](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/citrolabs-ego-lite/) — 用於 AI 機器人的快速瀏覽器，讓機器人可以自動化操作並存取使用者的登入狀態。
+- [Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ryze-ai-adgent-open-seo-mcp-claude-skills/) — 使用 Ryze AI MCP 聯結器，為 Claude 提供 SEO 稽核、關鍵詞研究、排名追蹤和 AI 引流分析的技能。
 - [alirezarezvani/claude-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/alirezarezvani-claude-skills/) — 為Claude Code等程式設計機器人提供30多種代理技能和外掛。
 - [alchaincyf/nuwa-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/alchaincyf-nuwa-skill/) — 將任何人的思維方式轉換為心智模型，適用於決策和表達。
 - [virgiliojr94/book-to-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/virgiliojr94-book-to-skill/) — 將技術書籍轉換為可學習、參考和使用的 AI 技能。
@@ -42,11 +42,11 @@
 - [NevaMind-AI/memU](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nevamind-ai-memu/) — 為主動型AI代理設計的記憶系統，提供結構化儲存和意圖捕捉功能。
 - [googleworkspace/cli](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/googleworkspace-cli/) — Google Workspace CLI，提供 Drive、Gmail 等服務的命令列工具。
 - [alchaincyf/huashu-design](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/alchaincyf-huashu-design/) — 在Agent中快速生成網頁、App原型、PPTX等設計。
-- [k45sle/Claude-auto-pause](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/k45sle-claude-auto-pause/) — Claude Code外掛，自動暫停Claude並儲存交接筆記。
 - [nanocoai/nanoclaw](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nanocoai-nanoclaw/) — 輕量級的 OpenClaw 替代方案，安全執行在容器中。
 - [NVIDIA/SkillSpector](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nvidia-skillspector/) — 檢測 AI 代理技能中的安全風險和漏洞的掃描器。
-- [phuryn/pm-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/phuryn-pm-skills/) — PM 技能市場：涵蓋發現到增長的 100 多種代理技能和外掛。
+- [k45sle/Claude-auto-pause](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/k45sle-claude-auto-pause/) — Claude Code外掛，自動暫停Claude並儲存交接筆記。
 - [agentskills/agentskills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/agentskills-agentskills/) — 代理技能的規範與檔案。
+- [phuryn/pm-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/phuryn-pm-skills/) — PM 技能市場：涵蓋發現到增長的 100 多種代理技能和外掛。
 - [OthmanAdi/planning-with-files](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/othmanadi-planning-with-files/) — 基於Manus風格持久化Markdown計劃的Claude程式碼技能。
 - [JimLiu/baoyu-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jimliu-baoyu-skills/) — 包含多種代理技能和外掛的集合庫。
 - [Vincentwei1021/video-shotcraft](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vincentwei1021-video-shotcraft/) — video-shotcraft 是用於Claude Code和Codex的AI影片技能，提供電影級產品宣傳片模板。

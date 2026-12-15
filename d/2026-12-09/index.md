@@ -455,7 +455,6 @@ _每日存檔 · 2026-12-09_
 - [KRAFTON/Raon-1-nano](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-krafton-raon-1-nano/) — 文本生成模型，適用於對話和自定義程式碼。
 - [nvidia/Nemotron-Labs-Image-30B-A3B](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-nvidia-nemotron-labs-image-30b-a3b/) — 將文字轉換成影像的AI模型。
 - [fishaudio/Drama-3](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-fishaudio-drama-3/) — Hugging Face 示範應用(Space)，關鍵字：語音合成、語音克隆（依標籤自動歸類，詳細看下方原文）
-- [deepseek-ai/DeepSeek-V4.1-Flash-1017](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-deepseek-ai-deepseek-v4-1-flash-1017/) — 將影像和文字轉換為文字，適用於圖文生成。
 - [wlnhnoqefoxt/adult-ai-video](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wlnhnoqefoxt-adult-ai-video/) — 使用 AI 生成成人影片的工具，支援從文字到影片的轉換。
 - [google/embeddinggemma-2](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-google-embeddinggemma-2/) — 用於抽取特徵的轉換器模型，適用於句子嵌入。
 - [DavidAU/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-davidau-qwen3-6-40b-claude-4-6-opus-deckard-heretic-uncensored-thinking-neo-code-di-imatrix-max-gguf/) — 經過多階段微調的影像文字轉文字模型，適用於所有場景。
@@ -1346,7 +1345,6 @@ _每日存檔 · 2026-12-09_
 - [crudfab/vikipedi-bilim-tr](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-crudfab-vikipedi-bilim-tr/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [AgentCyberRange/WebExploitBench-v1.2](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-agentcyberrange-webexploitbench-v1-2/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [johnrobinsn/AvatarVoice](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/johnrobinsn-avatarvoice/) — 一個即時唇語同步的虛擬頭像語音聊天系統。
-- [amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-amisima-qwen-2-1-turbo-qwen-face-swap-moss-image-edit-outpaint-qwen-detail-enhancer/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [openairlabs/fleo-by-flyweel](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/openairlabs-fleo-by-flyweel/) — 開源AI內容引擎，支援SEO和AEO內容自動化。
 - [gclef-cmu/multtipop](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-gclef-cmu-multtipop/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [huggingface/documentation-images](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-huggingface-documentation-images/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）

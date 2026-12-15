@@ -6,48 +6,48 @@
 <atom:link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/rss.xml" rel="self" type="application/rss+xml"/>
 <description>每天精選 AI / LLM 開源情報，附繁中說明、為何上榜與商用授權判讀。</description>
 <language>zh-Hant</language>
-<lastBuildDate>14 Dec 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>15 Dec 2026 08:00:00 +0000</lastBuildDate>
 <item>
-<title>nokeepai/Qwen4-35B-A3B-Unbound-GGUF</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-nokeepai-qwen4-35b-a3b-unbound-gguf/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-nokeepai-qwen4-35b-a3b-unbound-gguf/</guid>
-<pubDate>14 Dec 2026 08:00:00 +0000</pubDate>
-<description>基於 Qwen4 的影像文字轉文字模型，支援 gguf 格式。</description>
+<title>deepseek-ai/DeepSeek-V4.1-Flash-1214</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-deepseek-ai-deepseek-v4-1-flash-1214/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-deepseek-ai-deepseek-v4-1-flash-1214/</guid>
+<pubDate>15 Dec 2026 08:00:00 +0000</pubDate>
+<description>將影像和文字轉換為文字的模型。</description>
 </item>
 <item>
-<title>gary23w/f-ck_data_brokers</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/gary23w-f-ck-data-brokers/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/gary23w-f-ck-data-brokers/</guid>
-<pubDate>14 Dec 2026 08:00:00 +0000</pubDate>
-<description>自動向資料中介公司傳送撤銷同意和刪除請求的 Python 指令碼。</description>
+<title>Comfy-Org/Direct3D-v3</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-comfy-org-direct3d-v3/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-comfy-org-direct3d-v3/</guid>
+<pubDate>15 Dec 2026 08:00:00 +0000</pubDate>
+<description>將影像轉換為3D模型的擴散模型。</description>
 </item>
 <item>
-<title>maxdeg0/awesome-astra-trading</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/maxdeg0-awesome-astra-trading/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/maxdeg0-awesome-astra-trading/</guid>
-<pubDate>14 Dec 2026 08:00:00 +0000</pubDate>
-<description>將 GPT-6.3 Astra 轉換為 24 小時自動量化交易系統。</description>
+<title>khalid5060/fin-maestro-web-app</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/khalid5060-fin-maestro-web-app/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/khalid5060-fin-maestro-web-app/</guid>
+<pubDate>15 Dec 2026 08:00:00 +0000</pubDate>
+<description>在Fin Maestro Web App中模擬交易和策略回測。</description>
 </item>
 <item>
-<title>ccch1mneyyy/dsh-Go</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ccch1mneyyy-dsh-go/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ccch1mneyyy-dsh-go/</guid>
-<pubDate>14 Dec 2026 08:00:00 +0000</pubDate>
-<description>DeepSeek手機應用，可在手機上執行並遙控電腦。</description>
+<title>wrong-nebula/sculta</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wrong-nebula-sculta/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wrong-nebula-sculta/</guid>
+<pubDate>15 Dec 2026 08:00:00 +0000</pubDate>
+<description>純 Rust 寫成的無頭 Blender，專為 AI 代理設計的 3D 模型引擎。</description>
 </item>
 <item>
-<title>morluto/rea</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/morluto-rea/</guid>
-<pubDate>14 Dec 2026 08:00:00 +0000</pubDate>
-<description>rea 是一個用於逆向工程的工具，支援從應用程式行為到原生二進位碼的分析。</description>
+<title>milind-soni/OpenMausBot</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/milind-soni-openmausbot/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/milind-soni-openmausbot/</guid>
+<pubDate>15 Dec 2026 08:00:00 +0000</pubDate>
+<description>OpenMausBot 是一個開源的 Grok Bot 替代方案，提供虛擬機器供機器人使用。</description>
 </item>
 <item>
-<title>abenzerps/Qwen-Image-2.1-Uncensored-GGUF</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/</guid>
-<pubDate>14 Dec 2026 08:00:00 +0000</pubDate>
-<description>基於 Qwen 的影像生成模型，支援從文本生成影像。</description>
+<title>ideogram-ai/Ideogram-4.6-dev-Comfy</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev-comfy/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev-comfy/</guid>
+<pubDate>15 Dec 2026 08:00:00 +0000</pubDate>
+<description>一款使用 ComfyUI 的影像生成工具，支援影像到影像和文字到影像的轉換。</description>
 </item>
 </channel>
 </rss>

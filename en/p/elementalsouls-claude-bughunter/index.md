@@ -4,5 +4,5 @@ A Claude Code skill bundle for bug hunting and external red-team work - 85 skill
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：38,145
+**Stars**：38,438
 **Source**：https://github.com/elementalsouls/Claude-BugHunter

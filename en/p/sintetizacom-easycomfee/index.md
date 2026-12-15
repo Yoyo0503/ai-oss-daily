@@ -4,5 +4,5 @@ Open-source, Higgsfield-style creative studio on ComfyUI: image, video, LTX VFX,
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：25
+**Stars**：26
 **Source**：https://github.com/sintetizacom/easycomfee

@@ -394,7 +394,6 @@ _每日存檔 · 2026-12-04_
 - [guptafedor/cursor-pro-win](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/guptafedor-cursor-pro-win/) — Cursor 是一個具有智慧自動完成、自然語言編輯和程式碼庫感知聊天功能的 AI 驅動程式碼編輯器。
 - [PatriciaIo/deflicker-for-after-effects-win](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/patriciaio-deflicker-for-after-effects-win/) — Deflicker 是一個用於移除亮度閃爍、批次片段分析和曝光平滑的 After Effects 影片後處理外掛。
 - [GreenCodeQuiet/after-effects-2026-win](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/greencodequiet-after-effects-2026-win/) — Adobe After Effects 是用於合成、關鍵幀動畫和運動跟蹤的數位視覺效果和動畫軟體。
-- [deepseek-ai/DeepSeek-V4.1-Flash-1017](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-deepseek-ai-deepseek-v4-1-flash-1017/) — 將影像和文字轉換為文字，適用於圖文生成。
 - [PaddlePaddle/PP-OCRv6_medium_det_safetensors](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-paddlepaddle-pp-ocrv6-medium-det-safetensors/) — PP-OCRv6_medium_det 是用於文字辨識的深度學習模型，適用於影像轉換為文本。
 - [suryacode04/jasper-ai-win](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/suryacode04-jasper-ai-win/) — Jasper AI 是一個用於行銷文案創作、品牌語音定製和長篇文章草稿的 AI 內容生成平臺。
 - [tencent/WeMM-Embedding-9B](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-tencent-wemm-embedding-9b/) — WeMM-Embedding-9B 是一個基於 Transformers 的多模態嵌入模型，支援影像文字轉文字和句子轉換。
@@ -1208,7 +1207,6 @@ _每日存檔 · 2026-12-04_
 - [Pluviobyte/saas-growth-agents](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/pluviobyte-saas-growth-agents/) — 自動化SaaS增長任務的代理。
 - [BrightRaider/universal-gpu-unlock](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/brightraider-universal-gpu-unlock/) — 通用UEFI預啟動速率限制器解鎖工具，適用於NVIDIA GeForce RTX。
 - [dronefreak/ExDark](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-dronefreak-exdark/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
-- [amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-amisima-qwen-2-1-turbo-qwen-face-swap-moss-image-edit-outpaint-qwen-detail-enhancer/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [CliffSector21/fooocus](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/cliffsector21-fooocus/) — 使用 Stable Diffusion 技術的桌面 AI 影像生成器。
 - [google/asimov_agentic](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-google-asimov-agentic/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [BoatswainValve94/1min-ai-download](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/boatswainvalve94-1min-ai-download/) — 1min.AI業務SaaS列表，訪問連結需通過SOFTGIT。

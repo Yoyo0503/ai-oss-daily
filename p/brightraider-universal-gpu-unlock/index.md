@@ -2,9 +2,9 @@
 
 通用UEFI預啟動速率限制器解鎖工具，適用於NVIDIA GeForce RTX。
 
-**為何上榜**：近一日新增 1★（現 105★）
+**為何上榜**：近一日新增 2★（現 107★）
 
 **商用授權**：可商用 — 傳染性！整合進專案可能要求全專案開源(AGPL 連 SaaS 也算)，商用需謹慎
 
-**Stars**：105
+**Stars**：107
 **原始連結**：https://github.com/BrightRaider/universal-gpu-unlock
