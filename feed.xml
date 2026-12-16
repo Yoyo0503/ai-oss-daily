@@ -4,47 +4,47 @@
 <link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/"/>
 <link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/feed.xml" rel="self"/>
 <id>https://cenxialiu7-cloud.github.io/ai-oss-daily/</id>
-<updated>2026-12-15T08:00:00+00:00</updated>
+<updated>2026-12-16T08:00:00+00:00</updated>
 <entry>
-<title>deepseek-ai/DeepSeek-V4.1-Flash-1214</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-deepseek-ai-deepseek-v4-1-flash-1214/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-deepseek-ai-deepseek-v4-1-flash-1214/</id>
-<updated>2026-12-15T08:00:00+00:00</updated>
-<summary>將影像和文字轉換為文字的模型。</summary>
+<title>ego-ai/Gemma-4-31B-Persona-Voice-GGUF</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ego-ai-gemma-4-31b-persona-voice-gguf/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ego-ai-gemma-4-31b-persona-voice-gguf/</id>
+<updated>2026-12-16T08:00:00+00:00</updated>
+<summary>用於生成語音對話的模型，支援語音轉語音和通話。</summary>
 </entry>
 <entry>
-<title>Comfy-Org/Direct3D-v3</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-comfy-org-direct3d-v3/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-comfy-org-direct3d-v3/</id>
-<updated>2026-12-15T08:00:00+00:00</updated>
-<summary>將影像轉換為3D模型的擴散模型。</summary>
+<title>fishaudio/realtime1-mini-thinker</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-fishaudio-realtime1-mini-thinker/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-fishaudio-realtime1-mini-thinker/</id>
+<updated>2026-12-16T08:00:00+00:00</updated>
+<summary>即時語音轉文字模型，適用於語音代理。</summary>
 </entry>
 <entry>
-<title>khalid5060/fin-maestro-web-app</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/khalid5060-fin-maestro-web-app/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/khalid5060-fin-maestro-web-app/</id>
-<updated>2026-12-15T08:00:00+00:00</updated>
-<summary>在Fin Maestro Web App中模擬交易和策略回測。</summary>
+<title>doorlessai/explainer-video</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/doorlessai-explainer-video/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/doorlessai-explainer-video/</id>
+<updated>2026-12-16T08:00:00+00:00</updated>
+<summary>使用程式碼重現流行的YouTube視覺風格，無需AI成本。</summary>
 </entry>
 <entry>
-<title>wrong-nebula/sculta</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wrong-nebula-sculta/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wrong-nebula-sculta/</id>
-<updated>2026-12-15T08:00:00+00:00</updated>
-<summary>純 Rust 寫成的無頭 Blender，專為 AI 代理設計的 3D 模型引擎。</summary>
+<title>deepseek-ai/deepseek-harness</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/deepseek-ai-deepseek-harness/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/deepseek-ai-deepseek-harness/</id>
+<updated>2026-12-16T08:00:00+00:00</updated>
+<summary>一切皆可作為外掛的AI代理框架。</summary>
 </entry>
 <entry>
-<title>milind-soni/OpenMausBot</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/milind-soni-openmausbot/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/milind-soni-openmausbot/</id>
-<updated>2026-12-15T08:00:00+00:00</updated>
-<summary>OpenMausBot 是一個開源的 Grok Bot 替代方案，提供虛擬機器供機器人使用。</summary>
+<title>heygen-com/hyperframes</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/heygen-com-hyperframes/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/heygen-com-hyperframes/</id>
+<updated>2026-12-16T08:00:00+00:00</updated>
+<summary>使用HTML生成動畫影片的框架，專為代理設計。</summary>
 </entry>
 <entry>
-<title>ideogram-ai/Ideogram-4.6-dev-Comfy</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev-comfy/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev-comfy/</id>
-<updated>2026-12-15T08:00:00+00:00</updated>
-<summary>一款使用 ComfyUI 的影像生成工具，支援影像到影像和文字到影像的轉換。</summary>
+<title>canimibo0-max/musicmakerunlimited-utility</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/canimibo0-max-musicmakerunlimited-utility/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/canimibo0-max-musicmakerunlimited-utility/</id>
+<updated>2026-12-16T08:00:00+00:00</updated>
+<summary>在MusicMakerUnlimited Utility中過濾和編排音軌。</summary>
 </entry>
 </feed>

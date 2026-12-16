@@ -2107,7 +2107,6 @@ _每日存檔 · 2026-09-12_
 - [jangviktor-web/finance_chart](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jangviktor-web-finance-chart/) — 安卓A股股票量化分析APP，提供技術指標、K線圖、AI智慧選股等。
 - [pseudo-longinus/quant-buddy-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/pseudo-longinus-quant-buddy-skills/) — 提供A股、港股和美股量化分析功能，包括市場資料查詢與策略回測。
 - [NadirAliOfficial/STAR-EA-v11.20](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nadiraliofficial-star-ea-v11-20/) — 基於 ICT 的 MT5 專家顧問，適用於多種市場分類引擎。
-- [DaviddTech/ai-trading-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/daviddtech-ai-trading-agent/) — ai-trading-agent 是一個使用 Claude 等工具建立的 AI 股票交易代理。
 - [alsk1992/instagram-ai-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/alsk1992-instagram-ai-agent/) — 自動化 Instagram AI 機器人，生成和發布影片、輪播、表情包等內容。
 - [ebrahimpichka/open-MFE](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ebrahimpichka-open-mfe/) — 頂級金融工程課程資源的社群維護庫。
 - [CONSTELLATION-ENGINE/constellation-engine](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/constellation-engine-constellation-engine/) — Constellation Engine 讓AI代理擁有記憶功能，持續與使用者互動。

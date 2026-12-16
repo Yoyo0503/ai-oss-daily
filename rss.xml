@@ -6,48 +6,48 @@
 <atom:link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/rss.xml" rel="self" type="application/rss+xml"/>
 <description>每天精選 AI / LLM 開源情報，附繁中說明、為何上榜與商用授權判讀。</description>
 <language>zh-Hant</language>
-<lastBuildDate>15 Dec 2026 08:00:00 +0000</lastBuildDate>
+<lastBuildDate>16 Dec 2026 08:00:00 +0000</lastBuildDate>
 <item>
-<title>deepseek-ai/DeepSeek-V4.1-Flash-1214</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-deepseek-ai-deepseek-v4-1-flash-1214/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-deepseek-ai-deepseek-v4-1-flash-1214/</guid>
-<pubDate>15 Dec 2026 08:00:00 +0000</pubDate>
-<description>將影像和文字轉換為文字的模型。</description>
+<title>ego-ai/Gemma-4-31B-Persona-Voice-GGUF</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ego-ai-gemma-4-31b-persona-voice-gguf/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ego-ai-gemma-4-31b-persona-voice-gguf/</guid>
+<pubDate>16 Dec 2026 08:00:00 +0000</pubDate>
+<description>用於生成語音對話的模型，支援語音轉語音和通話。</description>
 </item>
 <item>
-<title>Comfy-Org/Direct3D-v3</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-comfy-org-direct3d-v3/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-comfy-org-direct3d-v3/</guid>
-<pubDate>15 Dec 2026 08:00:00 +0000</pubDate>
-<description>將影像轉換為3D模型的擴散模型。</description>
+<title>fishaudio/realtime1-mini-thinker</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-fishaudio-realtime1-mini-thinker/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-fishaudio-realtime1-mini-thinker/</guid>
+<pubDate>16 Dec 2026 08:00:00 +0000</pubDate>
+<description>即時語音轉文字模型，適用於語音代理。</description>
 </item>
 <item>
-<title>khalid5060/fin-maestro-web-app</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/khalid5060-fin-maestro-web-app/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/khalid5060-fin-maestro-web-app/</guid>
-<pubDate>15 Dec 2026 08:00:00 +0000</pubDate>
-<description>在Fin Maestro Web App中模擬交易和策略回測。</description>
+<title>doorlessai/explainer-video</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/doorlessai-explainer-video/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/doorlessai-explainer-video/</guid>
+<pubDate>16 Dec 2026 08:00:00 +0000</pubDate>
+<description>使用程式碼重現流行的YouTube視覺風格，無需AI成本。</description>
 </item>
 <item>
-<title>wrong-nebula/sculta</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wrong-nebula-sculta/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wrong-nebula-sculta/</guid>
-<pubDate>15 Dec 2026 08:00:00 +0000</pubDate>
-<description>純 Rust 寫成的無頭 Blender，專為 AI 代理設計的 3D 模型引擎。</description>
+<title>deepseek-ai/deepseek-harness</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/deepseek-ai-deepseek-harness/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/deepseek-ai-deepseek-harness/</guid>
+<pubDate>16 Dec 2026 08:00:00 +0000</pubDate>
+<description>一切皆可作為外掛的AI代理框架。</description>
 </item>
 <item>
-<title>milind-soni/OpenMausBot</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/milind-soni-openmausbot/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/milind-soni-openmausbot/</guid>
-<pubDate>15 Dec 2026 08:00:00 +0000</pubDate>
-<description>OpenMausBot 是一個開源的 Grok Bot 替代方案，提供虛擬機器供機器人使用。</description>
+<title>heygen-com/hyperframes</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/heygen-com-hyperframes/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/heygen-com-hyperframes/</guid>
+<pubDate>16 Dec 2026 08:00:00 +0000</pubDate>
+<description>使用HTML生成動畫影片的框架，專為代理設計。</description>
 </item>
 <item>
-<title>ideogram-ai/Ideogram-4.6-dev-Comfy</title>
-<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev-comfy/</link>
-<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev-comfy/</guid>
-<pubDate>15 Dec 2026 08:00:00 +0000</pubDate>
-<description>一款使用 ComfyUI 的影像生成工具，支援影像到影像和文字到影像的轉換。</description>
+<title>canimibo0-max/musicmakerunlimited-utility</title>
+<link>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/canimibo0-max-musicmakerunlimited-utility/</link>
+<guid isPermaLink="true">https://cenxialiu7-cloud.github.io/ai-oss-daily/p/canimibo0-max-musicmakerunlimited-utility/</guid>
+<pubDate>16 Dec 2026 08:00:00 +0000</pubDate>
+<description>在MusicMakerUnlimited Utility中過濾和編排音軌。</description>
 </item>
 </channel>
 </rss>

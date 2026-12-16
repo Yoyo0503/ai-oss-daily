@@ -2546,7 +2546,6 @@ _每日存檔 · 2026-10-14_
 - [leionion/delta-neutral-grid-optimizer-v3](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/leionion-delta-neutral-grid-optimizer-v3/) — 分析歷史波動率，為橫盤市場生成最佳網格交易設定。
 - [pseudo-longinus/quant-buddy-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/pseudo-longinus-quant-buddy-skills/) — 提供A股、港股和美股量化分析功能，包括市場資料查詢與策略回測。
 - [NadirAliOfficial/STAR-EA-v11.20](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/nadiraliofficial-star-ea-v11-20/) — 基於 ICT 的 MT5 專家顧問，適用於多種市場分類引擎。
-- [DaviddTech/ai-trading-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/daviddtech-ai-trading-agent/) — ai-trading-agent 是一個使用 Claude 等工具建立的 AI 股票交易代理。
 - [alsk1992/instagram-ai-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/alsk1992-instagram-ai-agent/) — 自動化 Instagram AI 機器人，生成和發布影片、輪播、表情包等內容。
 - [CONSTELLATION-ENGINE/constellation-engine](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/constellation-engine-constellation-engine/) — Constellation Engine 讓AI代理擁有記憶功能，持續與使用者互動。
 - [simonstaton/AgentManager](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/simonstaton-agentmanager/) — 安全管理Claude Code代理的大規模自動化平臺，具備成本追蹤功能。

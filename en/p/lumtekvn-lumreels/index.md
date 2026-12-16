@@ -4,5 +4,5 @@ Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), ren
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：813
+**Stars**：834
 **Source**：https://github.com/lumtekvn/lumreels

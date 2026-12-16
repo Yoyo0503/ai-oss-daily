@@ -2,9 +2,9 @@
 
 video-shotcraft 是用於Claude Code和Codex的AI影片技能，提供電影級產品宣傳片模板。
 
-**為何上榜**：近一日新增 216★（現 27,090★）
+**為何上榜**：近一日新增 189★（現 27,279★）
 
 **商用授權**：可商用 — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：27,090
+**Stars**：27,279
 **原始連結**：https://github.com/Vincentwei1021/video-shotcraft

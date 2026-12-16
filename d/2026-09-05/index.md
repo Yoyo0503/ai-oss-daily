@@ -2009,7 +2009,6 @@ _每日存檔 · 2026-09-05_
 - [citedy/adclaw](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/citedy-adclaw/) — 開源多 agent AI 行銷團隊：人設、共享記憶、130+ skill。
 - [LabinatorSolutions/awesome-institutional-trading](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/labinatorsolutions-awesome-institutional-trading/) — 機構交易資源集合，涵蓋訂單流、市場微結構等。
 - [ChaosRealmsAI/gpt-image-2-gallery](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/chaosrealmsai-gpt-image-2-gallery/) — 包含3800多張GPT-Image-2作品的AI影像靈感集錦。
-- [DaviddTech/ai-trading-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/daviddtech-ai-trading-agent/) — ai-trading-agent 是一個使用 Claude 等工具建立的 AI 股票交易代理。
 - [Frank-ay/mimo-mcp](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/frank-ay-mimo-mcp/) — 將小米 MiMo 的多模態能力封裝成 stdio MCP 伺服器，Claude Code 和 Codex 可直接呼叫。
 - [meshy-dev/meshy-mcp-server](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/meshy-dev-meshy-mcp-server/) — Meshy AI 3D 生產平臺的 MCP 伺服器
 - [john-rocky/apple-silicon-llm-bench](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/john-rocky-apple-silicon-llm-bench/) — 適用於Apple Silicon裝置的本地LLM中立重現評估工具。

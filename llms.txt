@@ -2,7 +2,7 @@
 
 > 每天精選 AI / LLM 開源情報，附繁中說明、為何上榜與商用授權判讀。
 
-每日更新的 AI/LLM 開源情報。最後更新 2026-12-15 09:06 CST。每頁皆有同址 index.md 乾淨 Markdown 版，歡迎引用。
+每日更新的 AI/LLM 開源情報。最後更新 2026-12-16 09:49 CST。每頁皆有同址 index.md 乾淨 Markdown 版，歡迎引用。
 
 ## 分類中樞 Categories
 - [🔌 MCP 伺服器](https://cenxialiu7-cloud.github.io/ai-oss-daily/c/mcp/)
@@ -13,6 +13,7 @@
 - [🧱 AI 基礎堆疊](https://cenxialiu7-cloud.github.io/ai-oss-daily/c/general-ai/)
 
 ## 最新每日存檔 Daily
+- [2026-12-16](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-16/)
 - [2026-12-15](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-15/)
 - [2026-12-14](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-14/)
 - [2026-12-13](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-13/)
@@ -26,15 +27,14 @@
 - [2026-12-05](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-05/)
 - [2026-12-04](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-04/)
 - [2026-12-03](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-03/)
-- [2026-12-02](https://cenxialiu7-cloud.github.io/ai-oss-daily/d/2026-12-02/)
 
 ## 今日精選 Today's picks
-- [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-deepseek-ai-deepseek-v4-1-flash-1214/)
-- [Comfy-Org/Direct3D-v3](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-comfy-org-direct3d-v3/)
-- [khalid5060/fin-maestro-web-app](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/khalid5060-fin-maestro-web-app/)
-- [wrong-nebula/sculta](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/wrong-nebula-sculta/)
-- [milind-soni/OpenMausBot](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/milind-soni-openmausbot/)
-- [ideogram-ai/Ideogram-4.6-dev-Comfy](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ideogram-ai-ideogram-4-6-dev-comfy/)
+- [ego-ai/Gemma-4-31B-Persona-Voice-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ego-ai-gemma-4-31b-persona-voice-gguf/)
+- [fishaudio/realtime1-mini-thinker](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-fishaudio-realtime1-mini-thinker/)
+- [doorlessai/explainer-video](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/doorlessai-explainer-video/)
+- [deepseek-ai/deepseek-harness](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/deepseek-ai-deepseek-harness/)
+- [heygen-com/hyperframes](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/heygen-com-hyperframes/)
+- [canimibo0-max/musicmakerunlimited-utility](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/canimibo0-max-musicmakerunlimited-utility/)
 
 ## AI 組合企劃 Build ideas
 - [AI 短影音工廠（批量產內容 → 流量變現）](https://cenxialiu7-cloud.github.io/ai-oss-daily/proposals/P001/)

@@ -4,5 +4,5 @@ Free, open-source AI desktop companion for Windows, macOS and Linux. Chat with C
 
 **Commercial license**：Commercial OK — 傳染性！整合進專案可能要求全專案開源(AGPL 連 SaaS 也算)，商用需謹慎
 
-**Stars**：486
+**Stars**：485
 **Source**：https://github.com/CapriChooms/CapriCore
