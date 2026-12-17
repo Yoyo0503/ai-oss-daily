@@ -8,7 +8,6 @@ _每日存檔 · 2026-12-13_
 - [brokersocket/brokersocket-node](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/brokersocket-brokersocket-node/) — 官方 TypeScript 和 Node.js SDK，用於交易 MT5、MT4 和 cTrader 帳戶，並管理 Trade Copier 和 webhook。
 - [Carm1ne6/quant-strategies](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/carm1ne6-quant-strategies/) — 一個基於 GPT-6.3 Astra 代理的量化策略集，涵蓋多種投資策略和機器人。
 - [ACE-Music/ACE-Music-V1-Flash](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-ace-music-ace-music-v1-flash/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
-- [biglam/europeana-newspaper-photographs](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-biglam-europeana-newspaper-photographs/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [Jakeschincariol/ecom-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/jakeschincariol-ecom-skill/) — 11 個 Claude 技能，用於尋找、逆向工程並釋出自己的電商商店。
 - [devSuman/sumanonline-qwen-image-2.1-uncensored](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-devsuman-sumanonline-qwen-image-2-1-uncensored/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [gogoymh/ontology-anything](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/gogoymh-ontology-anything/) — 將各種資料轉換為驗證後的知識圖譜，支援多種資料格式。
@@ -16,6 +15,7 @@ _每日存檔 · 2026-12-13_
 - [tmlr-group/AlphaHebe](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tmlr-group-alphahebe/) — 用於改進模型和代理的系統，通過測量進行最佳化。
 - [BILGEM-AI/Bilge-9B-base](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-bilgem-ai-bilge-9b-base/) — 一個基於 transformers 的文本生成模型。
 - [Sarvesh213/video-face-swap](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-sarvesh213-video-face-swap/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
+- [foursquare/fsq-os-places](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-foursquare-fsq-os-places/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 
 ## 🚀 Star 竄升
 
@@ -823,7 +823,6 @@ _每日存檔 · 2026-12-13_
 - [synvia-corp/Open-Higgsfield](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/synvia-corp-open-higgsfield/) — 免費的開源 AI 影片、圖片和音訊工作室，提供多種模型和 CLI。
 - [Voxel51/SceneFun3D](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-voxel51-scenefun3d/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [JuneYaooo/rea-video](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/juneyaooo-rea-video/) — 逆向工程影片，逐鏡分析並提供複製方案。
-- [biglam/europeana-newspaper-photographs](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-biglam-europeana-newspaper-photographs/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [speridlabs/iris-3b](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-speridlabs-iris-3b/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [sensenova/SenseNova-Vision](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-sensenova-sensenova-vision/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [ankitjh4/bharat-government-documents](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-ankitjh4-bharat-government-documents/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
@@ -1069,7 +1068,6 @@ _每日存檔 · 2026-12-13_
 - [SargeDev/jev-distill-corpus-v3](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-sargedev-jev-distill-corpus-v3/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [MiG-NJU/OmniVideo-100K](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-mig-nju-omnivideo-100k/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [acvlab/abot-world-interactive](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-acvlab-abot-world-interactive/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
-- [google/multimodal-knowledge-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-google-multimodal-knowledge-agent/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [VUILabsAI/Luna-Translator](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/vuilabsai-luna-translator/) — 即時語音翻譯應用，支援多種平臺和自建伺服器。
 - [tahoebio/EmeraldBay](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-tahoebio-emeraldbay/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [Lego-X/UXInteract](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-lego-x-uxinteract/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
@@ -1226,7 +1224,6 @@ _每日存檔 · 2026-12-13_
 - [PSA-Team-source/AdLibrarySpy](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/psa-team-source-adlibraryspy/) — 免費的Shopify和Meta廣告監控工具。
 - [OneBoxCream/DyLoMo-DiT](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/oneboxcream-dylomo-dit/) — 動態迴圈專家混合模型的官方實現。
 - [hotdogs/uka-fable-reasoning](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-hotdogs-uka-fable-reasoning/) — Hugging Face 資料集，關鍵字：推理（依標籤自動歸類，詳細看下方原文）
-- [SequentialLearning/DualTime-data](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-sequentiallearning-dualtime-data/) — Hugging Face 資料集，關鍵字：多模態（依標籤自動歸類，詳細看下方原文）
 - [CrossSWE/CrossSWE-Bench](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-crossswe-crossswe-bench/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [phil-haderer/pxc](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/phil-haderer-pxc/) — 透過ComfyUI使用本地AI模型進行影像生成和編輯的工具。
 - [greghavens/gpt-5.6-sol-coding-and-debugging-traces](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-greghavens-gpt-5-6-sol-coding-and-debugging-traces/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
@@ -2507,7 +2504,6 @@ _每日存檔 · 2026-12-13_
 - [laion/BVD-V-55M](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-laion-bvd-v-55m/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [Zen4-bit/Proxima](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zen4-bit-proxima/) — 多AI MCP伺服器，連線ChatGPT、Claude、Gemini和Perplexity到您的程式設計工具。
 - [IIGroup/X-Coder-SFT-376k](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-iigroup-x-coder-sft-376k/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
-- [sergebulaev/linkedin-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sergebulaev-linkedin-skills/) — LinkedIn 成長的 Claude skills：寫像真人的貼文與會被注意的留言。
 - [worldbench/DiffusionOPSD](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/worldbench-diffusionopsd/) — 基於擴散模型的在策略自我蒸餾。
 - [open-gitagent/opengap](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/open-gitagent-opengap/) — opengap 是一個與框架無關的 AI 代理標準。
 - [JunzoKamahara/H3cApp](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/junzokamahara-h3capp/) — 適用於 Apple Silicon 的 MiniMax-H3 macOS 原生應用，進行影像和影片編輯。

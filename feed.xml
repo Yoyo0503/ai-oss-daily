@@ -4,47 +4,47 @@
 <link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/"/>
 <link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/feed.xml" rel="self"/>
 <id>https://cenxialiu7-cloud.github.io/ai-oss-daily/</id>
-<updated>2026-12-16T08:00:00+00:00</updated>
+<updated>2026-12-17T08:00:00+00:00</updated>
 <entry>
-<title>ego-ai/Gemma-4-31B-Persona-Voice-GGUF</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ego-ai-gemma-4-31b-persona-voice-gguf/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ego-ai-gemma-4-31b-persona-voice-gguf/</id>
-<updated>2026-12-16T08:00:00+00:00</updated>
-<summary>用於生成語音對話的模型，支援語音轉語音和通話。</summary>
+<title>LoyalAI/loyal-6gb</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-loyalai-loyal-6gb/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-loyalai-loyal-6gb/</id>
+<updated>2026-12-17T08:00:00+00:00</updated>
+<summary>基於 Qwen3.8-27B 的對話生成模型，支援忠誠、三進位制等特性。</summary>
 </entry>
 <entry>
-<title>fishaudio/realtime1-mini-thinker</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-fishaudio-realtime1-mini-thinker/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-fishaudio-realtime1-mini-thinker/</id>
-<updated>2026-12-16T08:00:00+00:00</updated>
-<summary>即時語音轉文字模型，適用於語音代理。</summary>
+<title>ZSeven-W/craft-flow</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zseven-w-craft-flow/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zseven-w-craft-flow/</id>
+<updated>2026-12-17T08:00:00+00:00</updated>
+<summary>使用 Google Antigravity 的 AI 原生創意工作室，生成影像和影片。</summary>
 </entry>
 <entry>
-<title>doorlessai/explainer-video</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/doorlessai-explainer-video/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/doorlessai-explainer-video/</id>
-<updated>2026-12-16T08:00:00+00:00</updated>
-<summary>使用程式碼重現流行的YouTube視覺風格，無需AI成本。</summary>
+<title>biglam/historical-newspaper-photographs</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-biglam-historical-newspaper-photographs/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-biglam-historical-newspaper-photographs/</id>
+<updated>2026-12-17T08:00:00+00:00</updated>
+<summary>Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）</summary>
 </entry>
 <entry>
-<title>deepseek-ai/deepseek-harness</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/deepseek-ai-deepseek-harness/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/deepseek-ai-deepseek-harness/</id>
-<updated>2026-12-16T08:00:00+00:00</updated>
-<summary>一切皆可作為外掛的AI代理框架。</summary>
+<title>ccch1mneyyy/dsh-Go</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ccch1mneyyy-dsh-go/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/ccch1mneyyy-dsh-go/</id>
+<updated>2026-12-17T08:00:00+00:00</updated>
+<summary>DeepSeek手機應用，可在手機上執行並遙控電腦。</summary>
 </entry>
 <entry>
-<title>heygen-com/hyperframes</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/heygen-com-hyperframes/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/heygen-com-hyperframes/</id>
-<updated>2026-12-16T08:00:00+00:00</updated>
-<summary>使用HTML生成動畫影片的框架，專為代理設計。</summary>
+<title>BaaRai/ARTEX</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/baarai-artex/</id>
+<updated>2026-12-17T08:00:00+00:00</updated>
+<summary>一個自動化的 AI 滲透測試系統，使用 Golang 和 Next.js 開發。</summary>
 </entry>
 <entry>
-<title>canimibo0-max/musicmakerunlimited-utility</title>
-<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/canimibo0-max-musicmakerunlimited-utility/"/>
-<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/canimibo0-max-musicmakerunlimited-utility/</id>
-<updated>2026-12-16T08:00:00+00:00</updated>
-<summary>在MusicMakerUnlimited Utility中過濾和編排音軌。</summary>
+<title>abenzerps/Qwen-Image-2.1-Uncensored-GGUF</title>
+<link href="https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/"/>
+<id>https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-abenzerps-qwen-image-2-1-uncensored-gguf/</id>
+<updated>2026-12-17T08:00:00+00:00</updated>
+<summary>基於 Qwen 的影像生成模型，支援從文本生成影像。</summary>
 </entry>
 </feed>

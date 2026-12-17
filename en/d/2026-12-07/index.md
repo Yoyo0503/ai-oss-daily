@@ -1030,7 +1030,6 @@ _Daily archive · 2026-12-07_
 - [fujc683/seedance-2-5-flash-api-proxy](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/fujc683-seedance-2-5-flash-api-proxy/) — Seedance 2.5 Flash relay API: one key, Alipay payment, no VPN needed.
 - [fujc683/seedance-2-5-flash-alternatives](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/fujc683-seedance-2-5-flash-alternatives/) — Seedance 2.5 Flash vs Seedance 2.0, Kling 4.0 Flash and Veo 3.
 - [acvlab/abot-world-interactive](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-acvlab-abot-world-interactive/) — · gradio, region:us
-- [google/multimodal-knowledge-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-google-multimodal-knowledge-agent/) — · task_categories:image-text-to-text, task_categories:visual-question-answering, task_categories:document-que…
 - [tahoebio/EmeraldBay](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-tahoebio-emeraldbay/) — · license:cc-by-4.0, size_categories:1M<n<10M, format:parquet
 - [hugging-apps/bfs-best-face-swap](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-hugging-apps-bfs-best-face-swap/) — · gradio, mcp-server, region:us
 - [fujc683/seedance-2-5-flash-reference-video](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/fujc683-seedance-2-5-flash-reference-video/) — Control Seedance 2.5 Flash motion with a first frame or reference clip.
@@ -1177,7 +1176,6 @@ _Daily archive · 2026-12-07_
 - [mmmat32/Omi-videos-with_wan2.2-fp8](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-mmmat32-omi-videos-with-wan2-2-fp8/) — · gradio, region:us
 - [PSA-Team-source/AdLibrarySpy](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/psa-team-source-adlibraryspy/) — A free, open-source Shopify store and Meta ads spy tool. Find winning stores, see the ads they run, track com…
 - [hotdogs/uka-fable-reasoning](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-hotdogs-uka-fable-reasoning/) — · language:en, license:agpl-3.0, size_categories:10K<n<100K
-- [SequentialLearning/DualTime-data](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-sequentiallearning-dualtime-data/) — · task_categories:question-answering, task_categories:multiple-choice, task_categories:summarization
 - [CrossSWE/CrossSWE-Bench](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-crossswe-crossswe-bench/) — · task_categories:text-generation, language:en, license:other
 - [greghavens/gpt-5.6-sol-coding-and-debugging-traces](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-greghavens-gpt-5-6-sol-coding-and-debugging-traces/) — · task_categories:text-generation, task_categories:question-answering, language:en
 - [LemonFace0309/charles-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/lemonface0309-charles-skills/) — Skills for Claude Code and Codex: design craft, reel editing, quality-of-life helpers, and every skill from m…
@@ -2439,7 +2437,6 @@ _Daily archive · 2026-12-07_
 - [elenahao66/offer-radar-ai-affiliate-analysator](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/elenahao66-offer-radar-ai-affiliate-analysator/) — KI-gestützte Analyse für Affiliate-Offers auf Digistore24 & ClickBank. Vermeide verbranntes Werbebudget, prog…
 - [forestecho66/Affiliate-review-system-deutschland](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/forestecho66-affiliate-review-system-deutschland/) — Extrem schnelles Affiliate Review System (PageSpeed 95+) für maximalen ROAS auf Google & Bing Ads. Speziell o…
 - [IIGroup/X-Coder-SFT-376k](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-iigroup-x-coder-sft-376k/) — · task_categories:text-generation, language:en, license:mit
-- [sergebulaev/linkedin-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/sergebulaev-linkedin-skills/) — Claude skills for LinkedIn. 11 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft c…
 - [worldbench/DiffusionOPSD](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/worldbench-diffusionopsd/) — 🔥 On-Policy Self-Distillation in Diffusion Models
 - [open-gitagent/opengap](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/open-gitagent-opengap/) — A framework-agnostic, git-native standard for defining AI agents
 - [Open-Less/openless](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/open-less-openless/) — Hold a key, speak, release — AI-polished text appears at your cursor in any app. Open-source voice input for …

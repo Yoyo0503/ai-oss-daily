@@ -8,7 +8,6 @@ _Daily archive · 2026-12-13_
 - [brokersocket/brokersocket-node](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/brokersocket-brokersocket-node/) — Official TypeScript and Node.js SDK for the Brokersocket REST API. Trade MT5, MT4 and cTrader accounts and ma…
 - [Carm1ne6/quant-strategies](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/carm1ne6-quant-strategies/) — The quant playbook your AI runs: a GPT-6.3 Astra agent that works the desk alone, 14 strategies AQR, Bridgewa…
 - [ACE-Music/ACE-Music-V1-Flash](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-ace-music-ace-music-v1-flash/) — · gradio, ml-intern, region:us
-- [biglam/europeana-newspaper-photographs](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-biglam-europeana-newspaper-photographs/) — · task_categories:image-feature-extraction, task_categories:zero-shot-image-classification, task_categories:i…
 - [Jakeschincariol/ecom-skill](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/jakeschincariol-ecom-skill/) — 11 Claude skills that find a viral store, reverse engineer it and launch your own version.
 - [devSuman/sumanonline-qwen-image-2.1-uncensored](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-devsuman-sumanonline-qwen-image-2-1-uncensored/) — · gradio, region:us
 - [gogoymh/ontology-anything](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/gogoymh-ontology-anything/) — Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with p…
@@ -16,6 +15,7 @@ _Daily archive · 2026-12-13_
 - [tmlr-group/AlphaHebe](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/tmlr-group-alphahebe/) — A system for improving models and harnesses through measurements.
 - [BILGEM-AI/Bilge-9B-base](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/model-bilgem-ai-bilge-9b-base/) — text-generation · transformers, safetensors, qwen3
 - [Sarvesh213/video-face-swap](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-sarvesh213-video-face-swap/) — · gradio, region:us
+- [foursquare/fsq-os-places](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-foursquare-fsq-os-places/) — · license:apache-2.0, size_categories:100M<n<1B, format:parquet
 
 ## 🚀 Climbing
 
@@ -823,7 +823,6 @@ _Daily archive · 2026-12-13_
 - [synvia-corp/Open-Higgsfield](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/synvia-corp-open-higgsfield/) — Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kli…
 - [Voxel51/SceneFun3D](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-voxel51-scenefun3d/) — · task_categories:object-detection, annotations_creators:expert-generated, annotations_creators:machine-gener…
 - [JuneYaooo/rea-video](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/juneyaooo-rea-video/) — Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in …
-- [biglam/europeana-newspaper-photographs](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-biglam-europeana-newspaper-photographs/) — · task_categories:image-feature-extraction, task_categories:zero-shot-image-classification, task_categories:i…
 - [speridlabs/iris-3b](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-speridlabs-iris-3b/) — · gradio, region:us
 - [sensenova/SenseNova-Vision](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-sensenova-sensenova-vision/) — · gradio, region:us
 - [ankitjh4/bharat-government-documents](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-ankitjh4-bharat-government-documents/) — · task_categories:question-answering, task_categories:text-retrieval, multilinguality:multilingual
@@ -1069,7 +1068,6 @@ _Daily archive · 2026-12-13_
 - [SargeDev/jev-distill-corpus-v3](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-sargedev-jev-distill-corpus-v3/) — · task_categories:text-classification, language:en, license:apache-2.0
 - [MiG-NJU/OmniVideo-100K](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-mig-nju-omnivideo-100k/) — · task_categories:video-text-to-text, license:apache-2.0, size_categories:10K<n<100K
 - [acvlab/abot-world-interactive](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/space-acvlab-abot-world-interactive/) — · gradio, region:us
-- [google/multimodal-knowledge-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-google-multimodal-knowledge-agent/) — · task_categories:image-text-to-text, task_categories:visual-question-answering, task_categories:document-que…
 - [VUILabsAI/Luna-Translator](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/vuilabsai-luna-translator/) — The world's fastest real-time speech-to-speech simultaneous interpreting product & open-source solution — fas…
 - [tahoebio/EmeraldBay](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-tahoebio-emeraldbay/) — · license:cc-by-4.0, size_categories:1M<n<10M, format:parquet
 - [Lego-X/UXInteract](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-lego-x-uxinteract/) — · language:en, license:other, size_categories:n<1K
@@ -1226,7 +1224,6 @@ _Daily archive · 2026-12-13_
 - [PSA-Team-source/AdLibrarySpy](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/psa-team-source-adlibraryspy/) — A free, open-source Shopify store and Meta ads spy tool. Find winning stores, see the ads they run, track com…
 - [OneBoxCream/DyLoMo-DiT](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/oneboxcream-dylomo-dit/) — Official implementation of DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers
 - [hotdogs/uka-fable-reasoning](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-hotdogs-uka-fable-reasoning/) — · language:en, license:agpl-3.0, size_categories:10K<n<100K
-- [SequentialLearning/DualTime-data](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-sequentiallearning-dualtime-data/) — · task_categories:question-answering, task_categories:multiple-choice, task_categories:summarization
 - [CrossSWE/CrossSWE-Bench](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-crossswe-crossswe-bench/) — · task_categories:text-generation, language:en, license:other
 - [phil-haderer/pxc](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/phil-haderer-pxc/) — Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models thro…
 - [greghavens/gpt-5.6-sol-coding-and-debugging-traces](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-greghavens-gpt-5-6-sol-coding-and-debugging-traces/) — · task_categories:text-generation, task_categories:question-answering, language:en
@@ -1335,7 +1332,7 @@ _Daily archive · 2026-12-13_
 - [lilalunalupita/pairs-trading-research-guide](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/lilalunalupita-pairs-trading-research-guide/) — Pairs Trading Research and Backtesting: Methods, Data, and Evaluation
 - [microsoft/Echoverse](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-microsoft-echoverse/) — · task_categories:other, language:en, license:mit
 - [ducklelabs/duckle](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/ducklelabs-duckle/) — Local-first ETL/ELT studio: a drag-and-drop visual pipeline designer that compiles to SQL and runs on DuckDB.…
-- [OpenQML-org/OpenQML](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/openqml-org-openqml/) — Open-source quantum machine learning library
+- [OpenQML-org/OpenQML](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/openqml-org-openqml/) — Open-source Python library for quantum AI research, quantum-classical model training, quantitative finance, a…
 - [Ronesfe/Polymarket-Automated-Trading-Bot](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/ronesfe-polymarket-automated-trading-bot/) — Automated trading bot for Polymarket prediction markets. Supports 4 strategies, optional AI integration, and …
 - [trillionlabs/TheBioCollection](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-trillionlabs-thebiocollection/) — · task_categories:text-generation, language:en, size_categories:10M<n<100M
 - [andyhuo520/vibe-knowledge](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/andyhuo520-vibe-knowledge/) — Vibe 知识大赏：一个知识点 → 一条有旁白、每句有出处的精品知识短片（Claude Code skill · 44 套风格 · 代码逐帧成片）
@@ -2507,7 +2504,6 @@ _Daily archive · 2026-12-13_
 - [laion/BVD-V-55M](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-laion-bvd-v-55m/) — · size_categories:10M<n<100M, arxiv:2608.24845, region:us
 - [Zen4-bit/Proxima](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/zen4-bit-proxima/) — Multi-AI MCP Server - Connect ChatGPT, Claude, Gemini & Perplexity to your coding tools without any API
 - [IIGroup/X-Coder-SFT-376k](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/dataset-iigroup-x-coder-sft-376k/) — · task_categories:text-generation, language:en, license:mit
-- [sergebulaev/linkedin-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/sergebulaev-linkedin-skills/) — Claude skills for LinkedIn. 11 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft c…
 - [worldbench/DiffusionOPSD](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/worldbench-diffusionopsd/) — 🔥 On-Policy Self-Distillation in Diffusion Models
 - [open-gitagent/opengap](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/open-gitagent-opengap/) — A framework-agnostic, git-native standard for defining AI agents
 - [JunzoKamahara/H3cApp](https://cenxialiu7-cloud.github.io/ai-oss-daily/en/p/junzokamahara-h3capp/) — Native macOS app for MiniMax-H3 (text/image/video-to-video-with-audio diffusion) on Apple Silicon — Metal/MPS…

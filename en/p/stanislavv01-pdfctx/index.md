@@ -4,5 +4,5 @@ Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBenc
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：477
+**Stars**：671
 **Source**：https://github.com/StanislavV01/pdfctx

@@ -7,7 +7,7 @@ _每日存檔 · 2026-12-16_
 - [ego-ai/Gemma-4-31B-Persona-Voice-GGUF](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-ego-ai-gemma-4-31b-persona-voice-gguf/) — 用於生成語音對話的模型，支援語音轉語音和通話。
 - [fishaudio/realtime1-mini-thinker](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-fishaudio-realtime1-mini-thinker/) — 即時語音轉文字模型，適用於語音代理。
 - [doorlessai/explainer-video](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/doorlessai-explainer-video/) — 使用程式碼重現流行的YouTube視覺風格，無需AI成本。
-- [bharinosha/portfolio-analysis](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/bharinosha-portfolio-analysis/) — 投資理財相關 AI，關鍵字：量化（依標籤自動歸類，詳細看下方原文）
+- [bharinosha/portfolio-analysis](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/bharinosha-portfolio-analysis/) — 美國股票投資組合分析工具，提供績效指標、有效邊界等。
 - [zeeekh35k/ai-trading-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zeeekh35k-ai-trading-agent/) — 用於美國股票的AI交易代理，具備篩選、預測和回測功能。
 - [walidboulanouar/freefall](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/walidboulanouar-freefall/) — 開源的Skydive替代品，適用於MacOS的語音和螢幕代理。
 - [TalonSummonerCarve/cursor-ai-agent-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/talonsummonercarve-cursor-ai-agent-skills/) — 擴充套件Cursor AI編輯器的模組化工具包，提供可重用的工作流程。
@@ -456,7 +456,7 @@ _每日存檔 · 2026-12-16_
 - [LiquidAI/LFM2.5-Encoder-350M](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-liquidai-lfm2-5-encoder-350m/) — 用於填充掩碼的大型語義模型，支援雙向掩碼語言建模。
 - [poolside/Laguna-S-2.1-NVFP4](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-poolside-laguna-s-2-1-nvfp4/) — 一個適用於對話生成的文本生成模型，具有高度自訂化的能力。
 - [peculiar-ragdoll/Qwen-Sharp-Chat-Templates](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-peculiar-ragdoll-qwen-sharp-chat-templates/) — RAG／檢索／向量庫工具（依標籤自動歸類，詳細看下方原文）
-- [bharinosha/portfolio-analysis](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/bharinosha-portfolio-analysis/) — 投資理財相關 AI，關鍵字：量化（依標籤自動歸類，詳細看下方原文）
+- [bharinosha/portfolio-analysis](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/bharinosha-portfolio-analysis/) — 美國股票投資組合分析工具，提供績效指標、有效邊界等。
 - [lerobot/FineART](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-lerobot-fineart/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [KiaBush/persian-text-to-ipa-byt5](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/kiabush-persian-text-to-ipa-byt5/) — 使用 ByT5 模型將波斯文轉換為國際音標。
 - [Motif-Technologies/Motif-3](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/model-motif-technologies-motif-3/) — 特徵抽取的混合專家模型，用於文本生成。
@@ -641,7 +641,6 @@ _每日存檔 · 2026-12-16_
 - [HiDream-ai/HiDream-O1-Image-Dev](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-hidream-ai-hidream-o1-image-dev/) — HiDream O1 文生圖線上示範。
 - [arudradey/qwen-image-2.1-uncensored-aio-loras](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-arudradey-qwen-image-2-1-uncensored-aio-loras/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [simple-world-lab/HiFi-UMI-2K](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-simple-world-lab-hifi-umi-2k/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
-- [biglam/europeana-newspaper-photographs](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-biglam-europeana-newspaper-photographs/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [harness-hub/UltraCyber](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-harness-hub-ultracyber/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [akhilaaa3/qwen4-35b-looped-vs-stock-eval](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-akhilaaa3-qwen4-35b-looped-vs-stock-eval/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [HuggingFaceBio/carbon-demo](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-huggingfacebio-carbon-demo/) — HF 生物團隊的 carbon 示範 Space。
@@ -1080,7 +1079,6 @@ _每日存檔 · 2026-12-16_
 - [SargeDev/jev-distill-corpus-v3](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-sargedev-jev-distill-corpus-v3/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [MiG-NJU/OmniVideo-100K](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-mig-nju-omnivideo-100k/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [acvlab/abot-world-interactive](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-acvlab-abot-world-interactive/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
-- [google/multimodal-knowledge-agent](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-google-multimodal-knowledge-agent/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [tahoebio/EmeraldBay](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-tahoebio-emeraldbay/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [Lego-X/UXInteract](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-lego-x-uxinteract/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [cua-ai/cua-s1-forms](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-cua-ai-cua-s1-forms/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
@@ -1225,7 +1223,6 @@ _每日存檔 · 2026-12-16_
 - [mmmat32/Omi-videos-with_wan2.2-fp8](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-mmmat32-omi-videos-with-wan2-2-fp8/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
 - [PSA-Team-source/AdLibrarySpy](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/psa-team-source-adlibraryspy/) — 免費的Shopify和Meta廣告監控工具。
 - [hotdogs/uka-fable-reasoning](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-hotdogs-uka-fable-reasoning/) — Hugging Face 資料集，關鍵字：推理（依標籤自動歸類，詳細看下方原文）
-- [SequentialLearning/DualTime-data](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-sequentiallearning-dualtime-data/) — Hugging Face 資料集，關鍵字：多模態（依標籤自動歸類，詳細看下方原文）
 - [Tencent-Hunyuan/MovieRoll](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/tencent-hunyuan-movieroll/) — 長片影片生成系統，支援單事件和多事件控制。
 - [CrossSWE/CrossSWE-Bench](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-crossswe-crossswe-bench/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
 - [Yarl23/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/space-yarl23-qwen-2-1-turbo-qwen-face-swap-moss-image-edit-outpaint-qwen-detail-enhancer/) — Hugging Face 示範應用(Space)（依標籤自動歸類，詳細看下方原文）
@@ -2545,7 +2542,6 @@ _每日存檔 · 2026-12-16_
 - [LunarXuan/image-prompt-reverse](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/lunarxuan-image-prompt-reverse/) — 高精度影像反推提示詞的AI技能。
 - [Zen4-bit/Proxima](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/zen4-bit-proxima/) — 多AI MCP伺服器，連線ChatGPT、Claude、Gemini和Perplexity到您的程式設計工具。
 - [IIGroup/X-Coder-SFT-376k](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/dataset-iigroup-x-coder-sft-376k/) — Hugging Face 資料集（依標籤自動歸類，詳細看下方原文）
-- [sergebulaev/linkedin-skills](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/sergebulaev-linkedin-skills/) — LinkedIn 成長的 Claude skills：寫像真人的貼文與會被注意的留言。
 - [worldbench/DiffusionOPSD](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/worldbench-diffusionopsd/) — 基於擴散模型的在策略自我蒸餾。
 - [open-gitagent/opengap](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/open-gitagent-opengap/) — opengap 是一個與框架無關的 AI 代理標準。
 - [Open-Less/openless](https://cenxialiu7-cloud.github.io/ai-oss-daily/p/open-less-openless/) — 按住快捷鍵說話，鬆開後即可在任何應用程式中獲得潤色的文字。

@@ -2,7 +2,7 @@
 
 用於腦解碼的模型，支援 EEG、fMRI 等資料。
 
-**為何上榜**：HF trending 247 · 490 likes · 44,496 下載
+**為何上榜**：HF trending 174 · 543 likes · 52,104 下載
 
 **商用授權**：限非商用 — 非商用或受限授權(如 CC-NC / OpenRAIL / Llama 社群授權)，商用前必讀條款
 

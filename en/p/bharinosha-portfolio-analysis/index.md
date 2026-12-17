@@ -4,5 +4,5 @@ Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, ma
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：483
+**Stars**：485
 **Source**：https://github.com/bharinosha/portfolio-analysis

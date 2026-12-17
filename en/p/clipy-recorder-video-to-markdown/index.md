@@ -4,5 +4,5 @@ Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamp
 
 **Commercial license**：Commercial OK — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：455
+**Stars**：457
 **Source**：https://github.com/clipy-recorder/video-to-markdown

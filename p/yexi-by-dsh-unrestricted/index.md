@@ -2,9 +2,9 @@
 
 dsh-unrestricted 是一個解除模型限制的 DeepSeek 外掛。
 
-**為何上榜**：近一日新增 17★（現 1,681★）
+**為何上榜**：近一日新增 12★（現 1,693★）
 
 **商用授權**：可商用 — 可商用，通常只需保留著作權聲明/授權條款
 
-**Stars**：1,681
+**Stars**：1,693
 **原始連結**：https://github.com/yexi-by/dsh-unrestricted
